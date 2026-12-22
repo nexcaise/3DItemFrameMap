@@ -1,0 +1,11 @@
+{
+  "type": "preload-native",
+  "name": "3DItemFrameMap",
+  "author": "TheRealBatu",
+  "version": "1.4.0",
+  "entry": "lib3DItemFrameMap.so",
+  "minecraft_versions": [
+    "1.26.71*"
+  ],
+  "description": "Live world-block voxel terrain in item frames, native mesh submission and caching, with Levi Mod Menu V2 Start from Y slider and reset button. Exact target: 1.26.71 ARM64."
+}

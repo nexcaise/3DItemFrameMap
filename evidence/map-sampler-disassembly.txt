@@ -1,0 +1,950 @@
+
+/tmp/map3/dep/libminecraftpe.so:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+107807fc: fc160fee     	str	d14, [sp, #-0xa0]!
+10780800: 6d0133ed     	stp	d13, d12, [sp, #0x10]
+10780804: 6d022beb     	stp	d11, d10, [sp, #0x20]
+10780808: 6d0323e9     	stp	d9, d8, [sp, #0x30]
+1078080c: a9047bfd     	stp	x29, x30, [sp, #0x40]
+10780810: a9056ffc     	stp	x28, x27, [sp, #0x50]
+10780814: a90667fa     	stp	x26, x25, [sp, #0x60]
+10780818: a9075ff8     	stp	x24, x23, [sp, #0x70]
+1078081c: a90857f6     	stp	x22, x21, [sp, #0x80]
+10780820: a9094ff4     	stp	x20, x19, [sp, #0x90]
+10780824: 910103fd     	add	x29, sp, #0x40
+10780828: d106c3ff     	sub	sp, sp, #0x1b0
+1078082c: f90013e6     	str	x6, [sp, #0x20]
+10780830: d53bd049     	mrs	x9, TPIDR_EL0
+10780834: 52801008     	mov	w8, #0x80               // =128
+10780838: b900d7e1     	str	w1, [sp, #0xd4]
+1078083c: 1ac10d14     	sdiv	w20, w8, w1
+10780840: aa0703f7     	mov	x23, x7
+10780844: f90003e9     	str	x9, [sp]
+10780848: 2a0503f3     	mov	w19, w5
+1078084c: aa0003f6     	mov	x22, x0
+10780850: f9401528     	ldr	x8, [x9, #0x28]
+10780854: 2a0403f9     	mov	w25, w4
+10780858: aa0303f8     	mov	x24, x3
+1078085c: aa0203f5     	mov	x21, x2
+10780860: f81b03a8     	stur	x8, [x29, #-0x50]
+10780864: f9400008     	ldr	x8, [x0]
+10780868: f9409908     	ldr	x8, [x8, #0x130]
+1078086c: d63f0100     	blr	x8
+10780870: 940f07b4     	bl	0x10b42740 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4b9ef04>
+10780874: f94002c8     	ldr	x8, [x22]
+10780878: 2a0003fa     	mov	w26, w0
+1078087c: aa1603e0     	mov	x0, x22
+10780880: f940a908     	ldr	x8, [x8, #0x150]
+10780884: d63f0100     	blr	x8
+10780888: f9400008     	ldr	x8, [x0]
+1078088c: f942b508     	ldr	x8, [x8, #0x568]
+10780890: d63f0100     	blr	x8
+10780894: 94273928     	bl	0x1114ed34 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x51ab4f8>
+10780898: aa0003e1     	mov	x1, x0
+1078089c: d101c3a0     	sub	x0, x29, #0x70
+107808a0: 945ea59a     	bl	0x11f29f08 <Java_com_mojang_minecraftpe_FilePickerManager_nativeDirectoryPickResult+0x2983c0>
+107808a4: 12110288     	and	w8, w20, #0x8000
+107808a8: 7100033f     	cmp	w25, #0x0
+107808ac: b9400aa9     	ldr	w9, [x21, #0x8]
+107808b0: 0b483e88     	add	w8, w20, w8, lsr #15
+107808b4: 1a99a73c     	cinc	w28, w25, lt
+107808b8: b9400b0a     	ldr	w10, [x24, #0x8]
+107808bc: 7100027f     	cmp	w19, #0x0
+107808c0: b900f3e9     	str	w9, [sp, #0xf0]
+107808c4: b94002bb     	ldr	w27, [x21]
+107808c8: 1a93a669     	cinc	w9, w19, lt
+107808cc: f90073f5     	str	x21, [sp, #0xe0]
+107808d0: 13013d08     	sbfx	w8, w8, #1, #15
+107808d4: 291eabe9     	stp	w9, w10, [sp, #0xf4]
+107808d8: 7200035f     	tst	w26, #0x1
+107808dc: 29402715     	ldp	w21, w9, [x24]
+107808e0: 1a941114     	csel	w20, w8, w20, ne
+107808e4: b9006ffa     	str	w26, [sp, #0x6c]
+107808e8: b90057e9     	str	w9, [sp, #0x54]
+107808ec: 52804b00     	mov	w0, #0x258              // =600
+107808f0: 94b94edc     	bl	0x135d4460 <_Znwm@plt>
+107808f4: aa0003f8     	mov	x24, x0
+107808f8: 91096008     	add	x8, x0, #0x258
+107808fc: a93583a0     	stp	x0, x0, [x29, #-0xa8]
+10780900: f81683a8     	stur	x8, [x29, #-0x98]
+10780904: f90027f7     	str	x23, [sp, #0x48]
+10780908: b40000b7     	cbz	x23, 0x1078091c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd0e0>
+1078090c: aa1703e0     	mov	x0, x23
+10780910: 9428a86f     	bl	0x111aaacc <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x5207290>
+10780914: f9001fe0     	str	x0, [sp, #0x38]
+10780918: 14000002     	b	0x10780920 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd0e4>
+1078091c: f9001fff     	str	xzr, [sp, #0x38]
+10780920: b94057fa     	ldr	w26, [sp, #0x54]
+10780924: b0f98000     	adrp	x0, 0x3781000 <_ZTSNSt6__ndk120__shared_ptr_emplaceIPvNS_9allocatorIS1_EEEE+0xe3b>
+10780928: 91077000     	add	x0, x0, #0x1dc
+1078092c: 94b6e466     	bl	0x13539ac4 <_ZdaPv+0x16e70>
+10780930: b90043e0     	str	w0, [sp, #0x40]
+10780934: aa1603e0     	mov	x0, x22
+10780938: 97efbb8a     	bl	0x1036f760 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x43cbf24>
+1078093c: f9400008     	ldr	x8, [x0]
+10780940: f942b908     	ldr	x8, [x8, #0x570]
+10780944: d63f0100     	blr	x8
+10780948: 94273a29     	bl	0x1114f1ec <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x51ab9b0>
+1078094c: b9005be0     	str	w0, [sp, #0x58]
+10780950: 941526e2     	bl	0x10cca4d8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4d26c9c>
+10780954: aa0003f7     	mov	x23, x0
+10780958: d001d4e1     	adrp	x1, 0x1421e000 <_ZN4Json5Value4nullE+0x1a1c60>
+1078095c: 91274021     	add	x1, x1, #0x9d0
+10780960: 52800022     	mov	w2, #0x1                // =1
+10780964: 94156402     	bl	0x10cd996c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4d36130>
+10780968: f9001be0     	str	x0, [sp, #0x30]
+1078096c: d001d501     	adrp	x1, 0x14222000 <_ZN4Json5Value4nullE+0x1a5c60>
+10780970: 91316021     	add	x1, x1, #0xc58
+10780974: aa1703e0     	mov	x0, x23
+10780978: 52800022     	mov	w2, #0x1                // =1
+1078097c: 941563fc     	bl	0x10cd996c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4d36130>
+10780980: f90017e0     	str	x0, [sp, #0x28]
+10780984: b940d7ef     	ldr	w15, [sp, #0xd4]
+10780988: 4b1b02a8     	sub	w8, w21, w27
+1078098c: 13017f89     	asr	w9, w28, #1
+10780990: 1acf0d08     	sdiv	w8, w8, w15
+10780994: b9001be9     	str	w9, [sp, #0x18]
+10780998: 0b09010a     	add	w10, w8, w9
+1078099c: 51000729     	sub	w9, w25, #0x1
+107809a0: 6b140148     	subs	w8, w10, w20
+107809a4: b90017ea     	str	w10, [sp, #0x14]
+107809a8: 0b14014a     	add	w10, w10, w20
+107809ac: 5a9fa10b     	csinv	w11, w8, wzr, ge
+107809b0: 6b09011f     	cmp	w8, w9
+107809b4: 0aaa7d4c     	bic	w12, w10, w10, asr #31
+107809b8: 1a8ba528     	csinc	w8, w9, w11, ge
+107809bc: 6b19015f     	cmp	w10, w25
+107809c0: 1a8cc329     	csel	w9, w25, w12, gt
+107809c4: b9001fe9     	str	w9, [sp, #0x1c]
+107809c8: 6b080129     	subs	w9, w9, w8
+107809cc: 5400588d     	b.le	0x107814dc <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddca0>
+107809d0: b940fbea     	ldr	w10, [sp, #0xf8]
+107809d4: b940f3eb     	ldr	w11, [sp, #0xf0]
+107809d8: 4b0b014a     	sub	w10, w10, w11
+107809dc: b940f7eb     	ldr	w11, [sp, #0xf4]
+107809e0: 1acf0d4a     	sdiv	w10, w10, w15
+107809e4: 13017d6b     	asr	w11, w11, #1
+107809e8: b90093eb     	str	w11, [sp, #0x90]
+107809ec: 0b0b014c     	add	w12, w10, w11
+107809f0: 2a3403ea     	mvn	w10, w20
+107809f4: 5100066b     	sub	w11, w19, #0x1
+107809f8: 0b0a018a     	add	w10, w12, w10
+107809fc: b9006bec     	str	w12, [sp, #0x68]
+10780a00: 0b14018c     	add	w12, w12, w20
+10780a04: 7100015f     	cmp	w10, #0x0
+10780a08: 0aac7d8e     	bic	w14, w12, w12, asr #31
+10780a0c: 5a9fa14d     	csinv	w13, w10, wzr, ge
+10780a10: 6b13015f     	cmp	w10, w19
+10780a14: 1a8bb1aa     	csel	w10, w13, w11, lt
+10780a18: 6b13019f     	cmp	w12, w19
+10780a1c: 1a8ec275     	csel	w21, w19, w14, gt
+10780a20: 6b15015f     	cmp	w10, w21
+10780a24: 540002ea     	b.ge	0x10780a80 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd244>
+10780a28: 1b0f7deb     	mul	w11, w15, w15
+10780a2c: 51000a89     	sub	w9, w20, #0x2
+10780a30: 1e2c100c     	fmov	s12, #0.50000000
+10780a34: f94033bb     	ldr	x27, [x29, #0x60]
+10780a38: 93407d0c     	sxtw	x12, w8
+10780a3c: f94027f8     	ldr	x24, [sp, #0x48]
+10780a40: f9003ff7     	str	x23, [sp, #0x78]
+10780a44: 110011fc     	add	w28, w15, #0x4
+10780a48: 52a86ff7     	mov	w23, #0x437f0000        // =1132396544
+10780a4c: b900dfeb     	str	w11, [sp, #0xdc]
+10780a50: 1b097d2b     	mul	w11, w9, w9
+10780a54: 93407d49     	sxtw	x9, w10
+10780a58: b90067f5     	str	w21, [sp, #0x64]
+10780a5c: f90007e9     	str	x9, [sp, #0x8]
+10780a60: 1b147e89     	mul	w9, w20, w20
+10780a64: b90047fc     	str	w28, [sp, #0x44]
+10780a68: 290bafe9     	stp	w9, w11, [sp, #0x5c]
+10780a6c: 93407e6b     	sxtw	x11, w19
+10780a70: 93407f29     	sxtw	x9, w25
+10780a74: a909a7fb     	stp	x27, x9, [sp, #0x98]
+10780a78: f90047eb     	str	x11, [sp, #0x88]
+10780a7c: 14000009     	b	0x10780aa0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd264>
+10780a80: 71000529     	subs	w9, w9, #0x1
+10780a84: 1e2203e0     	scvtf	s0, wzr
+10780a88: 54ffffc1     	b.ne	0x10780a80 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd244>
+10780a8c: 14000294     	b	0x107814dc <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddca0>
+10780a90: b9401fe8     	ldr	w8, [sp, #0x1c]
+10780a94: 9100058c     	add	x12, x12, #0x1
+10780a98: 6b0c011f     	cmp	w8, w12
+10780a9c: 540051c0     	b.eq	0x107814d4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddc98>
+10780aa0: 1e2203ee     	scvtf	s14, wzr
+10780aa4: f94053e8     	ldr	x8, [sp, #0xa0]
+10780aa8: eb08019f     	cmp	x12, x8
+10780aac: 54ffff2a     	b.ge	0x10780a90 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd254>
+10780ab0: b7ffff0c     	tbnz	x12, #0x3f, 0x10780a90 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd254>
+10780ab4: b94017e8     	ldr	w8, [sp, #0x14]
+10780ab8: f94007ed     	ldr	x13, [sp, #0x8]
+10780abc: 2a1f03ee     	mov	w14, wzr
+10780ac0: f90057ec     	str	x12, [sp, #0xa8]
+10780ac4: 4b080188     	sub	w8, w12, w8
+10780ac8: 1b087d08     	mul	w8, w8, w8
+10780acc: b90073e8     	str	w8, [sp, #0x70]
+10780ad0: b9401be8     	ldr	w8, [sp, #0x18]
+10780ad4: 4b080188     	sub	w8, w12, w8
+10780ad8: b90097e8     	str	w8, [sp, #0x94]
+10780adc: 14000007     	b	0x10780af8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd2bc>
+10780ae0: 2a0e03f9     	mov	w25, w14
+10780ae4: 1e2041cd     	fmov	s13, s14
+10780ae8: 1e2041ae     	fmov	s14, s13
+10780aec: 910005ad     	add	x13, x13, #0x1
+10780af0: 6b0d02bf     	cmp	w21, w13
+10780af4: 54fffce0     	b.eq	0x10780a90 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd254>
+10780af8: eb0b01bf     	cmp	x13, x11
+10780afc: 54ffff2a     	b.ge	0x10780ae0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd2a4>
+10780b00: b10005bf     	cmn	x13, #0x1
+10780b04: 54fffeeb     	b.lt	0x10780ae0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd2a4>
+10780b08: f94053e8     	ldr	x8, [sp, #0xa0]
+10780b0c: d503201f     	nop
+10780b10: 9b0831b4     	madd	x20, x13, x8, x12
+10780b14: b400029b     	cbz	x27, 0x10780b64 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd328>
+10780b18: a9402768     	ldp	x8, x9, [x27]
+10780b1c: 2a1f03f9     	mov	w25, wzr
+10780b20: cb080129     	sub	x9, x9, x8
+10780b24: f140813f     	cmp	x9, #0x20, lsl #12      // =0x20000
+10780b28: 54000201     	b.ne	0x10780b68 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd32c>
+10780b2c: 92724689     	and	x9, x20, #0xffffc000
+10780b30: b50001c9     	cbnz	x9, 0x10780b68 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd32c>
+10780b34: d34efe89     	lsr	x9, x20, #14
+10780b38: b9405bea     	ldr	w10, [sp, #0x58]
+10780b3c: 360032ca     	tbz	w10, #0x0, 0x10781194 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd958>
+10780b40: b5005189     	cbnz	x9, 0x10781570 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddd34>
+10780b44: d37df289     	lsl	x9, x20, #3
+10780b48: 52800039     	mov	w25, #0x1               // =1
+10780b4c: b8696908     	ldr	w8, [x8, x9]
+10780b50: 340000c8     	cbz	w8, 0x10780b68 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd32c>
+10780b54: b94043e9     	ldr	w9, [sp, #0x40]
+10780b58: 6b09011f     	cmp	w8, w9
+10780b5c: 54fffc21     	b.ne	0x10780ae0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd2a4>
+10780b60: 14000002     	b	0x10780b68 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd32c>
+10780b64: 2a1f03f9     	mov	w25, wzr
+10780b68: f94073e9     	ldr	x9, [sp, #0xe0]
+10780b6c: b940d7ea     	ldr	w10, [sp, #0xd4]
+10780b70: b94097eb     	ldr	w11, [sp, #0x94]
+10780b74: b900b7ee     	str	w14, [sp, #0xb4]
+10780b78: b9400128     	ldr	w8, [x9]
+10780b7c: b9400929     	ldr	w9, [x9, #0x8]
+10780b80: f9005fed     	str	x13, [sp, #0xb8]
+10780b84: 1aca0d08     	sdiv	w8, w8, w10
+10780b88: 1aca0d29     	sdiv	w9, w9, w10
+10780b8c: 0b080168     	add	w8, w11, w8
+10780b90: 1b0a7d0b     	mul	w11, w8, w10
+10780b94: b94093e8     	ldr	w8, [sp, #0x90]
+10780b98: 4b0801a8     	sub	w8, w13, w8
+10780b9c: 2929ebab     	stp	w11, w26, [x29, #-0xb4]
+10780ba0: 0b090108     	add	w8, w8, w9
+10780ba4: 1b0a7d09     	mul	w9, w8, w10
+10780ba8: f94002c8     	ldr	x8, [x22]
+10780bac: f940d508     	ldr	x8, [x8, #0x1a8]
+10780bb0: 291ea7eb     	stp	w11, w9, [sp, #0xf4]
+10780bb4: b81543a9     	stur	w9, [x29, #-0xac]
+10780bb8: aa1603e0     	mov	x0, x22
+10780bbc: d63f0100     	blr	x8
+10780bc0: d10323a8     	sub	x8, x29, #0xc8
+10780bc4: d102d3a1     	sub	x1, x29, #0xb4
+10780bc8: 9411b260     	bl	0x10bed548 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4c49d0c>
+10780bcc: f85383a8     	ldur	x8, [x29, #-0xc8]
+10780bd0: b40004a8     	cbz	x8, 0x10780c64 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd428>
+10780bd4: f94002c8     	ldr	x8, [x22]
+10780bd8: f85583a9     	ldur	x9, [x29, #-0xa8]
+10780bdc: f9408d08     	ldr	x8, [x8, #0x118]
+10780be0: f81603a9     	stur	x9, [x29, #-0xa0]
+10780be4: aa1603e0     	mov	x0, x22
+10780be8: d63f0100     	blr	x8
+10780bec: f94002c8     	ldr	x8, [x22]
+10780bf0: 2a0003fb     	mov	w27, w0
+10780bf4: f9408908     	ldr	x8, [x8, #0x110]
+10780bf8: aa1603e0     	mov	x0, x22
+10780bfc: d63f0100     	blr	x8
+10780c00: 1e2203ed     	scvtf	s13, wzr
+10780c04: b9406fe8     	ldr	w8, [sp, #0x6c]
+10780c08: f90043f4     	str	x20, [sp, #0x80]
+10780c0c: b90077f9     	str	w25, [sp, #0x74]
+10780c10: 36000308     	tbz	w8, #0x0, 0x10780c70 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd434>
+10780c14: 295eabe9     	ldp	w9, w10, [sp, #0xf4]
+10780c18: 529137e8     	mov	w8, #0x89bf             // =35263
+10780c1c: 72a00068     	movk	w8, #0x3, lsl #16
+10780c20: 1b082548     	madd	w8, w10, w8, w9
+10780c24: 528cea2a     	mov	w10, #0x6751            // =26449
+10780c28: 52800169     	mov	w9, #0xb                // =11
+10780c2c: 72a003aa     	movk	w10, #0x1d, lsl #16
+10780c30: 1b0a2509     	madd	w9, w8, w10, w9
+10780c34: 1b087d28     	mul	w8, w9, w8
+10780c38: 37a02ba8     	tbnz	w8, #0x14, 0x107811ac <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd970>
+10780c3c: f94017e2     	ldr	x2, [sp, #0x28]
+10780c40: d102a3a0     	sub	x0, x29, #0xa8
+10780c44: f0f96901     	adrp	x1, 0x34a3000 <_ZTSNSt6__ndk110__function6__baseIFblEEE+0x2db1b>
+10780c48: 910d0021     	add	x1, x1, #0x340
+10780c4c: 9400082c     	bl	0x10782cfc <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47df4c0>
+10780c50: b9400008     	ldr	w8, [x0]
+10780c54: 2a1f03f5     	mov	w21, wzr
+10780c58: 2a1f03f9     	mov	w25, wzr
+10780c5c: 11002908     	add	w8, w8, #0xa
+10780c60: 1400015c     	b	0x107811d0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd994>
+10780c64: b940b7f9     	ldr	w25, [sp, #0xb4]
+10780c68: 1e2041cd     	fmov	s13, s14
+10780c6c: 14000204     	b	0x1078147c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddc40>
+10780c70: 2a0003f3     	mov	w19, w0
+10780c74: f81283bf     	stur	xzr, [x29, #-0xd8]
+10780c78: b81303bf     	stur	wzr, [x29, #-0xd0]
+10780c7c: f9403fe0     	ldr	x0, [sp, #0x78]
+10780c80: 9001d3a1     	adrp	x1, 0x141f4000 <_ZN4Json5Value4nullE+0x177c60>
+10780c84: 91126021     	add	x1, x1, #0x498
+10780c88: 52800022     	mov	w2, #0x1                // =1
+10780c8c: 94156338     	bl	0x10cd996c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4d36130>
+10780c90: f90067e0     	str	x0, [sp, #0xc8]
+10780c94: b940d7f8     	ldr	w24, [sp, #0xd4]
+10780c98: 7100071f     	cmp	w24, #0x1
+10780c9c: 54002a2b     	b.lt	0x107811e0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd9a4>
+10780ca0: 13003e68     	sxth	w8, w19
+10780ca4: 2a1f03f9     	mov	w25, wzr
+10780ca8: 2a1f03f5     	mov	w21, wzr
+10780cac: 2a1f03e9     	mov	w9, wzr
+10780cb0: b900f3e8     	str	w8, [sp, #0xf0]
+10780cb4: 11000508     	add	w8, w8, #0x1
+10780cb8: b900dbe8     	str	w8, [sp, #0xd8]
+10780cbc: 14000005     	b	0x10780cd0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd494>
+10780cc0: b940c7e9     	ldr	w9, [sp, #0xc4]
+10780cc4: 11000529     	add	w9, w9, #0x1
+10780cc8: 6b18013f     	cmp	w9, w24
+10780ccc: 540028e0     	b.eq	0x107811e8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd9ac>
+10780cd0: b940f7e8     	ldr	w8, [sp, #0xf4]
+10780cd4: 2a1f03fa     	mov	w26, wzr
+10780cd8: b900c7e9     	str	w9, [sp, #0xc4]
+10780cdc: 0b080134     	add	w20, w9, w8
+10780ce0: b900eff4     	str	w20, [sp, #0xec]
+10780ce4: 14000004     	b	0x10780cf4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd4b8>
+10780ce8: 1100075a     	add	w26, w26, #0x1
+10780cec: 6b18035f     	cmp	w26, w24
+10780cf0: 54fffe80     	b.eq	0x10780cc0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd484>
+10780cf4: f94002c8     	ldr	x8, [x22]
+10780cf8: b940fbe9     	ldr	w9, [sp, #0xf8]
+10780cfc: 2923ffb4     	stp	w20, wzr, [x29, #-0xe4]
+10780d00: 0b09035c     	add	w28, w26, w9
+10780d04: f940d508     	ldr	x8, [x8, #0x1a8]
+10780d08: b81243bc     	stur	w28, [x29, #-0xdc]
+10780d0c: aa1603e0     	mov	x0, x22
+10780d10: d63f0100     	blr	x8
+10780d14: d10243a8     	sub	x8, x29, #0x90
+10780d18: d10393a1     	sub	x1, x29, #0xe4
+10780d1c: 9411b20b     	bl	0x10bed548 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4c49d0c>
+10780d20: f85703b3     	ldur	x19, [x29, #-0x90]
+10780d24: b40021f3     	cbz	x19, 0x10781160 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd924>
+10780d28: f94002c8     	ldr	x8, [x22]
+10780d2c: f9408908     	ldr	x8, [x8, #0x110]
+10780d30: aa1603e0     	mov	x0, x22
+10780d34: d63f0100     	blr	x8
+10780d38: 2a0003e2     	mov	w2, w0
+10780d3c: d103d3a0     	sub	x0, x29, #0xf4
+10780d40: d10393a1     	sub	x1, x29, #0xe4
+10780d44: 945e377d     	bl	0x11f0eb38 <Java_com_mojang_minecraftpe_FilePickerManager_nativeDirectoryPickResult+0x27cff0>
+10780d48: d103d3a1     	sub	x1, x29, #0xf4
+10780d4c: aa1303e0     	mov	x0, x19
+10780d50: 9410b32a     	bl	0x10bad9f8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4c0a1bc>
+10780d54: f94002c8     	ldr	x8, [x22]
+10780d58: 2a0003f9     	mov	w25, w0
+10780d5c: f9408908     	ldr	x8, [x8, #0x110]
+10780d60: aa1603e0     	mov	x0, x22
+10780d64: d63f0100     	blr	x8
+10780d68: 2a0003e2     	mov	w2, w0
+10780d6c: d103a3a0     	sub	x0, x29, #0xe8
+10780d70: d10393a1     	sub	x1, x29, #0xe4
+10780d74: 945e3771     	bl	0x11f0eb38 <Java_com_mojang_minecraftpe_FilePickerManager_nativeDirectoryPickResult+0x27cff0>
+10780d78: d103a3a1     	sub	x1, x29, #0xe8
+10780d7c: aa1303e0     	mov	x0, x19
+10780d80: 9410f009     	bl	0x10bbcda4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4c19568>
+10780d84: 13003f28     	sxth	w8, w25
+10780d88: d360fc09     	lsr	x9, x0, #32
+10780d8c: f94073ea     	ldr	x10, [sp, #0xe0]
+10780d90: 11000508     	add	w8, w8, #0x1
+10780d94: b940054a     	ldr	w10, [x10, #0x4]
+10780d98: 6b09011f     	cmp	w8, w9
+10780d9c: 1a89c108     	csel	w8, w8, w9, gt
+10780da0: 6b0a011f     	cmp	w8, w10
+10780da4: 1a8ab11b     	csel	w27, w8, w10, lt
+10780da8: b940dbe8     	ldr	w8, [sp, #0xd8]
+10780dac: 6b3ba11f     	cmp	w8, w27, sxth
+10780db0: 54000dea     	b.ge	0x10780f6c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd730>
+10780db4: b001c9d4     	adrp	x20, 0x140b9000 <_ZN4Json5Value4nullE+0x3cc60>
+10780db8: 9134c294     	add	x20, x20, #0xd30
+10780dbc: d001d4f9     	adrp	x25, 0x1421e000 <_ZN4Json5Value4nullE+0x1a1c60>
+10780dc0: d101c3a0     	sub	x0, x29, #0x70
+10780dc4: aa1403e1     	mov	x1, x20
+10780dc8: 945ea4ea     	bl	0x11f2a170 <Java_com_mojang_minecraftpe_FilePickerManager_nativeDirectoryPickResult+0x298628>
+10780dcc: 36000260     	tbz	w0, #0x0, 0x10780e18 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd5dc>
+10780dd0: 5100077b     	sub	w27, w27, #0x1
+10780dd4: b940f7ea     	ldr	w10, [sp, #0xf4]
+10780dd8: f94002c8     	ldr	x8, [x22]
+10780ddc: 13003f69     	sxth	w9, w27
+10780de0: f9400908     	ldr	x8, [x8, #0x10]
+10780de4: 292527aa     	stp	w10, w9, [x29, #-0xd8]
+10780de8: b940fbe9     	ldr	w9, [sp, #0xf8]
+10780dec: b81303a9     	stur	w9, [x29, #-0xd0]
+10780df0: d10363a1     	sub	x1, x29, #0xd8
+10780df4: aa1603e0     	mov	x0, x22
+10780df8: d63f0100     	blr	x8
+10780dfc: d10363a2     	sub	x2, x29, #0xd8
+10780e00: aa1603e1     	mov	x1, x22
+10780e04: aa0003f3     	mov	x19, x0
+10780e08: 9409d25c     	bl	0x109f5778 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4a51f3c>
+10780e0c: 1e204008     	fmov	s8, s0
+10780e10: 1e204029     	fmov	s9, s1
+10780e14: 14000012     	b	0x10780e5c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd620>
+10780e18: 13003f68     	sxth	w8, w27
+10780e1c: f94002c9     	ldr	x9, [x22]
+10780e20: b940f7ea     	ldr	w10, [sp, #0xf4]
+10780e24: 292523aa     	stp	w10, w8, [x29, #-0xd8]
+10780e28: f9400928     	ldr	x8, [x9, #0x10]
+10780e2c: b940fbe9     	ldr	w9, [sp, #0xf8]
+10780e30: b81303a9     	stur	w9, [x29, #-0xd0]
+10780e34: d10363a1     	sub	x1, x29, #0xd8
+10780e38: aa1603e0     	mov	x0, x22
+10780e3c: d63f0100     	blr	x8
+10780e40: d10363a2     	sub	x2, x29, #0xd8
+10780e44: aa1603e1     	mov	x1, x22
+10780e48: aa0003f3     	mov	x19, x0
+10780e4c: 9409d24b     	bl	0x109f5778 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4a51f3c>
+10780e50: 1e204008     	fmov	s8, s0
+10780e54: 1e204029     	fmov	s9, s1
+10780e58: 5100077b     	sub	w27, w27, #0x1
+10780e5c: 1e20404a     	fmov	s10, s2
+10780e60: 1e20406b     	fmov	s11, s3
+10780e64: 1e2702e1     	fmov	s1, w23
+10780e68: bd46f320     	ldr	s0, [x25, #0x6f0]
+10780e6c: 1e210902     	fmul	s2, s8, s1
+10780e70: 1e210800     	fmul	s0, s0, s1
+10780e74: 1e380048     	fcvtzs	w8, s2
+10780e78: 1e380009     	fcvtzs	w9, s0
+10780e7c: 6b09011f     	cmp	w8, w9
+10780e80: 540003e1     	b.ne	0x10780efc <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd6c0>
+10780e84: d001d4e8     	adrp	x8, 0x1421e000 <_ZN4Json5Value4nullE+0x1a1c60>
+10780e88: 1e2702e1     	fmov	s1, w23
+10780e8c: bd46f500     	ldr	s0, [x8, #0x6f4]
+10780e90: 1e210922     	fmul	s2, s9, s1
+10780e94: 1e210800     	fmul	s0, s0, s1
+10780e98: 1e380048     	fcvtzs	w8, s2
+10780e9c: 1e380009     	fcvtzs	w9, s0
+10780ea0: 6b09011f     	cmp	w8, w9
+10780ea4: 540002c1     	b.ne	0x10780efc <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd6c0>
+10780ea8: d001d4e8     	adrp	x8, 0x1421e000 <_ZN4Json5Value4nullE+0x1a1c60>
+10780eac: 1e2702e1     	fmov	s1, w23
+10780eb0: bd46f900     	ldr	s0, [x8, #0x6f8]
+10780eb4: 1e210942     	fmul	s2, s10, s1
+10780eb8: 1e210800     	fmul	s0, s0, s1
+10780ebc: 1e380048     	fcvtzs	w8, s2
+10780ec0: 1e380009     	fcvtzs	w9, s0
+10780ec4: 6b09011f     	cmp	w8, w9
+10780ec8: 540001a1     	b.ne	0x10780efc <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd6c0>
+10780ecc: d001d4e8     	adrp	x8, 0x1421e000 <_ZN4Json5Value4nullE+0x1a1c60>
+10780ed0: 1e2702e1     	fmov	s1, w23
+10780ed4: bd46fd00     	ldr	s0, [x8, #0x6fc]
+10780ed8: 1e210962     	fmul	s2, s11, s1
+10780edc: 1e210800     	fmul	s0, s0, s1
+10780ee0: 1e380048     	fcvtzs	w8, s2
+10780ee4: 1e380009     	fcvtzs	w9, s0
+10780ee8: 6b09011f     	cmp	w8, w9
+10780eec: 54000081     	b.ne	0x10780efc <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd6c0>
+10780ef0: b940f3e8     	ldr	w8, [sp, #0xf0]
+10780ef4: 6b3ba11f     	cmp	w8, w27, sxth
+10780ef8: 54fff64b     	b.lt	0x10780dc0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd584>
+10780efc: 13003f68     	sxth	w8, w27
+10780f00: 7100051f     	cmp	w8, #0x1
+10780f04: 5400042b     	b.lt	0x10780f88 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd74c>
+10780f08: aa1303e0     	mov	x0, x19
+10780f0c: 9409cfe1     	bl	0x109f4e90 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4a51654>
+10780f10: 94292526     	bl	0x111ca3a8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x5226b6c>
+10780f14: 36000380     	tbz	w0, #0x0, 0x10780f84 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd748>
+10780f18: 51000768     	sub	w8, w27, #0x1
+10780f1c: b940d7f8     	ldr	w24, [sp, #0xd4]
+10780f20: b940eff4     	ldr	w20, [sp, #0xec]
+10780f24: 12003d19     	and	w25, w8, #0xffff
+10780f28: 110006a8     	add	w8, w21, #0x1
+10780f2c: f94002c9     	ldr	x9, [x22]
+10780f30: 2a0803f5     	mov	w21, w8
+10780f34: 2921e7b4     	stp	w20, w25, [x29, #-0xf4]
+10780f38: b81143bc     	stur	w28, [x29, #-0xec]
+10780f3c: f9400929     	ldr	x9, [x9, #0x10]
+10780f40: d103d3a1     	sub	x1, x29, #0xf4
+10780f44: aa1603e0     	mov	x0, x22
+10780f48: d63f0120     	blr	x9
+10780f4c: 71000b3f     	cmp	w25, #0x2
+10780f50: 540001e3     	b.lo	0x10780f8c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd750>
+10780f54: 9409cfcf     	bl	0x109f4e90 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4a51654>
+10780f58: 94292514     	bl	0x111ca3a8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x5226b6c>
+10780f5c: 110006a8     	add	w8, w21, #0x1
+10780f60: 51000739     	sub	w25, w25, #0x1
+10780f64: 3707fe40     	tbnz	w0, #0x0, 0x10780f2c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd6f0>
+10780f68: 14000009     	b	0x10780f8c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd750>
+10780f6c: d001d4e8     	adrp	x8, 0x1421e000 <_ZN4Json5Value4nullE+0x1a1c60>
+10780f70: 911bc108     	add	x8, x8, #0x6f0
+10780f74: f94067f3     	ldr	x19, [sp, #0xc8]
+10780f78: 2d402508     	ldp	s8, s9, [x8]
+10780f7c: 2d412d0a     	ldp	s10, s11, [x8, #0x8]
+10780f80: 14000003     	b	0x10780f8c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd750>
+10780f84: b940d7f8     	ldr	w24, [sp, #0xd4]
+10780f88: b940eff4     	ldr	w20, [sp, #0xec]
+10780f8c: 13003f68     	sxth	w8, w27
+10780f90: b940dfe9     	ldr	w9, [sp, #0xdc]
+10780f94: 1ac90d08     	sdiv	w8, w8, w9
+10780f98: 1e220100     	scvtf	s0, w8
+10780f9c: a975a3bc     	ldp	x28, x8, [x29, #-0xa8]
+10780fa0: eb08039f     	cmp	x28, x8
+10780fa4: 1e2029ad     	fadd	s13, s13, s0
+10780fa8: 54000560     	b.eq	0x10781054 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd818>
+10780fac: aa1c03e9     	mov	x9, x28
+10780fb0: 14000004     	b	0x10780fc0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd784>
+10780fb4: 9100a129     	add	x9, x9, #0x28
+10780fb8: eb08013f     	cmp	x9, x8
+10780fbc: 540004c0     	b.eq	0x10781054 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd818>
+10780fc0: 1e2702e1     	fmov	s1, w23
+10780fc4: bd400120     	ldr	s0, [x9]
+10780fc8: 1e210800     	fmul	s0, s0, s1
+10780fcc: 1e210901     	fmul	s1, s8, s1
+10780fd0: 1e38000a     	fcvtzs	w10, s0
+10780fd4: 1e38002b     	fcvtzs	w11, s1
+10780fd8: 6b0b015f     	cmp	w10, w11
+10780fdc: 54fffec1     	b.ne	0x10780fb4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd778>
+10780fe0: 1e2702e1     	fmov	s1, w23
+10780fe4: bd400520     	ldr	s0, [x9, #0x4]
+10780fe8: 1e210800     	fmul	s0, s0, s1
+10780fec: 1e210921     	fmul	s1, s9, s1
+10780ff0: 1e38000a     	fcvtzs	w10, s0
+10780ff4: 1e38002b     	fcvtzs	w11, s1
+10780ff8: 6b0b015f     	cmp	w10, w11
+10780ffc: 54fffdc1     	b.ne	0x10780fb4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd778>
+10781000: 1e2702e1     	fmov	s1, w23
+10781004: bd400920     	ldr	s0, [x9, #0x8]
+10781008: 1e210800     	fmul	s0, s0, s1
+1078100c: 1e210941     	fmul	s1, s10, s1
+10781010: 1e38000a     	fcvtzs	w10, s0
+10781014: 1e38002b     	fcvtzs	w11, s1
+10781018: 6b0b015f     	cmp	w10, w11
+1078101c: 54fffcc1     	b.ne	0x10780fb4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd778>
+10781020: 1e2702e1     	fmov	s1, w23
+10781024: bd400d20     	ldr	s0, [x9, #0xc]
+10781028: 1e210800     	fmul	s0, s0, s1
+1078102c: 1e210961     	fmul	s1, s11, s1
+10781030: 1e38000a     	fcvtzs	w10, s0
+10781034: 1e38002b     	fcvtzs	w11, s1
+10781038: 6b0b015f     	cmp	w10, w11
+1078103c: 54fffbc1     	b.ne	0x10780fb4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd778>
+10781040: f940092a     	ldr	x10, [x9, #0x10]
+10781044: eb13015f     	cmp	x10, x19
+10781048: 54fffb61     	b.ne	0x10780fb4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd778>
+1078104c: 91008128     	add	x8, x9, #0x20
+10781050: 14000040     	b	0x10781150 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd914>
+10781054: f85683a9     	ldur	x9, [x29, #-0x98]
+10781058: eb09011f     	cmp	x8, x9
+1078105c: 54000102     	b.hs	0x1078107c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd840>
+10781060: 9100a114     	add	x20, x8, #0x28
+10781064: 2d002508     	stp	s8, s9, [x8]
+10781068: 2d012d0a     	stp	s10, s11, [x8, #0x8]
+1078106c: f9000913     	str	x19, [x8, #0x10]
+10781070: 7900311f     	strh	wzr, [x8, #0x18]
+10781074: b900211f     	str	wzr, [x8, #0x20]
+10781078: 14000033     	b	0x10781144 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd908>
+1078107c: cb1c0119     	sub	x25, x8, x28
+10781080: b202e7ea     	mov	x10, #-0x3333333333333334 // =-3689348814741910324
+10781084: b203e7eb     	mov	x11, #0x6666666666666666 // =7378697629483820646
+10781088: 9343ff28     	asr	x8, x25, #3
+1078108c: f29999aa     	movk	x10, #0xcccd
+10781090: f2e0cccb     	movk	x11, #0x666, lsl #48
+10781094: 9b0a7d18     	mul	x24, x8, x10
+10781098: 91000708     	add	x8, x24, #0x1
+1078109c: eb0b011f     	cmp	x8, x11
+107810a0: 54002508     	b.hi	0x10781540 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddd04>
+107810a4: cb1c0129     	sub	x9, x9, x28
+107810a8: 9343fd29     	asr	x9, x9, #3
+107810ac: 9b0a7d29     	mul	x9, x9, x10
+107810b0: d37ff92a     	lsl	x10, x9, #1
+107810b4: eb08015f     	cmp	x10, x8
+107810b8: 9a888148     	csel	x8, x10, x8, hi
+107810bc: b200e7ea     	mov	x10, #0x3333333333333333 // =3689348814741910323
+107810c0: f2e0666a     	movk	x10, #0x333, lsl #48
+107810c4: eb0a013f     	cmp	x9, x10
+107810c8: 9a8b3114     	csel	x20, x8, x11, lo
+107810cc: b203e7e8     	mov	x8, #0x6666666666666666 // =7378697629483820646
+107810d0: f2e0ccc8     	movk	x8, #0x666, lsl #48
+107810d4: b40000f4     	cbz	x20, 0x107810f0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd8b4>
+107810d8: eb08029f     	cmp	x20, x8
+107810dc: 540023e8     	b.hi	0x10781558 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddd1c>
+107810e0: 8b140a88     	add	x8, x20, x20, lsl #2
+107810e4: d37df100     	lsl	x0, x8, #3
+107810e8: 94b94cde     	bl	0x135d4460 <_Znwm@plt>
+107810ec: 14000002     	b	0x107810f4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd8b8>
+107810f0: aa1f03e0     	mov	x0, xzr
+107810f4: 52800509     	mov	w9, #0x28               // =40
+107810f8: aa1c03e1     	mov	x1, x28
+107810fc: aa1903e2     	mov	x2, x25
+10781100: 9b090308     	madd	x8, x24, x9, x0
+10781104: 9b090298     	madd	x24, x20, x9, x0
+10781108: f9000913     	str	x19, [x8, #0x10]
+1078110c: cb190113     	sub	x19, x8, x25
+10781110: 9100a114     	add	x20, x8, #0x28
+10781114: aa1303e0     	mov	x0, x19
+10781118: 2d002508     	stp	s8, s9, [x8]
+1078111c: 2d012d0a     	stp	s10, s11, [x8, #0x8]
+10781120: 7900311f     	strh	wzr, [x8, #0x18]
+10781124: b900211f     	str	wzr, [x8, #0x20]
+10781128: 94b97cf2     	bl	0x135e04f0 <memcpy@plt>
+1078112c: a935d3b3     	stp	x19, x20, [x29, #-0xa8]
+10781130: f81683b8     	stur	x24, [x29, #-0x98]
+10781134: b400007c     	cbz	x28, 0x10781140 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd904>
+10781138: aa1c03e0     	mov	x0, x28
+1078113c: 94b94c79     	bl	0x135d4320 <_ZdlPv@plt>
+10781140: b940d7f8     	ldr	w24, [sp, #0xd4]
+10781144: f81603b4     	stur	x20, [x29, #-0xa0]
+10781148: d1002288     	sub	x8, x20, #0x8
+1078114c: b940eff4     	ldr	w20, [sp, #0xec]
+10781150: b9400109     	ldr	w9, [x8]
+10781154: 52800039     	mov	w25, #0x1               // =1
+10781158: 11000529     	add	w9, w9, #0x1
+1078115c: b9000109     	str	w9, [x8]
+10781160: f85783b3     	ldur	x19, [x29, #-0x88]
+10781164: b4ffdc33     	cbz	x19, 0x10780ce8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd4ac>
+10781168: 91002261     	add	x1, x19, #0x8
+1078116c: 92800000     	mov	x0, #-0x1               // =-1
+10781170: 960458f4     	bl	0x8897540 <_ZN10astc_codec13InfillWeightsERKNSt6__ndk16vectorIiNS0_9allocatorIiEEEENS_9FootprintEii+0x46b8>
+10781174: b5ffdba0     	cbnz	x0, 0x10780ce8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd4ac>
+10781178: f9400268     	ldr	x8, [x19]
+1078117c: aa1303e0     	mov	x0, x19
+10781180: f9400908     	ldr	x8, [x8, #0x10]
+10781184: d63f0100     	blr	x8
+10781188: aa1303e0     	mov	x0, x19
+1078118c: 94b94cd9     	bl	0x135d44f0 <_ZNSt6__ndk119__shared_weak_count14__release_weakEv@plt>
+10781190: 17fffed6     	b	0x10780ce8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd4ac>
+10781194: b5001ee9     	cbnz	x9, 0x10781570 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddd34>
+10781198: d37df289     	lsl	x9, x20, #3
+1078119c: b8696908     	ldr	w8, [x8, x9]
+107811a0: 35ffca08     	cbnz	w8, 0x10780ae0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd2a4>
+107811a4: 52800039     	mov	w25, #0x1               // =1
+107811a8: 17fffe70     	b	0x10780b68 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd32c>
+107811ac: f9401be2     	ldr	x2, [sp, #0x30]
+107811b0: d102a3a0     	sub	x0, x29, #0xa8
+107811b4: d0f96901     	adrp	x1, 0x34a3000 <_ZTSNSt6__ndk110__function6__baseIFblEEE+0x2db1b>
+107811b8: 910d4021     	add	x1, x1, #0x350
+107811bc: 940006d0     	bl	0x10782cfc <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47df4c0>
+107811c0: b9400008     	ldr	w8, [x0]
+107811c4: 2a1f03f5     	mov	w21, wzr
+107811c8: 2a1f03f9     	mov	w25, wzr
+107811cc: 11019108     	add	w8, w8, #0x64
+107811d0: 52a85909     	mov	w9, #0x42c80000         // =1120403456
+107811d4: b9000008     	str	w8, [x0]
+107811d8: 1e27012d     	fmov	s13, w9
+107811dc: 14000006     	b	0x107811f4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd9b8>
+107811e0: 2a1f03f5     	mov	w21, wzr
+107811e4: 2a1f03f9     	mov	w25, wzr
+107811e8: f94027f8     	ldr	x24, [sp, #0x48]
+107811ec: b94057fa     	ldr	w26, [sp, #0x54]
+107811f0: b94047fc     	ldr	w28, [sp, #0x44]
+107811f4: b940b7e8     	ldr	w8, [sp, #0xb4]
+107811f8: f9405fe9     	ldr	x9, [sp, #0xb8]
+107811fc: a9377fbf     	stp	xzr, xzr, [x29, #-0x90]
+10781200: 7200011f     	tst	w8, #0x1
+10781204: 52800088     	mov	w8, #0x4                // =4
+10781208: 1e2d1dc0     	fcsel	s0, s14, s13, ne
+1078120c: 1e220101     	scvtf	s1, w8
+10781210: f94057e8     	ldr	x8, [sp, #0xa8]
+10781214: 0b080128     	add	w8, w9, w8
+10781218: 1e2039a0     	fsub	s0, s13, s0
+1078121c: 12000113     	and	w19, w8, #0x1
+10781220: 529999a8     	mov	w8, #0xcccd             // =52429
+10781224: 72a7d988     	movk	w8, #0x3ecc, lsl #16
+10781228: 1e270102     	fmov	s2, w8
+1078122c: 52933348     	mov	w8, #0x999a             // =39322
+10781230: 72a7e328     	movk	w8, #0x3f19, lsl #16
+10781234: 1e210800     	fmul	s0, s0, s1
+10781238: 1e220381     	scvtf	s1, w28
+1078123c: 1e211800     	fdiv	s0, s0, s1
+10781240: 1e220261     	scvtf	s1, w19
+10781244: 1e2c3821     	fsub	s1, s1, s12
+10781248: 1e220821     	fmul	s1, s1, s2
+1078124c: 1e212800     	fadd	s0, s0, s1
+10781250: 1e270101     	fmov	s1, w8
+10781254: 1e212010     	fcmpe	s0, s1
+10781258: 1a9fd7e8     	cset	w8, gt
+1078125c: 7100011f     	cmp	w8, #0x0
+10781260: 52933348     	mov	w8, #0x999a             // =39322
+10781264: 72b7e328     	movk	w8, #0xbf19, lsl #16
+10781268: 1e270101     	fmov	s1, w8
+1078126c: 52800028     	mov	w8, #0x1                // =1
+10781270: 1a880508     	cinc	w8, w8, ne
+10781274: 1e212010     	fcmpe	s0, s1
+10781278: 1a8843f4     	csel	w20, wzr, w8, mi
+1078127c: f9403fe0     	ldr	x0, [sp, #0x78]
+10781280: f001d381     	adrp	x1, 0x141f4000 <_ZN4Json5Value4nullE+0x177c60>
+10781284: 91126021     	add	x1, x1, #0x498
+10781288: 52800022     	mov	w2, #0x1                // =1
+1078128c: 941561b8     	bl	0x10cd996c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4d36130>
+10781290: a975a7a8     	ldp	x8, x9, [x29, #-0xa8]
+10781294: f81803a0     	stur	x0, [x29, #-0x80]
+10781298: 781883bf     	sturh	wzr, [x29, #-0x78]
+1078129c: eb09011f     	cmp	x8, x9
+107812a0: 54000200     	b.eq	0x107812e0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddaa4>
+107812a4: 2a1f03ea     	mov	w10, wzr
+107812a8: 14000004     	b	0x107812b8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dda7c>
+107812ac: 9100a108     	add	x8, x8, #0x28
+107812b0: eb09011f     	cmp	x8, x9
+107812b4: 54000140     	b.eq	0x107812dc <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddaa0>
+107812b8: b940210b     	ldr	w11, [x8, #0x20]
+107812bc: 6b0a017f     	cmp	w11, w10
+107812c0: 54ffff6d     	b.le	0x107812ac <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dda70>
+107812c4: 3dc00100     	ldr	q0, [x8]
+107812c8: 3cc0a101     	ldur	q1, [x8, #0xa]
+107812cc: 2a0b03ea     	mov	w10, w11
+107812d0: 3c9703a0     	stur	q0, [x29, #-0x90]
+107812d4: 3c97a3a1     	stur	q1, [x29, #-0x86]
+107812d8: 17fffff5     	b	0x107812ac <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dda70>
+107812dc: f85803a0     	ldur	x0, [x29, #-0x80]
+107812e0: 9409ceec     	bl	0x109f4e90 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4a51654>
+107812e4: 528000a1     	mov	w1, #0x5                // =5
+107812e8: 94292421     	bl	0x111ca36c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x5226b30>
+107812ec: 36000300     	tbz	w0, #0x0, 0x1078134c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddb10>
+107812f0: b940dfe8     	ldr	w8, [sp, #0xdc]
+107812f4: 1e220261     	scvtf	s1, w19
+107812f8: 1ac80ea8     	sdiv	w8, w21, w8
+107812fc: 1e220100     	scvtf	s0, w8
+10781300: 529999a8     	mov	w8, #0xcccd             // =52429
+10781304: 72a7b988     	movk	w8, #0x3dcc, lsl #16
+10781308: 1e270102     	fmov	s2, w8
+1078130c: 529999a8     	mov	w8, #0xcccd             // =52429
+10781310: 72a7c988     	movk	w8, #0x3e4c, lsl #16
+10781314: 1e270103     	fmov	s3, w8
+10781318: 1e220800     	fmul	s0, s0, s2
+1078131c: 1e230821     	fmul	s1, s1, s3
+10781320: 1e212800     	fadd	s0, s0, s1
+10781324: 1e2c2010     	fcmpe	s0, s12
+10781328: 1a9f57e8     	cset	w8, mi
+1078132c: 7100011f     	cmp	w8, #0x0
+10781330: 528cccc8     	mov	w8, #0x6666             // =26214
+10781334: 72a7ecc8     	movk	w8, #0x3f66, lsl #16
+10781338: 1e270101     	fmov	s1, w8
+1078133c: 52800028     	mov	w8, #0x1                // =1
+10781340: 1a880508     	cinc	w8, w8, ne
+10781344: 1e212010     	fcmpe	s0, s1
+10781348: 1a88c3f4     	csel	w20, wzr, w8, gt
+1078134c: 294ca3f5     	ldp	w21, w8, [sp, #0x64]
+10781350: f9405fea     	ldr	x10, [sp, #0xb8]
+10781354: b94073e9     	ldr	w9, [sp, #0x70]
+10781358: 4b080148     	sub	w8, w10, w8
+1078135c: 1b082509     	madd	w9, w8, w8, w9
+10781360: b94063e8     	ldr	w8, [sp, #0x60]
+10781364: 6b08013f     	cmp	w9, w8
+10781368: 7a408a60     	ccmp	w19, #0x0, #0x0, hi
+1078136c: 1a9f17e8     	cset	w8, eq
+10781370: b7f8086a     	tbnz	x10, #0x3f, 0x1078147c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddc40>
+10781374: b9405fea     	ldr	w10, [sp, #0x5c]
+10781378: 6b0a013f     	cmp	w9, w10
+1078137c: 54000802     	b.hs	0x1078147c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddc40>
+10781380: 370007e8     	tbnz	w8, #0x0, 0x1078147c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddc40>
+10781384: 71000a9f     	cmp	w20, #0x2
+10781388: 52801b88     	mov	w8, #0xdc               // =220
+1078138c: 52801fe9     	mov	w9, #0xff               // =255
+10781390: 1a880128     	csel	w8, w9, w8, eq
+10781394: 7100029f     	cmp	w20, #0x0
+10781398: 52801689     	mov	w9, #0xb4               // =180
+1078139c: 1a880128     	csel	w8, w9, w8, eq
+107813a0: 1e2702e1     	fmov	s1, w23
+107813a4: d10243a0     	sub	x0, x29, #0x90
+107813a8: 1e220100     	scvtf	s0, w8
+107813ac: 2d6f13a3     	ldp	s3, s4, [x29, #-0x88]
+107813b0: 52a7f008     	mov	w8, #0x3f800000         // =1065353216
+107813b4: b817c3a8     	stur	w8, [x29, #-0x84]
+107813b8: 1e211800     	fdiv	s0, s0, s1
+107813bc: 2d6e0ba1     	ldp	s1, s2, [x29, #-0x90]
+107813c0: 1e200821     	fmul	s1, s1, s0
+107813c4: 1e200842     	fmul	s2, s2, s0
+107813c8: 1e200863     	fmul	s3, s3, s0
+107813cc: 1e200880     	fmul	s0, s4, s0
+107813d0: 2d2e0ba1     	stp	s1, s2, [x29, #-0x90]
+107813d4: bc1783a3     	stur	s3, [x29, #-0x88]
+107813d8: 94b6e1bb     	bl	0x13539ac4 <_ZdaPv+0x16e70>
+107813dc: 2a0003f3     	mov	w19, w0
+107813e0: b40000f8     	cbz	x24, 0x107813fc <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddbc0>
+107813e4: f9401fe8     	ldr	x8, [sp, #0x38]
+107813e8: f94043e9     	ldr	x9, [sp, #0x80]
+107813ec: b8697908     	ldr	w8, [x8, x9, lsl #2]
+107813f0: 6b13011f     	cmp	w8, w19
+107813f4: 54000101     	b.ne	0x10781414 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddbd8>
+107813f8: 14000021     	b	0x1078147c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddc40>
+107813fc: b94043e8     	ldr	w8, [sp, #0x40]
+10781400: b9405be9     	ldr	w9, [sp, #0x58]
+10781404: 6b08027f     	cmp	w19, w8
+10781408: 1a9f17e8     	cset	w8, eq
+1078140c: 0a290108     	bic	w8, w8, w9
+10781410: 37000368     	tbnz	w8, #0x0, 0x1078147c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddc40>
+10781414: f94013e8     	ldr	x8, [sp, #0x20]
+10781418: b4000128     	cbz	x8, 0x1078143c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddc00>
+1078141c: f9400108     	ldr	x8, [x8]
+10781420: f94043e9     	ldr	x9, [sp, #0x80]
+10781424: 781883bb     	sturh	w27, [x29, #-0x78]
+10781428: 3cd7a3a0     	ldur	q0, [x29, #-0x86]
+1078142c: 3cd703a1     	ldur	q1, [x29, #-0x90]
+10781430: 8b091508     	add	x8, x8, x9, lsl #5
+10781434: 3c80a100     	stur	q0, [x8, #0xa]
+10781438: 3d800101     	str	q1, [x8]
+1078143c: b40000d8     	cbz	x24, 0x10781454 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddc18>
+10781440: aa1803e0     	mov	x0, x24
+10781444: 2a1303e1     	mov	w1, w19
+10781448: f94057e2     	ldr	x2, [sp, #0xa8]
+1078144c: f9405fe3     	ldr	x3, [sp, #0xb8]
+10781450: 9428a3ef     	bl	0x111aa40c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x5206bd0>
+10781454: b94077e8     	ldr	w8, [sp, #0x74]
+10781458: 34000128     	cbz	w8, 0x1078147c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddc40>
+1078145c: f9404fe8     	ldr	x8, [sp, #0x98]
+10781460: f94043ea     	ldr	x10, [sp, #0x80]
+10781464: a9402508     	ldp	x8, x9, [x8]
+10781468: cb080129     	sub	x9, x9, x8
+1078146c: eb890d5f     	cmp	x10, x9, asr #3
+10781470: 540008c2     	b.hs	0x10781588 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddd4c>
+10781474: d37df149     	lsl	x9, x10, #3
+10781478: b8296913     	str	w19, [x8, x9]
+1078147c: f85403b3     	ldur	x19, [x29, #-0xc0]
+10781480: b4000173     	cbz	x19, 0x107814ac <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddc70>
+10781484: 91002261     	add	x1, x19, #0x8
+10781488: 92800000     	mov	x0, #-0x1               // =-1
+1078148c: 9604582d     	bl	0x8897540 <_ZN10astc_codec13InfillWeightsERKNSt6__ndk16vectorIiNS0_9allocatorIiEEEENS_9FootprintEii+0x46b8>
+10781490: b50000e0     	cbnz	x0, 0x107814ac <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddc70>
+10781494: f9400268     	ldr	x8, [x19]
+10781498: aa1303e0     	mov	x0, x19
+1078149c: f9400908     	ldr	x8, [x8, #0x10]
+107814a0: d63f0100     	blr	x8
+107814a4: aa1303e0     	mov	x0, x19
+107814a8: 94b94c12     	bl	0x135d44f0 <_ZNSt6__ndk119__shared_weak_count14__release_weakEv@plt>
+107814ac: f9404ffb     	ldr	x27, [sp, #0x98]
+107814b0: f94047eb     	ldr	x11, [sp, #0x88]
+107814b4: f94057ec     	ldr	x12, [sp, #0xa8]
+107814b8: f9405fed     	ldr	x13, [sp, #0xb8]
+107814bc: 1e2041ae     	fmov	s14, s13
+107814c0: 910005ad     	add	x13, x13, #0x1
+107814c4: 2a1903ee     	mov	w14, w25
+107814c8: 6b0d02bf     	cmp	w21, w13
+107814cc: 54ffb161     	b.ne	0x10780af8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd2bc>
+107814d0: 17fffd70     	b	0x10780a90 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dd254>
+107814d4: f85583b8     	ldur	x24, [x29, #-0xa8]
+107814d8: b4000078     	cbz	x24, 0x107814e4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddca8>
+107814dc: aa1803e0     	mov	x0, x24
+107814e0: 94b94b90     	bl	0x135d4320 <_ZdlPv@plt>
+107814e4: d101c3b3     	sub	x19, x29, #0x70
+107814e8: 91004260     	add	x0, x19, #0x10
+107814ec: 94b5b4ff     	bl	0x134ee8e8 <Java_com_mojang_minecraftpe_FilePickerManager_nativeDirectoryPickResult+0x185cda0>
+107814f0: 91002260     	add	x0, x19, #0x8
+107814f4: 94b5b4fd     	bl	0x134ee8e8 <Java_com_mojang_minecraftpe_FilePickerManager_nativeDirectoryPickResult+0x185cda0>
+107814f8: f94003e8     	ldr	x8, [sp]
+107814fc: f9401508     	ldr	x8, [x8, #0x28]
+10781500: f85b03a9     	ldur	x9, [x29, #-0x50]
+10781504: eb09011f     	cmp	x8, x9
+10781508: 54000d81     	b.ne	0x107816b8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde7c>
+1078150c: 52800020     	mov	w0, #0x1                // =1
+10781510: 9106c3ff     	add	sp, sp, #0x1b0
+10781514: a9494ff4     	ldp	x20, x19, [sp, #0x90]
+10781518: a94857f6     	ldp	x22, x21, [sp, #0x80]
+1078151c: a9475ff8     	ldp	x24, x23, [sp, #0x70]
+10781520: a94667fa     	ldp	x26, x25, [sp, #0x60]
+10781524: a9456ffc     	ldp	x28, x27, [sp, #0x50]
+10781528: a9447bfd     	ldp	x29, x30, [sp, #0x40]
+1078152c: 6d4323e9     	ldp	d9, d8, [sp, #0x30]
+10781530: 6d422beb     	ldp	d11, d10, [sp, #0x20]
+10781534: 6d4133ed     	ldp	d13, d12, [sp, #0x10]
+10781538: fc4a07ee     	ldr	d14, [sp], #0xa0
+1078153c: d65f03c0     	ret
+10781540: f94003e8     	ldr	x8, [sp]
+10781544: f9401508     	ldr	x8, [x8, #0x28]
+10781548: f85b03a9     	ldur	x9, [x29, #-0x50]
+1078154c: eb09011f     	cmp	x8, x9
+10781550: 54000b41     	b.ne	0x107816b8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde7c>
+10781554: 94002b69     	bl	0x1078c2f8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47e8abc>
+10781558: f94003e8     	ldr	x8, [sp]
+1078155c: f9401508     	ldr	x8, [x8, #0x28]
+10781560: f85b03a9     	ldur	x9, [x29, #-0x50]
+10781564: eb09011f     	cmp	x8, x9
+10781568: 54000a81     	b.ne	0x107816b8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde7c>
+1078156c: 96048a89     	bl	0x88a3f90 <Java_com_mojang_minecraftpe_MainActivity_nativeSetIntegrityTokenErrorMessage+0x2800>
+10781570: f94003e8     	ldr	x8, [sp]
+10781574: f9401508     	ldr	x8, [x8, #0x28]
+10781578: f85b03a9     	ldur	x9, [x29, #-0x50]
+1078157c: eb09011f     	cmp	x8, x9
+10781580: 540009c1     	b.ne	0x107816b8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde7c>
+10781584: 94002b62     	bl	0x1078c30c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47e8ad0>
+10781588: f94003e8     	ldr	x8, [sp]
+1078158c: f9401508     	ldr	x8, [x8, #0x28]
+10781590: f85b03a9     	ldur	x9, [x29, #-0x50]
+10781594: eb09011f     	cmp	x8, x9
+10781598: 54000901     	b.ne	0x107816b8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde7c>
+1078159c: 94002b5c     	bl	0x1078c30c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47e8ad0>
+107815a0: aa0003f3     	mov	x19, x0
+107815a4: 14000036     	b	0x1078167c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde40>
+107815a8: aa0003f3     	mov	x19, x0
+107815ac: 14000034     	b	0x1078167c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde40>
+107815b0: aa0003f3     	mov	x19, x0
+107815b4: 14000035     	b	0x10781688 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde4c>
+107815b8: aa0003f3     	mov	x19, x0
+107815bc: 14000030     	b	0x1078167c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde40>
+107815c0: 14000014     	b	0x10781610 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dddd4>
+107815c4: 14000013     	b	0x10781610 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dddd4>
+107815c8: 14000012     	b	0x10781610 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dddd4>
+107815cc: 14000011     	b	0x10781610 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dddd4>
+107815d0: aa0003f3     	mov	x19, x0
+107815d4: 1400002a     	b	0x1078167c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde40>
+107815d8: 1400000e     	b	0x10781610 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dddd4>
+107815dc: 1400000d     	b	0x10781610 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dddd4>
+107815e0: 1400000c     	b	0x10781610 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dddd4>
+107815e4: 1400000b     	b	0x10781610 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dddd4>
+107815e8: aa0003f3     	mov	x19, x0
+107815ec: 14000024     	b	0x1078167c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde40>
+107815f0: 1400000a     	b	0x10781618 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddddc>
+107815f4: 14000009     	b	0x10781618 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddddc>
+107815f8: 14000008     	b	0x10781618 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddddc>
+107815fc: 14000007     	b	0x10781618 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddddc>
+10781600: 14000006     	b	0x10781618 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddddc>
+10781604: 14000005     	b	0x10781618 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddddc>
+10781608: 14000004     	b	0x10781618 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddddc>
+1078160c: 14000003     	b	0x10781618 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47ddddc>
+10781610: aa0003f3     	mov	x19, x0
+10781614: 1400000e     	b	0x1078164c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde10>
+10781618: f85783b4     	ldur	x20, [x29, #-0x88]
+1078161c: aa0003f3     	mov	x19, x0
+10781620: b4000174     	cbz	x20, 0x1078164c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde10>
+10781624: 91002281     	add	x1, x20, #0x8
+10781628: 92800000     	mov	x0, #-0x1               // =-1
+1078162c: 960457c5     	bl	0x8897540 <_ZN10astc_codec13InfillWeightsERKNSt6__ndk16vectorIiNS0_9allocatorIiEEEENS_9FootprintEii+0x46b8>
+10781630: b50000e0     	cbnz	x0, 0x1078164c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde10>
+10781634: f9400288     	ldr	x8, [x20]
+10781638: aa1403e0     	mov	x0, x20
+1078163c: f9400908     	ldr	x8, [x8, #0x10]
+10781640: d63f0100     	blr	x8
+10781644: aa1403e0     	mov	x0, x20
+10781648: 94b94baa     	bl	0x135d44f0 <_ZNSt6__ndk119__shared_weak_count14__release_weakEv@plt>
+1078164c: f85403b4     	ldur	x20, [x29, #-0xc0]
+10781650: b4000174     	cbz	x20, 0x1078167c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde40>
+10781654: 91002281     	add	x1, x20, #0x8
+10781658: 92800000     	mov	x0, #-0x1               // =-1
+1078165c: 960457b9     	bl	0x8897540 <_ZN10astc_codec13InfillWeightsERKNSt6__ndk16vectorIiNS0_9allocatorIiEEEENS_9FootprintEii+0x46b8>
+10781660: b50000e0     	cbnz	x0, 0x1078167c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde40>
+10781664: f9400288     	ldr	x8, [x20]
+10781668: aa1403e0     	mov	x0, x20
+1078166c: f9400908     	ldr	x8, [x8, #0x10]
+10781670: d63f0100     	blr	x8
+10781674: aa1403e0     	mov	x0, x20
+10781678: 94b94b9e     	bl	0x135d44f0 <_ZNSt6__ndk119__shared_weak_count14__release_weakEv@plt>
+1078167c: f85583a0     	ldur	x0, [x29, #-0xa8]
+10781680: b4000040     	cbz	x0, 0x10781688 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde4c>
+10781684: 94b94b27     	bl	0x135d4320 <_ZdlPv@plt>
+10781688: d101c3b4     	sub	x20, x29, #0x70
+1078168c: 91004280     	add	x0, x20, #0x10
+10781690: 94b5b496     	bl	0x134ee8e8 <Java_com_mojang_minecraftpe_FilePickerManager_nativeDirectoryPickResult+0x185cda0>
+10781694: 91002280     	add	x0, x20, #0x8
+10781698: 94b5b494     	bl	0x134ee8e8 <Java_com_mojang_minecraftpe_FilePickerManager_nativeDirectoryPickResult+0x185cda0>
+1078169c: f94003e8     	ldr	x8, [sp]
+107816a0: f9401508     	ldr	x8, [x8, #0x28]
+107816a4: f85b03a9     	ldur	x9, [x29, #-0x50]
+107816a8: eb09011f     	cmp	x8, x9
+107816ac: 54000061     	b.ne	0x107816b8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dde7c>
+107816b0: aa1303e0     	mov	x0, x19
+107816b4: 96045820     	bl	0x8897734 <_ZN10astc_codec13InfillWeightsERKNSt6__ndk16vectorIiNS0_9allocatorIiEEEENS_9FootprintEii+0x48ac>
+107816b8: 94b97b96     	bl	0x135e0510 <__stack_chk_fail@plt>

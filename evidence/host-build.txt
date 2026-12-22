@@ -1,0 +1,27 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/c++
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/map131/build-host
+[1/13] Building CXX object CMakeFiles/map3d_core.dir/src/saved_map.cpp.o
+[2/13] Building CXX object CMakeFiles/saved_map_tests.dir/tests/saved_map_test.cpp.o
+[3/13] Building CXX object CMakeFiles/live_mesh_tests.dir/tests/live_mesh_test.cpp.o
+[4/13] Building CXX object CMakeFiles/depth_tests.dir/tests/depth_test.cpp.o
+[5/13] Building CXX object CMakeFiles/map3d_core.dir/src/live_mesh.cpp.o
+[6/13] Building CXX object CMakeFiles/map3d_core.dir/src/render_plan.cpp.o
+[7/13] Building CXX object CMakeFiles/voxel_tests.dir/tests/test.cpp.o
+[8/13] Building CXX object CMakeFiles/map3d_core.dir/src/voxel.cpp.o
+[9/13] Linking CXX static library libmap3d_core.a
+[10/13] Linking CXX executable live_mesh_tests
+[11/13] Linking CXX executable depth_tests
+[12/13] Linking CXX executable voxel_tests
+[13/13] Linking CXX executable saved_map_tests

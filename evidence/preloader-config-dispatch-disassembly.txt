@@ -1,0 +1,194 @@
+
+/tmp/mapdeps/libpreloader.so:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+00000000000733a4 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_>:
+   733a4: d103c3ff     	sub	sp, sp, #0xf0
+   733a8: a9097bfd     	stp	x29, x30, [sp, #0x90]
+   733ac: f90053fb     	str	x27, [sp, #0xa0]
+   733b0: a90b67fa     	stp	x26, x25, [sp, #0xb0]
+   733b4: a90c5ff8     	stp	x24, x23, [sp, #0xc0]
+   733b8: a90d57f6     	stp	x22, x21, [sp, #0xd0]
+   733bc: a90e4ff4     	stp	x20, x19, [sp, #0xe0]
+   733c0: 910243fd     	add	x29, sp, #0x90
+   733c4: d53bd059     	mrs	x25, TPIDR_EL0
+   733c8: f9401728     	ldr	x8, [x25, #0x28]
+   733cc: f81f83a8     	stur	x8, [x29, #-0x8]
+   733d0: b4001140     	cbz	x0, 0x735f8 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x254>
+   733d4: aa0103f3     	mov	x19, x1
+   733d8: b4001101     	cbz	x1, 0x735f8 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x254>
+   733dc: d0fffd48     	adrp	x8, 0x1d000 <stbi__process_marker.tag.77+0x233>
+   733e0: 9128d108     	add	x8, x8, #0xa34
+   733e4: f100005f     	cmp	x2, #0x0
+   733e8: aa0003f4     	mov	x20, x0
+   733ec: 9a820115     	csel	x21, x8, x2, eq
+   733f0: f90023ff     	str	xzr, [sp, #0x40]
+   733f4: d503201f     	nop
+   733f8: 10478040     	adr	x0, 0x102400 <_ZN2pl7runtime12_GLOBAL__N_114g_modMenuMutexE>
+   733fc: 940200ed     	bl	0xf37b0 <_ZNSt6__ndk15mutex4lockEv@plt>
+   73400: d503201f     	nop
+   73404: 10477d28     	adr	x8, 0x1023a8 <_ZN2pl7runtime12_GLOBAL__N_119g_registeredModulesE>
+   73408: a9406116     	ldp	x22, x24, [x8]
+   7340c: eb1802df     	cmp	x22, x24
+   73410: 54000ae0     	b.eq	0x7356c <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x1c8>
+   73414: aa1403e0     	mov	x0, x20
+   73418: 94020136     	bl	0xf38f0 <strlen@plt>
+   7341c: aa0003f7     	mov	x23, x0
+   73420: 910282d6     	add	x22, x22, #0xa0
+   73424: 14000005     	b	0x73438 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x94>
+   73428: 9105c348     	add	x8, x26, #0x170
+   7342c: 9105c2d6     	add	x22, x22, #0x170
+   73430: eb18011f     	cmp	x8, x24
+   73434: 540009c0     	b.eq	0x7356c <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x1c8>
+   73438: aa1603fa     	mov	x26, x22
+   7343c: 38560f48     	ldrb	w8, [x26, #-0xa0]!
+   73440: f9400749     	ldr	x9, [x26, #0x8]
+   73444: d341fd0a     	lsr	x10, x8, #1
+   73448: 7200011f     	tst	w8, #0x1
+   7344c: 9a890142     	csel	x2, x10, x9, eq
+   73450: eb17005f     	cmp	x2, x23
+   73454: 54fffea1     	b.ne	0x73428 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x84>
+   73458: f85702c9     	ldur	x9, [x22, #-0x90]
+   7345c: d1027eca     	sub	x10, x22, #0x9f
+   73460: 7200011f     	tst	w8, #0x1
+   73464: aa1403e1     	mov	x1, x20
+   73468: 9a890140     	csel	x0, x10, x9, eq
+   7346c: 940200e1     	bl	0xf37f0 <memcmp@plt>
+   73470: 35fffdc0     	cbnz	w0, 0x73428 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x84>
+   73474: a9466ad7     	ldp	x23, x26, [x22, #0x60]
+   73478: eb1a02ff     	cmp	x23, x26
+   7347c: 540003a0     	b.eq	0x734f0 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x14c>
+   73480: aa1303e0     	mov	x0, x19
+   73484: 9402011b     	bl	0xf38f0 <strlen@plt>
+   73488: aa0003f8     	mov	x24, x0
+   7348c: 910202f7     	add	x23, x23, #0x80
+   73490: 14000005     	b	0x734a4 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x100>
+   73494: 9102c368     	add	x8, x27, #0xb0
+   73498: 9102c2f7     	add	x23, x23, #0xb0
+   7349c: eb1a011f     	cmp	x8, x26
+   734a0: 54000280     	b.eq	0x734f0 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x14c>
+   734a4: aa1703fb     	mov	x27, x23
+   734a8: 38580f68     	ldrb	w8, [x27, #-0x80]!
+   734ac: f9400769     	ldr	x9, [x27, #0x8]
+   734b0: d341fd0a     	lsr	x10, x8, #1
+   734b4: 7200011f     	tst	w8, #0x1
+   734b8: 9a890149     	csel	x9, x10, x9, eq
+   734bc: eb18013f     	cmp	x9, x24
+   734c0: 54fffea1     	b.ne	0x73494 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0xf0>
+   734c4: f85902e9     	ldur	x9, [x23, #-0x70]
+   734c8: d101feea     	sub	x10, x23, #0x7f
+   734cc: 7200011f     	tst	w8, #0x1
+   734d0: aa1303e1     	mov	x1, x19
+   734d4: aa1803e2     	mov	x2, x24
+   734d8: 9a890140     	csel	x0, x10, x9, eq
+   734dc: 940200c5     	bl	0xf37f0 <memcmp@plt>
+   734e0: 35fffda0     	cbnz	w0, 0x73494 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0xf0>
+   734e4: aa1703e0     	mov	x0, x23
+   734e8: aa1503e1     	mov	x1, x21
+   734ec: 97fffb55     	bl	0x72240 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_externalEPKc>
+   734f0: f94012c0     	ldr	x0, [x22, #0x20]
+   734f4: b40000c0     	cbz	x0, 0x7350c <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x168>
+   734f8: eb0002df     	cmp	x22, x0
+   734fc: 540000c0     	b.eq	0x73514 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x170>
+   73500: f9400008     	ldr	x8, [x0]
+   73504: f9400908     	ldr	x8, [x8, #0x10]
+   73508: d63f0100     	blr	x8
+   7350c: f81e03a0     	stur	x0, [x29, #-0x20]
+   73510: 14000008     	b	0x73530 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x18c>
+   73514: d10103a8     	sub	x8, x29, #0x40
+   73518: f81e03a8     	stur	x8, [x29, #-0x20]
+   7351c: f94002c8     	ldr	x8, [x22]
+   73520: f9400d08     	ldr	x8, [x8, #0x18]
+   73524: d10103a1     	sub	x1, x29, #0x40
+   73528: aa1603e0     	mov	x0, x22
+   7352c: d63f0100     	blr	x8
+   73530: d10103a0     	sub	x0, x29, #0x40
+   73534: 910083e1     	add	x1, sp, #0x20
+   73538: d10103b6     	sub	x22, x29, #0x40
+   7353c: 94005850     	bl	0x8967c <_ZNSt6__ndk110__function12__value_funcIFvNS_17basic_string_viewIcNS_11char_traitsIcEEEES5_S5_EE4swapB8ne190000ERS7_>
+   73540: f85e03a0     	ldur	x0, [x29, #-0x20]
+   73544: eb16001f     	cmp	x0, x22
+   73548: 54000080     	b.eq	0x73558 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x1b4>
+   7354c: b4000100     	cbz	x0, 0x7356c <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x1c8>
+   73550: 52800508     	mov	w8, #0x28               // =40
+   73554: 14000003     	b	0x73560 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x1bc>
+   73558: 52800408     	mov	w8, #0x20               // =32
+   7355c: d10103a0     	sub	x0, x29, #0x40
+   73560: f9400009     	ldr	x9, [x0]
+   73564: f8686928     	ldr	x8, [x9, x8]
+   73568: d63f0100     	blr	x8
+   7356c: d503201f     	nop
+   73570: 10477480     	adr	x0, 0x102400 <_ZN2pl7runtime12_GLOBAL__N_114g_modMenuMutexE>
+   73574: 94020097     	bl	0xf37d0 <_ZNSt6__ndk15mutex6unlockEv@plt>
+   73578: f94023f6     	ldr	x22, [sp, #0x40]
+   7357c: b40003f6     	cbz	x22, 0x735f8 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x254>
+   73580: aa1403e0     	mov	x0, x20
+   73584: 940200db     	bl	0xf38f0 <strlen@plt>
+   73588: aa0003f7     	mov	x23, x0
+   7358c: aa1303e0     	mov	x0, x19
+   73590: 940200d8     	bl	0xf38f0 <strlen@plt>
+   73594: aa0003f8     	mov	x24, x0
+   73598: aa1503e0     	mov	x0, x21
+   7359c: 940200d5     	bl	0xf38f0 <strlen@plt>
+   735a0: a93c5fb4     	stp	x20, x23, [x29, #-0x40]
+   735a4: a90163f3     	stp	x19, x24, [sp, #0x10]
+   735a8: a90003f5     	stp	x21, x0, [sp]
+   735ac: f94002c8     	ldr	x8, [x22]
+   735b0: f9401908     	ldr	x8, [x8, #0x30]
+   735b4: d10103a1     	sub	x1, x29, #0x40
+   735b8: 910043e2     	add	x2, sp, #0x10
+   735bc: 910003e3     	mov	x3, sp
+   735c0: aa1603e0     	mov	x0, x22
+   735c4: d63f0100     	blr	x8
+   735c8: f94023e0     	ldr	x0, [sp, #0x40]
+   735cc: 910083e8     	add	x8, sp, #0x20
+   735d0: eb08001f     	cmp	x0, x8
+   735d4: 54000080     	b.eq	0x735e4 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x240>
+   735d8: b4000100     	cbz	x0, 0x735f8 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x254>
+   735dc: 52800508     	mov	w8, #0x28               // =40
+   735e0: 14000003     	b	0x735ec <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x248>
+   735e4: 52800408     	mov	w8, #0x20               // =32
+   735e8: 910083e0     	add	x0, sp, #0x20
+   735ec: f9400009     	ldr	x9, [x0]
+   735f0: f8686928     	ldr	x8, [x9, x8]
+   735f4: d63f0100     	blr	x8
+   735f8: f9401728     	ldr	x8, [x25, #0x28]
+   735fc: f85f83a9     	ldur	x9, [x29, #-0x8]
+   73600: eb09011f     	cmp	x8, x9
+   73604: 54000461     	b.ne	0x73690 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x2ec>
+   73608: a94e4ff4     	ldp	x20, x19, [sp, #0xe0]
+   7360c: f94053fb     	ldr	x27, [sp, #0xa0]
+   73610: a94d57f6     	ldp	x22, x21, [sp, #0xd0]
+   73614: a94c5ff8     	ldp	x24, x23, [sp, #0xc0]
+   73618: a94b67fa     	ldp	x26, x25, [sp, #0xb0]
+   7361c: a9497bfd     	ldp	x29, x30, [sp, #0x90]
+   73620: 9103c3ff     	add	sp, sp, #0xf0
+   73624: d65f03c0     	ret
+   73628: 14000001     	b	0x7362c <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x288>
+   7362c: aa0003f3     	mov	x19, x0
+   73630: d503201f     	nop
+   73634: 10476e60     	adr	x0, 0x102400 <_ZN2pl7runtime12_GLOBAL__N_114g_modMenuMutexE>
+   73638: 94020066     	bl	0xf37d0 <_ZNSt6__ndk15mutex6unlockEv@plt>
+   7363c: 14000003     	b	0x73648 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x2a4>
+   73640: 14000001     	b	0x73644 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x2a0>
+   73644: aa0003f3     	mov	x19, x0
+   73648: f94023e0     	ldr	x0, [sp, #0x40]
+   7364c: 910083e8     	add	x8, sp, #0x20
+   73650: eb08001f     	cmp	x0, x8
+   73654: 54000081     	b.ne	0x73664 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x2c0>
+   73658: 52800408     	mov	w8, #0x20               // =32
+   7365c: 910083e0     	add	x0, sp, #0x20
+   73660: 14000003     	b	0x7366c <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x2c8>
+   73664: b40000a0     	cbz	x0, 0x73678 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x2d4>
+   73668: 52800508     	mov	w8, #0x28               // =40
+   7366c: f9400009     	ldr	x9, [x0]
+   73670: f8686928     	ldr	x8, [x9, x8]
+   73674: d63f0100     	blr	x8
+   73678: f9401728     	ldr	x8, [x25, #0x28]
+   7367c: f85f83a9     	ldur	x9, [x29, #-0x8]
+   73680: eb09011f     	cmp	x8, x9
+   73684: 54000061     	b.ne	0x73690 <_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_+0x2ec>
+   73688: aa1303e0     	mov	x0, x19
+   7368c: 9401f09e     	bl	0xef904 <_Unwind_Resume>
+   73690: 94020044     	bl	0xf37a0 <__stack_chk_fail@plt>

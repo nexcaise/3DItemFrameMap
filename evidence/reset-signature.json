@@ -1,0 +1,15 @@
+{
+  "library": "libpreloader.so",
+  "sha256": "27879afa43167230ca826a2b399ac993c8703136fb6b756460148f0146cd9db8",
+  "build_id": "082a08c06a6f12c4c446a67cf6d79740a1055404",
+  "symbol": "_ZN2pl7runtime25SetRegisteredModuleConfigEPKcS2_S2_",
+  "rva": "0x733a4",
+  "symbol_size": 752,
+  "pattern": "FF C3 03 D1 FD 7B 09 A9 FB 53 00 F9 FA 67 0B A9 F8 5F 0C A9 F6 57 0D A9 F4 4F 0E A9 FD 43 02 91 59 D0 3B D5 28 17 40 F9 A8 83 1F F8 ? ? ? B4 F3 03 01 AA ? ? ? B4 ? ? ? ? 08 D1 28 91 5F 00 00 F1 F4 03 00 AA 15 01 82 9A FF 23 00 F9 1F 20 03 D5 ? ? ? ? ? ? ? ? 1F 20 03 D5 ? ? ? ? 16 61 40 A9 DF 02 18 EB ? ? ? 54 E0 03 14 AA ? ? ? ? F7 03 00 AA D6 82 02 91",
+  "bytes": 128,
+  "fixed_bytes": 99,
+  "matches": [
+    "0x733a4"
+  ],
+  "unwind_start": true
+}

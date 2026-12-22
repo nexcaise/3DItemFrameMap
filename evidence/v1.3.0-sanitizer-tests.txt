@@ -1,0 +1,14 @@
+Internal ctest changing into directory: /tmp/map13/build-sanitized
+Test project /tmp/map13/build-sanitized
+    Start 1: voxel_tests
+1/4 Test #1: voxel_tests ......................   Passed    0.85 sec
+    Start 2: saved_map_tests
+2/4 Test #2: saved_map_tests ..................   Passed    0.01 sec
+    Start 3: live_mesh_tests
+3/4 Test #3: live_mesh_tests ..................   Passed    0.27 sec
+    Start 4: depth_tests
+4/4 Test #4: depth_tests ......................   Passed    0.07 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   1.19 sec

@@ -1,0 +1,3 @@
+Internal ctest changing into directory: /tmp/map131/build-sanitize
+Test project /tmp/map131/build-sanitize
+    Start 1: voxel_tests

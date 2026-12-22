@@ -1,0 +1,25 @@
+-- The CXX compiler identification is Clang 19.0.1
+-- The ASM compiler identification is Clang with GNU-like command-line
+-- Found assembler: /tmp/ndk/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /tmp/ndk/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/map131/build-android
+[1/14] Building CXX object CMakeFiles/map3d_core.dir/src/saved_map.cpp.o
+[2/14] Building ASM object CMakeFiles/3DItemFrameMap.dir/src/mesh_end.S.o
+[3/14] Building CXX object CMakeFiles/map3d_core.dir/src/render_plan.cpp.o
+[4/14] Building CXX object CMakeFiles/3DItemFrameMap.dir/src/menu.cpp.o
+[5/14] Building CXX object CMakeFiles/3DItemFrameMap.dir/src/saved_map.cpp.o
+[6/14] Building CXX object CMakeFiles/3DItemFrameMap.dir/src/lifecycle.cpp.o
+[7/14] Building CXX object CMakeFiles/map3d_core.dir/src/live_mesh.cpp.o
+[8/14] Building CXX object CMakeFiles/3DItemFrameMap.dir/src/native_live.cpp.o
+[9/14] Building CXX object CMakeFiles/3DItemFrameMap.dir/src/render_plan.cpp.o
+[10/14] Building CXX object CMakeFiles/3DItemFrameMap.dir/src/live_mesh.cpp.o
+[11/14] Building CXX object CMakeFiles/3DItemFrameMap.dir/src/voxel.cpp.o
+[12/14] Linking CXX shared library lib3DItemFrameMap.so
+[13/14] Building CXX object CMakeFiles/map3d_core.dir/src/voxel.cpp.o
+[14/14] Linking CXX static library libmap3d_core.a

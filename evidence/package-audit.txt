@@ -1,0 +1,4 @@
+PASS: archive CRC, canonical root, manifest identity and exact compatibility filters, entry ELF64 AArch64 ET_DYN, one default-visible lifecycle entry, SONAME, external library byte equality.
+  1013: 0000000000075554    12 FUNC    GLOBAL DEFAULT   14 PLGetModRegistration
+Packaged ELF SHA256: 8606d24e4e46a32e314ebd2038daa854961a1d0184ac3023d174b1d11df525a7
+No Android device import or lifecycle execution was performed. Live voxel renderer replaces the foreground when captured terrain is ready; actual in-game rendering is not tested.

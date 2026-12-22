@@ -1,0 +1,212 @@
+[
+  {
+    "name": "RenderStage_render",
+    "rva": "0xac18de8",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "ItemFrameRenderer_render",
+    "rva": "0xab6f4e8",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "MapRenderer_drawSavedMap",
+    "rva": "0xaad0c90",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "Mesh_draw",
+    "rva": "0x117af1fc",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "Tessellator_vertexUV",
+    "rva": "0xac2b23c",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "Context_tessellator",
+    "rva": "0xae1842c",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "Tessellator_begin",
+    "rva": "0xac2af3c",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "Tessellator_color",
+    "rva": "0xac2afb8",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "Tessellator_normal",
+    "rva": "0xac2cccc",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "Tessellator_end",
+    "rva": "0xac2af78",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "Mesh_destroy",
+    "rva": "0x117abb18",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "Mesh_valid",
+    "rva": "0x117ae704",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "SavedMap_colors",
+    "rva": "0x111aaacc",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "MapRenderer_meshInit",
+    "rva": "0xaad1f4c",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "SavedMap_deserializeFields",
+    "rva": "0x111a6e50",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "SavedMap_serialize",
+    "rva": "0x111a7774",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "MapItem_scheduleMapChunkRendering",
+    "rva": "0x10783624",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "MapPreview_worker_inferred",
+    "rva": "0x1078c3dc",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "Tessellator_drawImmediate",
+    "rva": "0xac2d9bc",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "BlockSource_getBlock",
+    "rva": "0x10371e7c",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "BlockSource_getLevel",
+    "rva": "0x1036f760",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "BlockSource_getDimensionId",
+    "rva": "0x1036f778",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "BlockSource_minY",
+    "rva": "0x103740dc",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "BlockSource_maxY",
+    "rva": "0x103740d4",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "BlockSource_chunkSource",
+    "rva": "0x1036ef70",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "ChunkSource_pinReadyChunk",
+    "rva": "0x10bed548",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "LevelChunk_getBlock",
+    "rva": "0x10babf2c",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "Block_mapColor",
+    "rva": "0x109f5778",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "Block_material",
+    "rva": "0x109f4e90",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "Material_isLiquid",
+    "rva": "0x111ca3a8",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "LevelChunk_brightness",
+    "rva": "0x10badbbc",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "Level_destroy",
+    "rva": "0x10b0b2a8",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "MapItem_sampleMapData",
+    "rva": "0x107807fc",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "LevelChunk_heightHint",
+    "rva": "0x10bad9f8",
+    "bytes": 128,
+    "matches": 1
+  },
+  {
+    "name": "LevelChunk_heightCache",
+    "rva": "0x10bbcda4",
+    "bytes": 128,
+    "matches": 1
+  }
+]

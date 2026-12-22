@@ -1,0 +1,3361 @@
+{
+  "sha256": "3c24bf3a20471be41449f1e5cd9354c657995468e412d1631d9828b3f3824892",
+  "build_id": "e96ddd68541814923c35460f8b99f27a66c51232",
+  "signature_results": [
+    {
+      "label": "RenderStage_render",
+      "rva": "0xAC18DE8",
+      "bytes": 128,
+      "fixed_bytes": 103,
+      "matches": [
+        "0xac18de8"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 692,
+      "next_unwind_start": "0xac1909c",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "ItemFrameRenderer_render",
+      "rva": "0xAB6F4E8",
+      "bytes": 128,
+      "fixed_bytes": 120,
+      "matches": [
+        "0xab6f4e8"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 2704,
+      "next_unwind_start": "0xab6ff78",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "MapRenderer_drawSavedMap",
+      "rva": "0xAAD0C90",
+      "bytes": 128,
+      "fixed_bytes": 121,
+      "matches": [
+        "0xaad0c90"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 4796,
+      "next_unwind_start": "0xaad1f4c",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "Mesh_draw",
+      "rva": "0x117AF1FC",
+      "bytes": 128,
+      "fixed_bytes": 121,
+      "matches": [
+        "0x117af1fc"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 440,
+      "next_unwind_start": "0x117af3b4",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "Tessellator_vertexUV",
+      "rva": "0xAC2B23C",
+      "bytes": 128,
+      "fixed_bytes": 103,
+      "matches": [
+        "0xac2b23c"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 204,
+      "next_unwind_start": "0xac2b308",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "Context_tessellator",
+      "rva": "0xAE1842C",
+      "bytes": 128,
+      "fixed_bytes": 125,
+      "matches": [
+        "0xae1842c"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 12,
+      "next_unwind_start": "0xae18438",
+      "pattern_crosses_function": true
+    },
+    {
+      "label": "Tessellator_begin",
+      "rva": "0xAC2AF3C",
+      "bytes": 128,
+      "fixed_bytes": 116,
+      "matches": [
+        "0xac2af3c"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 52,
+      "next_unwind_start": "0xac2af70",
+      "pattern_crosses_function": true
+    },
+    {
+      "label": "Tessellator_color",
+      "rva": "0xAC2AFB8",
+      "bytes": 128,
+      "fixed_bytes": 125,
+      "matches": [
+        "0xac2afb8"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 180,
+      "next_unwind_start": "0xac2b06c",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "Tessellator_normal",
+      "rva": "0xAC2CCCC",
+      "bytes": 128,
+      "fixed_bytes": 115,
+      "matches": [
+        "0xac2cccc"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 84,
+      "next_unwind_start": "0xac2cd20",
+      "pattern_crosses_function": true
+    },
+    {
+      "label": "Tessellator_end",
+      "rva": "0xAC2AF78",
+      "bytes": 128,
+      "fixed_bytes": 117,
+      "matches": [
+        "0xac2af78"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 24,
+      "next_unwind_start": "0xac2af90",
+      "pattern_crosses_function": true
+    },
+    {
+      "label": "Mesh_destroy",
+      "rva": "0x117ABB18",
+      "bytes": 128,
+      "fixed_bytes": 93,
+      "matches": [
+        "0x117abb18"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 224,
+      "next_unwind_start": "0x117abbf8",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "Mesh_valid",
+      "rva": "0x117AE704",
+      "bytes": 128,
+      "fixed_bytes": 96,
+      "matches": [
+        "0x117ae704"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 544,
+      "next_unwind_start": "0x117ae924",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "SavedMap_colors",
+      "rva": "0x111AAACC",
+      "bytes": 128,
+      "fixed_bytes": 109,
+      "matches": [
+        "0x111aaacc"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 12,
+      "next_unwind_start": "0x111aaad8",
+      "pattern_crosses_function": true
+    },
+    {
+      "label": "MapRenderer_meshInit",
+      "rva": "0xAAD1F4C",
+      "bytes": 128,
+      "fixed_bytes": 104,
+      "matches": [
+        "0xaad1f4c"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 780,
+      "next_unwind_start": "0xaad2258",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "SavedMap_deserializeFields",
+      "rva": "0x111A6E50",
+      "bytes": 128,
+      "fixed_bytes": 104,
+      "matches": [
+        "0x111a6e50"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 2340,
+      "next_unwind_start": "0x111a7774",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "SavedMap_serialize",
+      "rva": "0x111A7774",
+      "bytes": 128,
+      "fixed_bytes": 109,
+      "matches": [
+        "0x111a7774"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 2364,
+      "next_unwind_start": "0x111a80b0",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "MapItem_scheduleMapChunkRendering",
+      "rva": "0x10783624",
+      "bytes": 128,
+      "fixed_bytes": 120,
+      "matches": [
+        "0x10783624"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 1804,
+      "next_unwind_start": "0x10783d30",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "MapPreview_worker_inferred",
+      "rva": "0x1078C3DC",
+      "bytes": 128,
+      "fixed_bytes": 128,
+      "matches": [
+        "0x1078c3dc"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 1400,
+      "next_unwind_start": "0x1078c954",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "Tessellator_drawImmediate",
+      "rva": "0xAC2D9BC",
+      "bytes": 128,
+      "fixed_bytes": 109,
+      "matches": [
+        "0xac2d9bc"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 200,
+      "next_unwind_start": "0xac2da84",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "BlockSource_getBlock",
+      "rva": "0x10371E7C",
+      "bytes": 128,
+      "fixed_bytes": 111,
+      "matches": [
+        "0x10371e7c"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 256,
+      "next_unwind_start": "0x10371f7c",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "BlockSource_getLevel",
+      "rva": "0x1036F760",
+      "bytes": 128,
+      "fixed_bytes": 113,
+      "matches": [
+        "0x1036f760"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 8,
+      "next_unwind_start": "0x1036f768",
+      "pattern_crosses_function": true
+    },
+    {
+      "label": "BlockSource_getDimensionId",
+      "rva": "0x1036F778",
+      "bytes": 128,
+      "fixed_bytes": 109,
+      "matches": [
+        "0x1036f778"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 16,
+      "next_unwind_start": "0x1036f788",
+      "pattern_crosses_function": true
+    },
+    {
+      "label": "BlockSource_minY",
+      "rva": "0x103740DC",
+      "bytes": 128,
+      "fixed_bytes": 117,
+      "matches": [
+        "0x103740dc"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 8,
+      "next_unwind_start": "0x103740e4",
+      "pattern_crosses_function": true
+    },
+    {
+      "label": "BlockSource_maxY",
+      "rva": "0x103740D4",
+      "bytes": 128,
+      "fixed_bytes": 117,
+      "matches": [
+        "0x103740d4"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 8,
+      "next_unwind_start": "0x103740dc",
+      "pattern_crosses_function": true
+    },
+    {
+      "label": "BlockSource_chunkSource",
+      "rva": "0x1036EF70",
+      "bytes": 128,
+      "fixed_bytes": 104,
+      "matches": [
+        "0x1036ef70"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 8,
+      "next_unwind_start": "0x1036ef78",
+      "pattern_crosses_function": true
+    },
+    {
+      "label": "ChunkSource_pinReadyChunk",
+      "rva": "0x10BED548",
+      "bytes": 128,
+      "fixed_bytes": 103,
+      "matches": [
+        "0x10bed548"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 220,
+      "next_unwind_start": "0x10bed624",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "LevelChunk_getBlock",
+      "rva": "0x10BABF2C",
+      "bytes": 128,
+      "fixed_bytes": 106,
+      "matches": [
+        "0x10babf2c"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 164,
+      "next_unwind_start": "0x10babfd0",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "Block_mapColor",
+      "rva": "0x109F5778",
+      "bytes": 128,
+      "fixed_bytes": 117,
+      "matches": [
+        "0x109f5778"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 156,
+      "next_unwind_start": "0x109f5814",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "Block_material",
+      "rva": "0x109F4E90",
+      "bytes": 128,
+      "fixed_bytes": 102,
+      "matches": [
+        "0x109f4e90"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 8,
+      "next_unwind_start": "0x109f4e98",
+      "pattern_crosses_function": true
+    },
+    {
+      "label": "Material_isLiquid",
+      "rva": "0x111CA3A8",
+      "bytes": 128,
+      "fixed_bytes": 115,
+      "matches": [
+        "0x111ca3a8"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 12,
+      "next_unwind_start": "0x111ca3b4",
+      "pattern_crosses_function": true
+    },
+    {
+      "label": "LevelChunk_brightness",
+      "rva": "0x10BADBBC",
+      "bytes": 128,
+      "fixed_bytes": 121,
+      "matches": [
+        "0x10badbbc"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 124,
+      "next_unwind_start": "0x10badc38",
+      "pattern_crosses_function": true
+    },
+    {
+      "label": "Level_destroy",
+      "rva": "0x10B0B2A8",
+      "bytes": 128,
+      "fixed_bytes": 104,
+      "matches": [
+        "0x10b0b2a8"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 6704,
+      "next_unwind_start": "0x10b0ccd8",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "MapItem_sampleMapData",
+      "rva": "0x107807FC",
+      "bytes": 128,
+      "fixed_bytes": 124,
+      "matches": [
+        "0x107807fc"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 3776,
+      "next_unwind_start": "0x107816bc",
+      "pattern_crosses_function": false
+    },
+    {
+      "label": "LevelChunk_heightHint",
+      "rva": "0x10BAD9F8",
+      "bytes": 128,
+      "fixed_bytes": 120,
+      "matches": [
+        "0x10bad9f8"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 56,
+      "next_unwind_start": "0x10bada30",
+      "pattern_crosses_function": true
+    },
+    {
+      "label": "LevelChunk_heightCache",
+      "rva": "0x10BBCDA4",
+      "bytes": 128,
+      "fixed_bytes": 121,
+      "matches": [
+        "0x10bbcda4"
+      ],
+      "unwind_start": true,
+      "fde_extent_bytes": 808,
+      "next_unwind_start": "0x10bbd0cc",
+      "pattern_crosses_function": false
+    }
+  ],
+  "rtti": {
+    "ItemFrameRenderer": {
+      "name_strings": [
+        "0x2de87eb"
+      ],
+      "candidate_primary_vtables": [
+        {
+          "typeinfo": "0x139d65d8",
+          "primary_address_point": "0x139d6240",
+          "contiguous_text_slots": [
+            {
+              "slot": 0,
+              "rva": "0xab772a4"
+            },
+            {
+              "slot": 1,
+              "rva": "0xab7731c"
+            },
+            {
+              "slot": 2,
+              "rva": "0xae077a8"
+            },
+            {
+              "slot": 3,
+              "rva": "0xab6f4e8"
+            },
+            {
+              "slot": 4,
+              "rva": "0xaa4ad78"
+            },
+            {
+              "slot": 5,
+              "rva": "0xab6ff78"
+            },
+            {
+              "slot": 6,
+              "rva": "0xab6f4e0"
+            }
+          ]
+        }
+      ]
+    },
+    "MapRenderer": {
+      "name_strings": [
+        "0x2de8130"
+      ],
+      "candidate_primary_vtables": [
+        {
+          "typeinfo": "0x139d54f8",
+          "primary_address_point": "0x139d4ce8",
+          "contiguous_text_slots": [
+            {
+              "slot": 0,
+              "rva": "0xab13dd4"
+            },
+            {
+              "slot": 1,
+              "rva": "0xab14050"
+            },
+            {
+              "slot": 2,
+              "rva": "0xae077a8"
+            },
+            {
+              "slot": 3,
+              "rva": "0xaad2258"
+            },
+            {
+              "slot": 4,
+              "rva": "0xab530d8"
+            },
+            {
+              "slot": 5,
+              "rva": "0xab52f68"
+            },
+            {
+              "slot": 6,
+              "rva": "0xab5344c"
+            },
+            {
+              "slot": 7,
+              "rva": "0xab54888"
+            },
+            {
+              "slot": 8,
+              "rva": "0xab5488c"
+            },
+            {
+              "slot": 9,
+              "rva": "0xab52b70"
+            },
+            {
+              "slot": 10,
+              "rva": "0xab54c28"
+            },
+            {
+              "slot": 11,
+              "rva": "0xab54d58"
+            },
+            {
+              "slot": 12,
+              "rva": "0xab54d5c"
+            },
+            {
+              "slot": 13,
+              "rva": "0xab54d64"
+            },
+            {
+              "slot": 14,
+              "rva": "0xab54d6c"
+            },
+            {
+              "slot": 15,
+              "rva": "0xaad23ec"
+            }
+          ]
+        }
+      ]
+    },
+    "StructureVolumeRenderer": {
+      "name_strings": [
+        "0x2c44a46"
+      ],
+      "candidate_primary_vtables": [
+        {
+          "typeinfo": "0x13881a40",
+          "primary_address_point": "0x13881520",
+          "contiguous_text_slots": [
+            {
+              "slot": 0,
+              "rva": "0x9a32e1c"
+            },
+            {
+              "slot": 1,
+              "rva": "0x9a33030"
+            },
+            {
+              "slot": 2,
+              "rva": "0x9a286ac"
+            },
+            {
+              "slot": 3,
+              "rva": "0x9a330a4"
+            },
+            {
+              "slot": 4,
+              "rva": "0x9a1c240"
+            },
+            {
+              "slot": 5,
+              "rva": "0x9a28694"
+            },
+            {
+              "slot": 6,
+              "rva": "0x9a286a0"
+            },
+            {
+              "slot": 7,
+              "rva": "0x9a377fc"
+            },
+            {
+              "slot": 8,
+              "rva": "0x9a107b8"
+            },
+            {
+              "slot": 9,
+              "rva": "0x9a107c0"
+            },
+            {
+              "slot": 10,
+              "rva": "0x9a37804"
+            },
+            {
+              "slot": 11,
+              "rva": "0x9a3780c"
+            },
+            {
+              "slot": 12,
+              "rva": "0x9a107c8"
+            },
+            {
+              "slot": 13,
+              "rva": "0x9a37828"
+            },
+            {
+              "slot": 14,
+              "rva": "0x9a37814"
+            },
+            {
+              "slot": 15,
+              "rva": "0x9a37820"
+            },
+            {
+              "slot": 16,
+              "rva": "0x9a28690"
+            },
+            {
+              "slot": 17,
+              "rva": "0x9a33120"
+            },
+            {
+              "slot": 18,
+              "rva": "0x9a286b8"
+            },
+            {
+              "slot": 19,
+              "rva": "0x9a36628"
+            },
+            {
+              "slot": 20,
+              "rva": "0x9a36638"
+            },
+            {
+              "slot": 21,
+              "rva": "0x9a36788"
+            },
+            {
+              "slot": 22,
+              "rva": "0x9a367a0"
+            }
+          ]
+        }
+      ]
+    },
+    "BlockTessellator": {
+      "name_strings": [],
+      "candidate_primary_vtables": []
+    },
+    "BlockSource": {
+      "name_strings": [
+        "0x340a6fe"
+      ],
+      "candidate_primary_vtables": [
+        {
+          "typeinfo": "0x13d6f680",
+          "primary_address_point": "0x13d6e860",
+          "contiguous_text_slots": [
+            {
+              "slot": 0,
+              "rva": "0x1036ee20"
+            },
+            {
+              "slot": 1,
+              "rva": "0x1036ef24"
+            },
+            {
+              "slot": 2,
+              "rva": "0x10371e7c"
+            },
+            {
+              "slot": 3,
+              "rva": "0x10371f7c"
+            },
+            {
+              "slot": 4,
+              "rva": "0x1037203c"
+            },
+            {
+              "slot": 5,
+              "rva": "0x103720bc"
+            },
+            {
+              "slot": 6,
+              "rva": "0x1037217c"
+            },
+            {
+              "slot": 7,
+              "rva": "0x10372254"
+            },
+            {
+              "slot": 8,
+              "rva": "0x1037951c"
+            },
+            {
+              "slot": 9,
+              "rva": "0x10379b20"
+            },
+            {
+              "slot": 10,
+              "rva": "0x1037ada8"
+            },
+            {
+              "slot": 11,
+              "rva": "0x1037ae9c"
+            },
+            {
+              "slot": 12,
+              "rva": "0x10373f94"
+            },
+            {
+              "slot": 13,
+              "rva": "0x1037c6d4"
+            },
+            {
+              "slot": 14,
+              "rva": "0x10373740"
+            },
+            {
+              "slot": 15,
+              "rva": "0x10371498"
+            },
+            {
+              "slot": 16,
+              "rva": "0x103714e4"
+            },
+            {
+              "slot": 17,
+              "rva": "0x10371750"
+            },
+            {
+              "slot": 18,
+              "rva": "0x1037163c"
+            },
+            {
+              "slot": 19,
+              "rva": "0x1036f778"
+            },
+            {
+              "slot": 20,
+              "rva": "0x10371324"
+            },
+            {
+              "slot": 21,
+              "rva": "0x10377568"
+            },
+            {
+              "slot": 22,
+              "rva": "0x10377bc4"
+            },
+            {
+              "slot": 23,
+              "rva": "0x1037834c"
+            },
+            {
+              "slot": 24,
+              "rva": "0x10378d04"
+            },
+            {
+              "slot": 25,
+              "rva": "0x10373acc"
+            },
+            {
+              "slot": 26,
+              "rva": "0x1037cbd4"
+            },
+            {
+              "slot": 27,
+              "rva": "0x10371088"
+            },
+            {
+              "slot": 28,
+              "rva": "0x1036f790"
+            },
+            {
+              "slot": 29,
+              "rva": "0x103755f4"
+            },
+            {
+              "slot": 30,
+              "rva": "0x10376070"
+            },
+            {
+              "slot": 31,
+              "rva": "0x10372344"
+            },
+            {
+              "slot": 32,
+              "rva": "0x10373304"
+            },
+            {
+              "slot": 33,
+              "rva": "0x103736e4"
+            },
+            {
+              "slot": 34,
+              "rva": "0x103740dc"
+            },
+            {
+              "slot": 35,
+              "rva": "0x103740d4"
+            },
+            {
+              "slot": 36,
+              "rva": "0x1036f768"
+            },
+            {
+              "slot": 37,
+              "rva": "0x1036f788"
+            },
+            {
+              "slot": 38,
+              "rva": "0x1036f770"
+            },
+            {
+              "slot": 39,
+              "rva": "0x1037b87c"
+            },
+            {
+              "slot": 40,
+              "rva": "0x1036f804"
+            },
+            {
+              "slot": 41,
+              "rva": "0x103711c8"
+            },
+            {
+              "slot": 42,
+              "rva": "0x1036ef50"
+            },
+            {
+              "slot": 43,
+              "rva": "0x1036ef58"
+            },
+            {
+              "slot": 44,
+              "rva": "0x1036ef60"
+            },
+            {
+              "slot": 45,
+              "rva": "0x1037c4f8"
+            },
+            {
+              "slot": 46,
+              "rva": "0x10373c88"
+            },
+            {
+              "slot": 47,
+              "rva": "0x10373dc0"
+            },
+            {
+              "slot": 48,
+              "rva": "0x10373d68"
+            },
+            {
+              "slot": 49,
+              "rva": "0x10377464"
+            },
+            {
+              "slot": 50,
+              "rva": "0x103774a4"
+            },
+            {
+              "slot": 51,
+              "rva": "0x10379c90"
+            },
+            {
+              "slot": 52,
+              "rva": "0x10379c3c"
+            },
+            {
+              "slot": 53,
+              "rva": "0x1036ef70"
+            },
+            {
+              "slot": 54,
+              "rva": "0x10374160"
+            },
+            {
+              "slot": 55,
+              "rva": "0x10374100"
+            },
+            {
+              "slot": 56,
+              "rva": "0x10371a5c"
+            },
+            {
+              "slot": 57,
+              "rva": "0x103741e0"
+            },
+            {
+              "slot": 58,
+              "rva": "0x10371358"
+            },
+            {
+              "slot": 59,
+              "rva": "0x10371404"
+            },
+            {
+              "slot": 60,
+              "rva": "0x1036fcac"
+            },
+            {
+              "slot": 61,
+              "rva": "0x1036ef78"
+            },
+            {
+              "slot": 62,
+              "rva": "0x1036f330"
+            },
+            {
+              "slot": 63,
+              "rva": "0x10370a24"
+            },
+            {
+              "slot": 64,
+              "rva": "0x1037b558"
+            },
+            {
+              "slot": 65,
+              "rva": "0x1037b678"
+            },
+            {
+              "slot": 66,
+              "rva": "0x103754f8"
+            }
+          ]
+        }
+      ]
+    },
+    "LevelRendererCamera": {
+      "name_strings": [
+        "0x2ef5969"
+      ],
+      "candidate_primary_vtables": [
+        {
+          "typeinfo": "0x13a56e00",
+          "primary_address_point": "0x13a55ce0",
+          "contiguous_text_slots": [
+            {
+              "slot": 0,
+              "rva": "0xb7a7ba8"
+            },
+            {
+              "slot": 1,
+              "rva": "0xb7a82a8"
+            },
+            {
+              "slot": 2,
+              "rva": "0xb7a82ac"
+            },
+            {
+              "slot": 3,
+              "rva": "0xb7a82b4"
+            },
+            {
+              "slot": 4,
+              "rva": "0xb7a83b0"
+            },
+            {
+              "slot": 5,
+              "rva": "0xb7a844c"
+            },
+            {
+              "slot": 6,
+              "rva": "0xb7a886c"
+            },
+            {
+              "slot": 7,
+              "rva": "0xb7a89dc"
+            },
+            {
+              "slot": 8,
+              "rva": "0xb7a89e0"
+            },
+            {
+              "slot": 9,
+              "rva": "0xb7a89e4"
+            },
+            {
+              "slot": 10,
+              "rva": "0xb7a8b08"
+            },
+            {
+              "slot": 11,
+              "rva": "0xb7a92f8"
+            },
+            {
+              "slot": 12,
+              "rva": "0xb7aab80"
+            },
+            {
+              "slot": 13,
+              "rva": "0xb7aab84"
+            },
+            {
+              "slot": 14,
+              "rva": "0xb7aeae4"
+            },
+            {
+              "slot": 15,
+              "rva": "0xb7aeae8"
+            },
+            {
+              "slot": 16,
+              "rva": "0xb7aac28"
+            },
+            {
+              "slot": 17,
+              "rva": "0xb7aac2c"
+            },
+            {
+              "slot": 18,
+              "rva": "0xb7b074c"
+            },
+            {
+              "slot": 19,
+              "rva": "0xb7dd05c"
+            },
+            {
+              "slot": 20,
+              "rva": "0xb7b0770"
+            },
+            {
+              "slot": 21,
+              "rva": "0xb7b1fc8"
+            },
+            {
+              "slot": 22,
+              "rva": "0xb7b2064"
+            },
+            {
+              "slot": 23,
+              "rva": "0xb7b22c0"
+            },
+            {
+              "slot": 24,
+              "rva": "0xb7b31f8"
+            },
+            {
+              "slot": 25,
+              "rva": "0xb7b79d0"
+            },
+            {
+              "slot": 26,
+              "rva": "0xb7dd064"
+            }
+          ]
+        }
+      ]
+    },
+    "RenderChunkBuilder": {
+      "name_strings": [],
+      "candidate_primary_vtables": []
+    },
+    "RenderChunkGeometry": {
+      "name_strings": [],
+      "candidate_primary_vtables": []
+    },
+    "TextureAtlas": {
+      "name_strings": [
+        "0x2ef2d0c"
+      ],
+      "candidate_primary_vtables": [
+        {
+          "typeinfo": "0x13a54310",
+          "primary_address_point": "0x13a54088",
+          "contiguous_text_slots": [
+            {
+              "slot": 0,
+              "rva": "0xb73e29c"
+            },
+            {
+              "slot": 1,
+              "rva": "0xb73e640"
+            }
+          ]
+        }
+      ]
+    },
+    "MapItem": {
+      "name_strings": [
+        "0x342c670"
+      ],
+      "candidate_primary_vtables": [
+        {
+          "typeinfo": "0x13d963b8",
+          "primary_address_point": "0x13d94dd8",
+          "contiguous_text_slots": [
+            {
+              "slot": 0,
+              "rva": "0x10804f98"
+            },
+            {
+              "slot": 1,
+              "rva": "0x1078a0f4"
+            },
+            {
+              "slot": 2,
+              "rva": "0x10799f2c"
+            },
+            {
+              "slot": 3,
+              "rva": "0x1079bef0"
+            },
+            {
+              "slot": 4,
+              "rva": "0x10799ea0"
+            },
+            {
+              "slot": 5,
+              "rva": "0x10799f14"
+            },
+            {
+              "slot": 6,
+              "rva": "0x107a17cc"
+            },
+            {
+              "slot": 7,
+              "rva": "0x107a17dc"
+            },
+            {
+              "slot": 8,
+              "rva": "0x107a194c"
+            },
+            {
+              "slot": 9,
+              "rva": "0x1079fa70"
+            },
+            {
+              "slot": 10,
+              "rva": "0x90ce188"
+            },
+            {
+              "slot": 11,
+              "rva": "0x1079fa7c"
+            },
+            {
+              "slot": 12,
+              "rva": "0x1079fa84"
+            },
+            {
+              "slot": 13,
+              "rva": "0x1079fa8c"
+            },
+            {
+              "slot": 14,
+              "rva": "0x1079fa94"
+            },
+            {
+              "slot": 15,
+              "rva": "0x1079c774"
+            },
+            {
+              "slot": 16,
+              "rva": "0x1079fa9c"
+            },
+            {
+              "slot": 17,
+              "rva": "0x1079faa4"
+            },
+            {
+              "slot": 18,
+              "rva": "0x1079faac"
+            },
+            {
+              "slot": 19,
+              "rva": "0x1079fab4"
+            },
+            {
+              "slot": 20,
+              "rva": "0x1079c730"
+            },
+            {
+              "slot": 21,
+              "rva": "0x1079fb10"
+            },
+            {
+              "slot": 22,
+              "rva": "0x1079fb18"
+            },
+            {
+              "slot": 23,
+              "rva": "0x1079fb20"
+            },
+            {
+              "slot": 24,
+              "rva": "0x1079fb28"
+            },
+            {
+              "slot": 25,
+              "rva": "0x90ce190"
+            },
+            {
+              "slot": 26,
+              "rva": "0x1079c79c"
+            },
+            {
+              "slot": 27,
+              "rva": "0x107a11d0"
+            },
+            {
+              "slot": 28,
+              "rva": "0x1079f7cc"
+            },
+            {
+              "slot": 29,
+              "rva": "0x1079dcac"
+            },
+            {
+              "slot": 30,
+              "rva": "0x1079eb9c"
+            },
+            {
+              "slot": 31,
+              "rva": "0x90ce198"
+            },
+            {
+              "slot": 32,
+              "rva": "0x1079c894"
+            },
+            {
+              "slot": 33,
+              "rva": "0x1079c820"
+            },
+            {
+              "slot": 34,
+              "rva": "0x1079dc18"
+            },
+            {
+              "slot": 35,
+              "rva": "0x1079dc20"
+            },
+            {
+              "slot": 36,
+              "rva": "0x1079dc28"
+            },
+            {
+              "slot": 37,
+              "rva": "0x1079f720"
+            },
+            {
+              "slot": 38,
+              "rva": "0x1079f728"
+            },
+            {
+              "slot": 39,
+              "rva": "0x1079f730"
+            },
+            {
+              "slot": 40,
+              "rva": "0x1079f7d4"
+            },
+            {
+              "slot": 41,
+              "rva": "0x1079fae0"
+            },
+            {
+              "slot": 42,
+              "rva": "0x1079fe04"
+            },
+            {
+              "slot": 43,
+              "rva": "0x1079fe0c"
+            },
+            {
+              "slot": 44,
+              "rva": "0x1079fe14"
+            },
+            {
+              "slot": 45,
+              "rva": "0x1079fe1c"
+            },
+            {
+              "slot": 46,
+              "rva": "0x1079fe84"
+            },
+            {
+              "slot": 47,
+              "rva": "0x1079fad0"
+            },
+            {
+              "slot": 48,
+              "rva": "0x1079fad8"
+            },
+            {
+              "slot": 49,
+              "rva": "0x1079fe8c"
+            },
+            {
+              "slot": 50,
+              "rva": "0x1079fe94"
+            },
+            {
+              "slot": 51,
+              "rva": "0x1079fe9c"
+            },
+            {
+              "slot": 52,
+              "rva": "0x1079fea4"
+            },
+            {
+              "slot": 53,
+              "rva": "0x107a0e18"
+            },
+            {
+              "slot": 54,
+              "rva": "0x107a0e20"
+            },
+            {
+              "slot": 55,
+              "rva": "0x1078227c"
+            },
+            {
+              "slot": 56,
+              "rva": "0x10798454"
+            },
+            {
+              "slot": 57,
+              "rva": "0x107a11d8"
+            },
+            {
+              "slot": 58,
+              "rva": "0x107a11e0"
+            },
+            {
+              "slot": 59,
+              "rva": "0x107a11e8"
+            },
+            {
+              "slot": 60,
+              "rva": "0x107a11f0"
+            },
+            {
+              "slot": 61,
+              "rva": "0x107a11f8"
+            },
+            {
+              "slot": 62,
+              "rva": "0x107a1200"
+            },
+            {
+              "slot": 63,
+              "rva": "0x107a120c"
+            },
+            {
+              "slot": 64,
+              "rva": "0x107a1218"
+            },
+            {
+              "slot": 65,
+              "rva": "0x107a1224"
+            },
+            {
+              "slot": 66,
+              "rva": "0x107a122c"
+            },
+            {
+              "slot": 67,
+              "rva": "0x10804fc0"
+            },
+            {
+              "slot": 68,
+              "rva": "0x107a123c"
+            },
+            {
+              "slot": 69,
+              "rva": "0x10798cf8"
+            },
+            {
+              "slot": 70,
+              "rva": "0x90ce1a4"
+            },
+            {
+              "slot": 71,
+              "rva": "0x107a1244"
+            },
+            {
+              "slot": 72,
+              "rva": "0x90ce1ac"
+            },
+            {
+              "slot": 73,
+              "rva": "0x1079ce94"
+            },
+            {
+              "slot": 74,
+              "rva": "0x1079ce68"
+            },
+            {
+              "slot": 75,
+              "rva": "0x1079ce7c"
+            },
+            {
+              "slot": 76,
+              "rva": "0x1079ce84"
+            },
+            {
+              "slot": 77,
+              "rva": "0x1079ce8c"
+            },
+            {
+              "slot": 78,
+              "rva": "0x1079ce90"
+            },
+            {
+              "slot": 79,
+              "rva": "0x1079ce9c"
+            },
+            {
+              "slot": 80,
+              "rva": "0x107a124c"
+            },
+            {
+              "slot": 81,
+              "rva": "0x1079cea4"
+            },
+            {
+              "slot": 82,
+              "rva": "0x1079ceac"
+            },
+            {
+              "slot": 83,
+              "rva": "0x1079d070"
+            },
+            {
+              "slot": 84,
+              "rva": "0x1079d078"
+            },
+            {
+              "slot": 85,
+              "rva": "0x1079d5c8"
+            },
+            {
+              "slot": 86,
+              "rva": "0x1079d5d0"
+            },
+            {
+              "slot": 87,
+              "rva": "0x1079d9b4"
+            },
+            {
+              "slot": 88,
+              "rva": "0x1079dba0"
+            },
+            {
+              "slot": 89,
+              "rva": "0x1079dc0c"
+            },
+            {
+              "slot": 90,
+              "rva": "0x1079f738"
+            },
+            {
+              "slot": 91,
+              "rva": "0x1079f7b4"
+            },
+            {
+              "slot": 92,
+              "rva": "0x1079f7b8"
+            },
+            {
+              "slot": 93,
+              "rva": "0x1079feac"
+            },
+            {
+              "slot": 94,
+              "rva": "0x1079ff54"
+            },
+            {
+              "slot": 95,
+              "rva": "0x10781ee0"
+            },
+            {
+              "slot": 96,
+              "rva": "0x107a095c"
+            },
+            {
+              "slot": 97,
+              "rva": "0x107a0afc"
+            },
+            {
+              "slot": 98,
+              "rva": "0x107a0b44"
+            },
+            {
+              "slot": 99,
+              "rva": "0x107a0e9c"
+            },
+            {
+              "slot": 100,
+              "rva": "0x107a1118"
+            },
+            {
+              "slot": 101,
+              "rva": "0x1079c350"
+            },
+            {
+              "slot": 102,
+              "rva": "0x1078170c"
+            },
+            {
+              "slot": 103,
+              "rva": "0x10781c90"
+            },
+            {
+              "slot": 104,
+              "rva": "0x1079c364"
+            },
+            {
+              "slot": 105,
+              "rva": "0x1079c378"
+            },
+            {
+              "slot": 106,
+              "rva": "0x1079c390"
+            },
+            {
+              "slot": 107,
+              "rva": "0x1079c398"
+            },
+            {
+              "slot": 108,
+              "rva": "0x10784468"
+            },
+            {
+              "slot": 109,
+              "rva": "0x1079c644"
+            },
+            {
+              "slot": 110,
+              "rva": "0x1079c6b0"
+            },
+            {
+              "slot": 111,
+              "rva": "0x1079c6b8"
+            },
+            {
+              "slot": 112,
+              "rva": "0x1079c6bc"
+            },
+            {
+              "slot": 113,
+              "rva": "0x1079c6c4"
+            },
+            {
+              "slot": 114,
+              "rva": "0x1079c6cc"
+            },
+            {
+              "slot": 115,
+              "rva": "0x1078298c"
+            },
+            {
+              "slot": 116,
+              "rva": "0x1079b500"
+            },
+            {
+              "slot": 117,
+              "rva": "0x10784434"
+            },
+            {
+              "slot": 118,
+              "rva": "0x10784404"
+            },
+            {
+              "slot": 119,
+              "rva": "0x1079c6ec"
+            },
+            {
+              "slot": 120,
+              "rva": "0x1079c6fc"
+            },
+            {
+              "slot": 121,
+              "rva": "0x1079c704"
+            },
+            {
+              "slot": 122,
+              "rva": "0x1079c728"
+            },
+            {
+              "slot": 123,
+              "rva": "0x90ce1b4"
+            },
+            {
+              "slot": 124,
+              "rva": "0x107a191c"
+            },
+            {
+              "slot": 125,
+              "rva": "0x107a196c"
+            },
+            {
+              "slot": 126,
+              "rva": "0x107a1974"
+            },
+            {
+              "slot": 127,
+              "rva": "0x1079d4b8"
+            },
+            {
+              "slot": 128,
+              "rva": "0x107a1b08"
+            },
+            {
+              "slot": 129,
+              "rva": "0x1079d464"
+            },
+            {
+              "slot": 130,
+              "rva": "0x1079d4c4"
+            },
+            {
+              "slot": 131,
+              "rva": "0x1079d4cc"
+            },
+            {
+              "slot": 132,
+              "rva": "0x1079d4d4"
+            },
+            {
+              "slot": 133,
+              "rva": "0x10781e18"
+            }
+          ]
+        }
+      ]
+    },
+    "ClientLevel": {
+      "name_strings": [
+        "0x2d46de8"
+      ],
+      "candidate_primary_vtables": [
+        {
+          "typeinfo": "0x13951090",
+          "primary_address_point": "0x13950080",
+          "contiguous_text_slots": [
+            {
+              "slot": 0,
+              "rva": "0xa33af38"
+            },
+            {
+              "slot": 1,
+              "rva": "0xa33b2ac"
+            },
+            {
+              "slot": 2,
+              "rva": "0xa33b320"
+            },
+            {
+              "slot": 3,
+              "rva": "0xa33bdf8"
+            },
+            {
+              "slot": 4,
+              "rva": "0x10b0e330"
+            },
+            {
+              "slot": 5,
+              "rva": "0x10b0eb50"
+            },
+            {
+              "slot": 6,
+              "rva": "0x10b0ebf0"
+            },
+            {
+              "slot": 7,
+              "rva": "0x10b0ec00"
+            },
+            {
+              "slot": 8,
+              "rva": "0x10b0ec10"
+            },
+            {
+              "slot": 9,
+              "rva": "0x10b0ecec"
+            },
+            {
+              "slot": 10,
+              "rva": "0x10b0ee10"
+            },
+            {
+              "slot": 11,
+              "rva": "0x10b0aff0"
+            },
+            {
+              "slot": 12,
+              "rva": "0x10b0ebe4"
+            },
+            {
+              "slot": 13,
+              "rva": "0x10b19b7c"
+            },
+            {
+              "slot": 14,
+              "rva": "0x10b19be4"
+            },
+            {
+              "slot": 15,
+              "rva": "0x10b0ef34"
+            },
+            {
+              "slot": 16,
+              "rva": "0x10b0ef50"
+            },
+            {
+              "slot": 17,
+              "rva": "0x10b0ef58"
+            },
+            {
+              "slot": 18,
+              "rva": "0x10b0ef60"
+            },
+            {
+              "slot": 19,
+              "rva": "0x10b0ef68"
+            },
+            {
+              "slot": 20,
+              "rva": "0x10b0efdc"
+            },
+            {
+              "slot": 21,
+              "rva": "0x10b0efe4"
+            },
+            {
+              "slot": 22,
+              "rva": "0x10b16d3c"
+            },
+            {
+              "slot": 23,
+              "rva": "0x10b16d44"
+            },
+            {
+              "slot": 24,
+              "rva": "0x10b16da4"
+            },
+            {
+              "slot": 25,
+              "rva": "0x10b16dac"
+            },
+            {
+              "slot": 26,
+              "rva": "0x10b16de8"
+            },
+            {
+              "slot": 27,
+              "rva": "0x10b16e48"
+            },
+            {
+              "slot": 28,
+              "rva": "0x10b16dbc"
+            },
+            {
+              "slot": 29,
+              "rva": "0x10b16dc4"
+            },
+            {
+              "slot": 30,
+              "rva": "0x10b16dcc"
+            },
+            {
+              "slot": 31,
+              "rva": "0x10b16dd4"
+            },
+            {
+              "slot": 32,
+              "rva": "0x10b16ddc"
+            },
+            {
+              "slot": 33,
+              "rva": "0x10b16ea0"
+            },
+            {
+              "slot": 34,
+              "rva": "0x10b16ea8"
+            },
+            {
+              "slot": 35,
+              "rva": "0x10b16eb0"
+            },
+            {
+              "slot": 36,
+              "rva": "0x10b16eb8"
+            },
+            {
+              "slot": 37,
+              "rva": "0x10b17d14"
+            },
+            {
+              "slot": 38,
+              "rva": "0x10b15f98"
+            },
+            {
+              "slot": 39,
+              "rva": "0x10b0f04c"
+            },
+            {
+              "slot": 40,
+              "rva": "0x10b17d94"
+            },
+            {
+              "slot": 41,
+              "rva": "0x10b17d30"
+            },
+            {
+              "slot": 42,
+              "rva": "0x10b17d4c"
+            },
+            {
+              "slot": 43,
+              "rva": "0x10b17d68"
+            },
+            {
+              "slot": 44,
+              "rva": "0xa33c330"
+            },
+            {
+              "slot": 45,
+              "rva": "0x10b11f44"
+            },
+            {
+              "slot": 46,
+              "rva": "0x10b120f8"
+            },
+            {
+              "slot": 47,
+              "rva": "0x10b127f0"
+            },
+            {
+              "slot": 48,
+              "rva": "0xa33c4f8"
+            },
+            {
+              "slot": 49,
+              "rva": "0x10b12420"
+            },
+            {
+              "slot": 50,
+              "rva": "0x10b12720"
+            },
+            {
+              "slot": 51,
+              "rva": "0xa33c5b8"
+            },
+            {
+              "slot": 52,
+              "rva": "0xa33c650"
+            },
+            {
+              "slot": 53,
+              "rva": "0x10b1288c"
+            },
+            {
+              "slot": 54,
+              "rva": "0x10b12898"
+            },
+            {
+              "slot": 55,
+              "rva": "0x10b128a4"
+            },
+            {
+              "slot": 56,
+              "rva": "0x10b129f4"
+            },
+            {
+              "slot": 57,
+              "rva": "0x10b12a5c"
+            },
+            {
+              "slot": 58,
+              "rva": "0x10b12ac4"
+            },
+            {
+              "slot": 59,
+              "rva": "0x10b12b24"
+            },
+            {
+              "slot": 60,
+              "rva": "0xa33c424"
+            },
+            {
+              "slot": 61,
+              "rva": "0xa33c434"
+            },
+            {
+              "slot": 62,
+              "rva": "0x10b1297c"
+            },
+            {
+              "slot": 63,
+              "rva": "0x10b12984"
+            },
+            {
+              "slot": 64,
+              "rva": "0x10b1298c"
+            },
+            {
+              "slot": 65,
+              "rva": "0x10b12d68"
+            },
+            {
+              "slot": 66,
+              "rva": "0x10b1308c"
+            },
+            {
+              "slot": 67,
+              "rva": "0x10b130f4"
+            },
+            {
+              "slot": 68,
+              "rva": "0x10b1315c"
+            },
+            {
+              "slot": 69,
+              "rva": "0x10b15bdc"
+            },
+            {
+              "slot": 70,
+              "rva": "0x10b15be4"
+            },
+            {
+              "slot": 71,
+              "rva": "0x10b15bec"
+            },
+            {
+              "slot": 72,
+              "rva": "0x10b15cdc"
+            },
+            {
+              "slot": 73,
+              "rva": "0x10b15ce4"
+            },
+            {
+              "slot": 74,
+              "rva": "0x10b15cec"
+            },
+            {
+              "slot": 75,
+              "rva": "0x10b15cf4"
+            },
+            {
+              "slot": 76,
+              "rva": "0x10b15bf4"
+            },
+            {
+              "slot": 77,
+              "rva": "0x10b15d34"
+            },
+            {
+              "slot": 78,
+              "rva": "0x10b15d3c"
+            },
+            {
+              "slot": 79,
+              "rva": "0x10b15fb0"
+            },
+            {
+              "slot": 80,
+              "rva": "0x10b1814c"
+            },
+            {
+              "slot": 81,
+              "rva": "0xa33c310"
+            },
+            {
+              "slot": 82,
+              "rva": "0x10b1818c"
+            },
+            {
+              "slot": 83,
+              "rva": "0x10b18480"
+            },
+            {
+              "slot": 84,
+              "rva": "0x10b184ac"
+            },
+            {
+              "slot": 85,
+              "rva": "0x10b15d44"
+            },
+            {
+              "slot": 86,
+              "rva": "0x10b15d54"
+            },
+            {
+              "slot": 87,
+              "rva": "0x10b15d64"
+            },
+            {
+              "slot": 88,
+              "rva": "0x10b15d74"
+            },
+            {
+              "slot": 89,
+              "rva": "0x10b15d84"
+            },
+            {
+              "slot": 90,
+              "rva": "0x10b0b0d4"
+            },
+            {
+              "slot": 91,
+              "rva": "0x10b15d9c"
+            },
+            {
+              "slot": 92,
+              "rva": "0x10b15dac"
+            },
+            {
+              "slot": 93,
+              "rva": "0x10b15dbc"
+            },
+            {
+              "slot": 94,
+              "rva": "0x10b066d0"
+            },
+            {
+              "slot": 95,
+              "rva": "0x10b15dd4"
+            },
+            {
+              "slot": 96,
+              "rva": "0x10b15de4"
+            },
+            {
+              "slot": 97,
+              "rva": "0x10b15df4"
+            },
+            {
+              "slot": 98,
+              "rva": "0x10b0b078"
+            },
+            {
+              "slot": 99,
+              "rva": "0x10b15ed8"
+            },
+            {
+              "slot": 100,
+              "rva": "0x10b15ee8"
+            },
+            {
+              "slot": 101,
+              "rva": "0x10b15ef8"
+            },
+            {
+              "slot": 102,
+              "rva": "0x10b15f08"
+            },
+            {
+              "slot": 103,
+              "rva": "0x10b15f18"
+            },
+            {
+              "slot": 104,
+              "rva": "0x10b15f38"
+            },
+            {
+              "slot": 105,
+              "rva": "0x10b15f58"
+            },
+            {
+              "slot": 106,
+              "rva": "0x10b15f70"
+            },
+            {
+              "slot": 107,
+              "rva": "0x10b15f88"
+            },
+            {
+              "slot": 108,
+              "rva": "0x10b15f90"
+            },
+            {
+              "slot": 109,
+              "rva": "0x10b15fa0"
+            },
+            {
+              "slot": 110,
+              "rva": "0x10b15fa8"
+            },
+            {
+              "slot": 111,
+              "rva": "0x10b141b4"
+            },
+            {
+              "slot": 112,
+              "rva": "0x10b13fe8"
+            },
+            {
+              "slot": 113,
+              "rva": "0x10b13164"
+            },
+            {
+              "slot": 114,
+              "rva": "0x10b13268"
+            },
+            {
+              "slot": 115,
+              "rva": "0x10b13304"
+            },
+            {
+              "slot": 116,
+              "rva": "0x10b1330c"
+            },
+            {
+              "slot": 117,
+              "rva": "0x10b16ec0"
+            },
+            {
+              "slot": 118,
+              "rva": "0x10b16eec"
+            },
+            {
+              "slot": 119,
+              "rva": "0x10b0f750"
+            },
+            {
+              "slot": 120,
+              "rva": "0x10b0f794"
+            },
+            {
+              "slot": 121,
+              "rva": "0x10b1331c"
+            },
+            {
+              "slot": 122,
+              "rva": "0x10b13440"
+            },
+            {
+              "slot": 123,
+              "rva": "0x10b13480"
+            },
+            {
+              "slot": 124,
+              "rva": "0x10b134d0"
+            },
+            {
+              "slot": 125,
+              "rva": "0x10b13538"
+            },
+            {
+              "slot": 126,
+              "rva": "0x10b13658"
+            },
+            {
+              "slot": 127,
+              "rva": "0x10b13740"
+            },
+            {
+              "slot": 128,
+              "rva": "0x10b10ce8"
+            },
+            {
+              "slot": 129,
+              "rva": "0x10b10dc4"
+            },
+            {
+              "slot": 130,
+              "rva": "0x10b0f72c"
+            },
+            {
+              "slot": 131,
+              "rva": "0x10b0f6d4"
+            },
+            {
+              "slot": 132,
+              "rva": "0x10b0f700"
+            },
+            {
+              "slot": 133,
+              "rva": "0x10b14070"
+            },
+            {
+              "slot": 134,
+              "rva": "0x10b13eac"
+            },
+            {
+              "slot": 135,
+              "rva": "0x10b1401c"
+            },
+            {
+              "slot": 136,
+              "rva": "0x10b1403c"
+            },
+            {
+              "slot": 137,
+              "rva": "0x10b141e8"
+            },
+            {
+              "slot": 138,
+              "rva": "0x10b14204"
+            },
+            {
+              "slot": 139,
+              "rva": "0x10b14230"
+            },
+            {
+              "slot": 140,
+              "rva": "0x10b1424c"
+            },
+            {
+              "slot": 141,
+              "rva": "0x10b142b8"
+            },
+            {
+              "slot": 142,
+              "rva": "0x10b139f8"
+            },
+            {
+              "slot": 143,
+              "rva": "0xa33c000"
+            },
+            {
+              "slot": 144,
+              "rva": "0x10b13a68"
+            },
+            {
+              "slot": 145,
+              "rva": "0x10b13a94"
+            },
+            {
+              "slot": 146,
+              "rva": "0x10b13ab0"
+            },
+            {
+              "slot": 147,
+              "rva": "0x10b13adc"
+            },
+            {
+              "slot": 148,
+              "rva": "0x10b13af8"
+            },
+            {
+              "slot": 149,
+              "rva": "0x10b13b24"
+            },
+            {
+              "slot": 150,
+              "rva": "0x10b13b40"
+            },
+            {
+              "slot": 151,
+              "rva": "0x10b13b6c"
+            },
+            {
+              "slot": 152,
+              "rva": "0x10b13b88"
+            },
+            {
+              "slot": 153,
+              "rva": "0x10b13bb4"
+            },
+            {
+              "slot": 154,
+              "rva": "0x10b13bd0"
+            },
+            {
+              "slot": 155,
+              "rva": "0x10b13bf8"
+            },
+            {
+              "slot": 156,
+              "rva": "0x10b13c24"
+            },
+            {
+              "slot": 157,
+              "rva": "0x10b13c40"
+            },
+            {
+              "slot": 158,
+              "rva": "0x10b13c68"
+            },
+            {
+              "slot": 159,
+              "rva": "0x10b13c94"
+            },
+            {
+              "slot": 160,
+              "rva": "0x10b13cb0"
+            },
+            {
+              "slot": 161,
+              "rva": "0x10b13cd8"
+            },
+            {
+              "slot": 162,
+              "rva": "0x10b13d04"
+            },
+            {
+              "slot": 163,
+              "rva": "0x10b13d20"
+            },
+            {
+              "slot": 164,
+              "rva": "0x10b13d48"
+            },
+            {
+              "slot": 165,
+              "rva": "0x10b13d74"
+            },
+            {
+              "slot": 166,
+              "rva": "0x10b14058"
+            },
+            {
+              "slot": 167,
+              "rva": "0x10b14064"
+            },
+            {
+              "slot": 168,
+              "rva": "0x10b13da0"
+            },
+            {
+              "slot": 169,
+              "rva": "0x10b13e40"
+            },
+            {
+              "slot": 170,
+              "rva": "0x10b14fd0"
+            },
+            {
+              "slot": 171,
+              "rva": "0x10b14fe0"
+            },
+            {
+              "slot": 172,
+              "rva": "0x10b150e8"
+            },
+            {
+              "slot": 173,
+              "rva": "0x10b151f0"
+            },
+            {
+              "slot": 174,
+              "rva": "0x10b15238"
+            },
+            {
+              "slot": 175,
+              "rva": "0x10b15280"
+            },
+            {
+              "slot": 176,
+              "rva": "0x10b1938c"
+            },
+            {
+              "slot": 177,
+              "rva": "0x10b15288"
+            },
+            {
+              "slot": 178,
+              "rva": "0x10b152f0"
+            },
+            {
+              "slot": 179,
+              "rva": "0x10b17b70"
+            },
+            {
+              "slot": 180,
+              "rva": "0x10b17bd8"
+            },
+            {
+              "slot": 181,
+              "rva": "0x10b17c40"
+            },
+            {
+              "slot": 182,
+              "rva": "0x10b15360"
+            },
+            {
+              "slot": 183,
+              "rva": "0x10b15b4c"
+            },
+            {
+              "slot": 184,
+              "rva": "0x10b15b84"
+            },
+            {
+              "slot": 185,
+              "rva": "0x10b15b98"
+            },
+            {
+              "slot": 186,
+              "rva": "0x10b15ba0"
+            },
+            {
+              "slot": 187,
+              "rva": "0x10b11f3c"
+            },
+            {
+              "slot": 188,
+              "rva": "0x10b1148c"
+            },
+            {
+              "slot": 189,
+              "rva": "0x10b11568"
+            },
+            {
+              "slot": 190,
+              "rva": "0x10b116d4"
+            },
+            {
+              "slot": 191,
+              "rva": "0x10b11418"
+            },
+            {
+              "slot": 192,
+              "rva": "0x10b112f8"
+            },
+            {
+              "slot": 193,
+              "rva": "0x10b142d4"
+            },
+            {
+              "slot": 194,
+              "rva": "0x10b143e4"
+            },
+            {
+              "slot": 195,
+              "rva": "0x10b144f4"
+            },
+            {
+              "slot": 196,
+              "rva": "0x10b14604"
+            },
+            {
+              "slot": 197,
+              "rva": "0x10b1470c"
+            },
+            {
+              "slot": 198,
+              "rva": "0x10b14924"
+            },
+            {
+              "slot": 199,
+              "rva": "0x10b14b34"
+            },
+            {
+              "slot": 200,
+              "rva": "0x10b14c44"
+            },
+            {
+              "slot": 201,
+              "rva": "0x10b14d4c"
+            },
+            {
+              "slot": 202,
+              "rva": "0x10b19d58"
+            },
+            {
+              "slot": 203,
+              "rva": "0x10b11b2c"
+            },
+            {
+              "slot": 204,
+              "rva": "0x10b11cf8"
+            },
+            {
+              "slot": 205,
+              "rva": "0x10b11eb0"
+            },
+            {
+              "slot": 206,
+              "rva": "0x10b11f18"
+            },
+            {
+              "slot": 207,
+              "rva": "0x10b11f24"
+            },
+            {
+              "slot": 208,
+              "rva": "0x10b11f30"
+            },
+            {
+              "slot": 209,
+              "rva": "0x10b10f64"
+            },
+            {
+              "slot": 210,
+              "rva": "0x10b11148"
+            },
+            {
+              "slot": 211,
+              "rva": "0x10b118f8"
+            },
+            {
+              "slot": 212,
+              "rva": "0x10b11ac4"
+            },
+            {
+              "slot": 213,
+              "rva": "0x10b116e8"
+            },
+            {
+              "slot": 214,
+              "rva": "0x10b11874"
+            },
+            {
+              "slot": 215,
+              "rva": "0x10b11764"
+            },
+            {
+              "slot": 216,
+              "rva": "0x10b14e54"
+            },
+            {
+              "slot": 217,
+              "rva": "0x10b14ec8"
+            },
+            {
+              "slot": 218,
+              "rva": "0x10b14f28"
+            },
+            {
+              "slot": 219,
+              "rva": "0x10b14fc8"
+            },
+            {
+              "slot": 220,
+              "rva": "0x10b16240"
+            },
+            {
+              "slot": 221,
+              "rva": "0x10b15bac"
+            },
+            {
+              "slot": 222,
+              "rva": "0x10b15bc4"
+            },
+            {
+              "slot": 223,
+              "rva": "0x10b162c0"
+            },
+            {
+              "slot": 224,
+              "rva": "0x10b163e0"
+            },
+            {
+              "slot": 225,
+              "rva": "0x10b165cc"
+            },
+            {
+              "slot": 226,
+              "rva": "0x10b166ec"
+            },
+            {
+              "slot": 227,
+              "rva": "0x10b168a4"
+            },
+            {
+              "slot": 228,
+              "rva": "0x10b169d4"
+            },
+            {
+              "slot": 229,
+              "rva": "0x10b16abc"
+            },
+            {
+              "slot": 230,
+              "rva": "0x10b16ad4"
+            },
+            {
+              "slot": 231,
+              "rva": "0x10b16aec"
+            },
+            {
+              "slot": 232,
+              "rva": "0x10b16af4"
+            },
+            {
+              "slot": 233,
+              "rva": "0xa33c6d8"
+            },
+            {
+              "slot": 234,
+              "rva": "0xa33cb5c"
+            },
+            {
+              "slot": 235,
+              "rva": "0x10b16238"
+            },
+            {
+              "slot": 236,
+              "rva": "0x10b16250"
+            },
+            {
+              "slot": 237,
+              "rva": "0x10b16258"
+            },
+            {
+              "slot": 238,
+              "rva": "0x10b16248"
+            },
+            {
+              "slot": 239,
+              "rva": "0x10b12f90"
+            },
+            {
+              "slot": 240,
+              "rva": "0x10b12d70"
+            },
+            {
+              "slot": 241,
+              "rva": "0x10b12e58"
+            },
+            {
+              "slot": 242,
+              "rva": "0x10b12ef0"
+            },
+            {
+              "slot": 243,
+              "rva": "0x10b12ef8"
+            },
+            {
+              "slot": 244,
+              "rva": "0x10b12f00"
+            },
+            {
+              "slot": 245,
+              "rva": "0x10b12f08"
+            },
+            {
+              "slot": 246,
+              "rva": "0x10b12f0c"
+            },
+            {
+              "slot": 247,
+              "rva": "0x10b13014"
+            },
+            {
+              "slot": 248,
+              "rva": "0x10b1301c"
+            },
+            {
+              "slot": 249,
+              "rva": "0x10b13024"
+            },
+            {
+              "slot": 250,
+              "rva": "0x10b16afc"
+            },
+            {
+              "slot": 251,
+              "rva": "0x10b16cd4"
+            },
+            {
+              "slot": 252,
+              "rva": "0x10b17b38"
+            },
+            {
+              "slot": 253,
+              "rva": "0x10b17c78"
+            },
+            {
+              "slot": 254,
+              "rva": "0x10b17c88"
+            },
+            {
+              "slot": 255,
+              "rva": "0x10b17c90"
+            }
+          ]
+        }
+      ]
+    },
+    "Dimension": {
+      "name_strings": [
+        "0x346faf3"
+      ],
+      "candidate_primary_vtables": [
+        {
+          "typeinfo": "0x13e0e2e0",
+          "primary_address_point": "0x13e0da68",
+          "contiguous_text_slots": [
+            {
+              "slot": 0,
+              "rva": "0x10b3a820"
+            },
+            {
+              "slot": 1,
+              "rva": "0x10b3c108"
+            },
+            {
+              "slot": 2,
+              "rva": "0x10b3f208"
+            },
+            {
+              "slot": 3,
+              "rva": "0x10b3f210"
+            },
+            {
+              "slot": 4,
+              "rva": "0x10b3f808"
+            },
+            {
+              "slot": 5,
+              "rva": "0x10b42b10"
+            },
+            {
+              "slot": 6,
+              "rva": "0x10b42b84"
+            },
+            {
+              "slot": 7,
+              "rva": "0x10b42d9c"
+            },
+            {
+              "slot": 8,
+              "rva": "0x10b3f180"
+            },
+            {
+              "slot": 9,
+              "rva": "0x10b3f884"
+            },
+            {
+              "slot": 10,
+              "rva": "0x10b3f894"
+            }
+          ]
+        }
+      ]
+    },
+    "Level": {
+      "name_strings": [
+        "0x346dbe4"
+      ],
+      "candidate_primary_vtables": [
+        {
+          "typeinfo": "0x13e0d5f8",
+          "primary_address_point": "0x13e0ac88",
+          "contiguous_text_slots": [
+            {
+              "slot": 0,
+              "rva": "0x10b0b2a8"
+            },
+            {
+              "slot": 1,
+              "rva": "0x10b0d9f0"
+            },
+            {
+              "slot": 2,
+              "rva": "0x10b07d74"
+            },
+            {
+              "slot": 3,
+              "rva": "0x10b0d9fc"
+            },
+            {
+              "slot": 4,
+              "rva": "0x10b0e330"
+            },
+            {
+              "slot": 5,
+              "rva": "0x10b0eb50"
+            },
+            {
+              "slot": 6,
+              "rva": "0x10b0ebf0"
+            },
+            {
+              "slot": 7,
+              "rva": "0x10b0ec00"
+            },
+            {
+              "slot": 8,
+              "rva": "0x10b0ec10"
+            },
+            {
+              "slot": 9,
+              "rva": "0x10b0ecec"
+            },
+            {
+              "slot": 10,
+              "rva": "0x10b0ee10"
+            },
+            {
+              "slot": 11,
+              "rva": "0x10b0aff0"
+            },
+            {
+              "slot": 12,
+              "rva": "0x10b0ebe4"
+            },
+            {
+              "slot": 13,
+              "rva": "0x10b19b7c"
+            },
+            {
+              "slot": 14,
+              "rva": "0x10b19be4"
+            },
+            {
+              "slot": 15,
+              "rva": "0x10b0ef34"
+            },
+            {
+              "slot": 16,
+              "rva": "0x10b0ef50"
+            },
+            {
+              "slot": 17,
+              "rva": "0x10b0ef58"
+            },
+            {
+              "slot": 18,
+              "rva": "0x10b0ef60"
+            },
+            {
+              "slot": 19,
+              "rva": "0x10b0ef68"
+            },
+            {
+              "slot": 20,
+              "rva": "0x10b0efdc"
+            },
+            {
+              "slot": 21,
+              "rva": "0x10b0efe4"
+            },
+            {
+              "slot": 22,
+              "rva": "0x10b16d3c"
+            },
+            {
+              "slot": 23,
+              "rva": "0x10b16d44"
+            },
+            {
+              "slot": 24,
+              "rva": "0x10b16da4"
+            },
+            {
+              "slot": 25,
+              "rva": "0x10b16dac"
+            },
+            {
+              "slot": 26,
+              "rva": "0x10b16de8"
+            },
+            {
+              "slot": 27,
+              "rva": "0x10b16e48"
+            },
+            {
+              "slot": 28,
+              "rva": "0x10b16dbc"
+            },
+            {
+              "slot": 29,
+              "rva": "0x10b16dc4"
+            },
+            {
+              "slot": 30,
+              "rva": "0x10b16dcc"
+            },
+            {
+              "slot": 31,
+              "rva": "0x10b16dd4"
+            },
+            {
+              "slot": 32,
+              "rva": "0x10b16ddc"
+            },
+            {
+              "slot": 33,
+              "rva": "0x10b16ea0"
+            },
+            {
+              "slot": 34,
+              "rva": "0x10b16ea8"
+            },
+            {
+              "slot": 35,
+              "rva": "0x10b16eb0"
+            },
+            {
+              "slot": 36,
+              "rva": "0x10b16eb8"
+            },
+            {
+              "slot": 37,
+              "rva": "0x10b17d14"
+            },
+            {
+              "slot": 38,
+              "rva": "0x10b15f98"
+            },
+            {
+              "slot": 39,
+              "rva": "0x10b0f04c"
+            },
+            {
+              "slot": 40,
+              "rva": "0x10b17d94"
+            },
+            {
+              "slot": 41,
+              "rva": "0x10b17d30"
+            },
+            {
+              "slot": 42,
+              "rva": "0x10b17d4c"
+            },
+            {
+              "slot": 43,
+              "rva": "0x10b17d68"
+            },
+            {
+              "slot": 44,
+              "rva": "0x10b121b0"
+            },
+            {
+              "slot": 45,
+              "rva": "0x10b11f44"
+            },
+            {
+              "slot": 46,
+              "rva": "0x10b120f8"
+            },
+            {
+              "slot": 47,
+              "rva": "0x10b127f0"
+            },
+            {
+              "slot": 48,
+              "rva": "0x10b12874"
+            },
+            {
+              "slot": 49,
+              "rva": "0x10b12420"
+            },
+            {
+              "slot": 50,
+              "rva": "0x10b12720"
+            },
+            {
+              "slot": 51,
+              "rva": "0x10b1287c"
+            },
+            {
+              "slot": 52,
+              "rva": "0x10b12880"
+            },
+            {
+              "slot": 53,
+              "rva": "0x10b1288c"
+            },
+            {
+              "slot": 54,
+              "rva": "0x10b12898"
+            },
+            {
+              "slot": 55,
+              "rva": "0x10b128a4"
+            },
+            {
+              "slot": 56,
+              "rva": "0x10b129f4"
+            },
+            {
+              "slot": 57,
+              "rva": "0x10b12a5c"
+            },
+            {
+              "slot": 58,
+              "rva": "0x10b12ac4"
+            },
+            {
+              "slot": 59,
+              "rva": "0x10b12b24"
+            },
+            {
+              "slot": 60,
+              "rva": "0x10b12be0"
+            },
+            {
+              "slot": 61,
+              "rva": "0x10b12c9c"
+            },
+            {
+              "slot": 62,
+              "rva": "0x10b1297c"
+            },
+            {
+              "slot": 63,
+              "rva": "0x10b12984"
+            },
+            {
+              "slot": 64,
+              "rva": "0x10b1298c"
+            },
+            {
+              "slot": 65,
+              "rva": "0x10b12d68"
+            },
+            {
+              "slot": 66,
+              "rva": "0x10b1308c"
+            },
+            {
+              "slot": 67,
+              "rva": "0x10b130f4"
+            },
+            {
+              "slot": 68,
+              "rva": "0x10b1315c"
+            },
+            {
+              "slot": 69,
+              "rva": "0x10b15bdc"
+            },
+            {
+              "slot": 70,
+              "rva": "0x10b15be4"
+            },
+            {
+              "slot": 71,
+              "rva": "0x10b15bec"
+            },
+            {
+              "slot": 72,
+              "rva": "0x10b15cdc"
+            },
+            {
+              "slot": 73,
+              "rva": "0x10b15ce4"
+            },
+            {
+              "slot": 74,
+              "rva": "0x10b15cec"
+            },
+            {
+              "slot": 75,
+              "rva": "0x10b15cf4"
+            },
+            {
+              "slot": 76,
+              "rva": "0x10b15bf4"
+            },
+            {
+              "slot": 77,
+              "rva": "0x10b15d34"
+            },
+            {
+              "slot": 78,
+              "rva": "0x10b15d3c"
+            },
+            {
+              "slot": 79,
+              "rva": "0x10b15fb0"
+            },
+            {
+              "slot": 80,
+              "rva": "0x10b1814c"
+            },
+            {
+              "slot": 81,
+              "rva": "0x10b18168"
+            },
+            {
+              "slot": 82,
+              "rva": "0x10b1818c"
+            },
+            {
+              "slot": 83,
+              "rva": "0x10b18480"
+            },
+            {
+              "slot": 84,
+              "rva": "0x10b184ac"
+            },
+            {
+              "slot": 85,
+              "rva": "0x10b15d44"
+            },
+            {
+              "slot": 86,
+              "rva": "0x10b15d54"
+            },
+            {
+              "slot": 87,
+              "rva": "0x10b15d64"
+            },
+            {
+              "slot": 88,
+              "rva": "0x10b15d74"
+            },
+            {
+              "slot": 89,
+              "rva": "0x10b15d84"
+            },
+            {
+              "slot": 90,
+              "rva": "0x10b0b0d4"
+            },
+            {
+              "slot": 91,
+              "rva": "0x10b15d9c"
+            },
+            {
+              "slot": 92,
+              "rva": "0x10b15dac"
+            },
+            {
+              "slot": 93,
+              "rva": "0x10b15dbc"
+            },
+            {
+              "slot": 94,
+              "rva": "0x10b066d0"
+            },
+            {
+              "slot": 95,
+              "rva": "0x10b15dd4"
+            },
+            {
+              "slot": 96,
+              "rva": "0x10b15de4"
+            },
+            {
+              "slot": 97,
+              "rva": "0x10b15df4"
+            },
+            {
+              "slot": 98,
+              "rva": "0x10b0b078"
+            },
+            {
+              "slot": 99,
+              "rva": "0x10b15ed8"
+            },
+            {
+              "slot": 100,
+              "rva": "0x10b15ee8"
+            },
+            {
+              "slot": 101,
+              "rva": "0x10b15ef8"
+            },
+            {
+              "slot": 102,
+              "rva": "0x10b15f08"
+            },
+            {
+              "slot": 103,
+              "rva": "0x10b15f18"
+            },
+            {
+              "slot": 104,
+              "rva": "0x10b15f38"
+            },
+            {
+              "slot": 105,
+              "rva": "0x10b15f58"
+            },
+            {
+              "slot": 106,
+              "rva": "0x10b15f70"
+            },
+            {
+              "slot": 107,
+              "rva": "0x10b15f88"
+            },
+            {
+              "slot": 108,
+              "rva": "0x10b15f90"
+            },
+            {
+              "slot": 109,
+              "rva": "0x10b15fa0"
+            },
+            {
+              "slot": 110,
+              "rva": "0x10b15fa8"
+            },
+            {
+              "slot": 111,
+              "rva": "0x10b141b4"
+            },
+            {
+              "slot": 112,
+              "rva": "0x10b13fe8"
+            },
+            {
+              "slot": 113,
+              "rva": "0x10b13164"
+            },
+            {
+              "slot": 114,
+              "rva": "0x10b13268"
+            },
+            {
+              "slot": 115,
+              "rva": "0x10b13304"
+            },
+            {
+              "slot": 116,
+              "rva": "0x10b1330c"
+            },
+            {
+              "slot": 117,
+              "rva": "0x10b16ec0"
+            },
+            {
+              "slot": 118,
+              "rva": "0x10b16eec"
+            },
+            {
+              "slot": 119,
+              "rva": "0x10b0f750"
+            },
+            {
+              "slot": 120,
+              "rva": "0x10b0f794"
+            },
+            {
+              "slot": 121,
+              "rva": "0x10b1331c"
+            },
+            {
+              "slot": 122,
+              "rva": "0x10b13440"
+            },
+            {
+              "slot": 123,
+              "rva": "0x10b13480"
+            },
+            {
+              "slot": 124,
+              "rva": "0x10b134d0"
+            },
+            {
+              "slot": 125,
+              "rva": "0x10b13538"
+            },
+            {
+              "slot": 126,
+              "rva": "0x10b13658"
+            },
+            {
+              "slot": 127,
+              "rva": "0x10b13740"
+            },
+            {
+              "slot": 128,
+              "rva": "0x10b10ce8"
+            },
+            {
+              "slot": 129,
+              "rva": "0x10b10dc4"
+            },
+            {
+              "slot": 130,
+              "rva": "0x10b0f72c"
+            },
+            {
+              "slot": 131,
+              "rva": "0x10b0f6d4"
+            },
+            {
+              "slot": 132,
+              "rva": "0x10b0f700"
+            },
+            {
+              "slot": 133,
+              "rva": "0x10b14070"
+            },
+            {
+              "slot": 134,
+              "rva": "0x10b13eac"
+            },
+            {
+              "slot": 135,
+              "rva": "0x10b1401c"
+            },
+            {
+              "slot": 136,
+              "rva": "0x10b1403c"
+            },
+            {
+              "slot": 137,
+              "rva": "0x10b141e8"
+            },
+            {
+              "slot": 138,
+              "rva": "0x10b14204"
+            },
+            {
+              "slot": 139,
+              "rva": "0x10b14230"
+            },
+            {
+              "slot": 140,
+              "rva": "0x10b1424c"
+            },
+            {
+              "slot": 141,
+              "rva": "0x10b142b8"
+            },
+            {
+              "slot": 142,
+              "rva": "0x10b139f8"
+            }
+          ]
+        }
+      ]
+    },
+    "MatrixStack": {
+      "name_strings": [],
+      "candidate_primary_vtables": []
+    },
+    "ScreenContext": {
+      "name_strings": [],
+      "candidate_primary_vtables": []
+    },
+    "Tessellator": {
+      "name_strings": [],
+      "candidate_primary_vtables": []
+    }
+  }
+}

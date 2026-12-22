@@ -1,0 +1,940 @@
+
+/tmp/mapdeps/libpreloader.so:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+00000000000785fc <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE>:
+   785fc: a9ba7bfd     	stp	x29, x30, [sp, #-0x60]!
+   78600: a9016ffc     	stp	x28, x27, [sp, #0x10]
+   78604: a90267fa     	stp	x26, x25, [sp, #0x20]
+   78608: a9035ff8     	stp	x24, x23, [sp, #0x30]
+   7860c: a90457f6     	stp	x22, x21, [sp, #0x40]
+   78610: a9054ff4     	stp	x20, x19, [sp, #0x50]
+   78614: 910003fd     	mov	x29, sp
+   78618: d10b83ff     	sub	sp, sp, #0x2e0
+   7861c: d53bd058     	mrs	x24, TPIDR_EL0
+   78620: 90fffd2b     	adrp	x11, 0x1c000 <GCC_except_table9+0x18>
+   78624: 913bed6b     	add	x11, x11, #0xefb
+   78628: f9401708     	ldr	x8, [x24, #0x28]
+   7862c: f81e83a8     	stur	x8, [x29, #-0x18]
+   78630: 39400008     	ldrb	w8, [x0]
+   78634: f900abeb     	str	x11, [sp, #0x150]
+   78638: a940ac09     	ldp	x9, x11, [x0, #0x8]
+   7863c: a908ffff     	stp	xzr, xzr, [sp, #0x88]
+   78640: d341fd0a     	lsr	x10, x8, #1
+   78644: 7200011f     	tst	w8, #0x1
+   78648: f9004fff     	str	xzr, [sp, #0x98]
+   7864c: a9077fff     	stp	xzr, xzr, [sp, #0x70]
+   78650: 9a890142     	csel	x2, x10, x9, eq
+   78654: 9a801561     	csinc	x1, x11, x0, ne
+   78658: f90043ff     	str	xzr, [sp, #0x80]
+   7865c: a905ffff     	stp	xzr, xzr, [sp, #0x58]
+   78660: f90037ff     	str	xzr, [sp, #0x68]
+   78664: a9047fff     	stp	xzr, xzr, [sp, #0x40]
+   78668: f9002bff     	str	xzr, [sp, #0x50]
+   7866c: 790113ff     	strh	wzr, [sp, #0x88]
+   78670: b40000e2     	cbz	x2, 0x7868c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x90>
+   78674: f102845f     	cmp	x2, #0xa1
+   78678: 540001c3     	b.lo	0x786b0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xb4>
+   7867c: b0fffd42     	adrp	x2, 0x21000 <stbi__process_marker.tag.77+0x4233>
+   78680: 91357c42     	add	x2, x2, #0xd5f
+   78684: 52800483     	mov	w3, #0x24               // =36
+   78688: 14000004     	b	0x78698 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x9c>
+   7868c: b0fffd22     	adrp	x2, 0x1d000 <stbi__process_marker.tag.77+0x233>
+   78690: 913c5842     	add	x2, x2, #0xf16
+   78694: 52800443     	mov	w3, #0x22               // =34
+   78698: b0000448     	adrp	x8, 0x101000 <vsnprintf+0x101000>
+   7869c: f947e100     	ldr	x0, [x8, #0xfc0]
+   786a0: 910543e4     	add	x4, sp, #0x150
+   786a4: 528000c1     	mov	w1, #0x6                // =6
+   786a8: 97ff2ac3     	bl	0x431b4 <_ZNK2pl3log6Logger3logIJRPKcEEEviNSt6__ndk117basic_string_viewIcNS6_11char_traitsIcEEEEDpOT_>
+   786ac: 14000024     	b	0x7873c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x140>
+   786b0: aa0003f3     	mov	x19, x0
+   786b4: 910223e0     	add	x0, sp, #0x88
+   786b8: 97ffe691     	bl	0x720fc <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_externalEPKcm>
+   786bc: 39406268     	ldrb	w8, [x19, #0x18]
+   786c0: a942266a     	ldp	x10, x9, [x19, #0x20]
+   786c4: 3941c3ec     	ldrb	w12, [sp, #0x70]
+   786c8: 9100666d     	add	x13, x19, #0x19
+   786cc: d341fd0b     	lsr	x11, x8, #1
+   786d0: 7200011f     	tst	w8, #0x1
+   786d4: d0fffd28     	adrp	x8, 0x1e000 <stbi__process_marker.tag.77+0x1233>
+   786d8: 9132ed08     	add	x8, x8, #0xcbb
+   786dc: 9a8901a1     	csel	x1, x13, x9, eq
+   786e0: 9a8a0162     	csel	x2, x11, x10, eq
+   786e4: f900abe8     	str	x8, [sp, #0x150]
+   786e8: 3700012c     	tbnz	w12, #0x0, 0x7870c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x110>
+   786ec: 7900e3ff     	strh	wzr, [sp, #0x70]
+   786f0: b4000162     	cbz	x2, 0x7871c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x120>
+   786f4: f102845f     	cmp	x2, #0xa1
+   786f8: 540006c3     	b.lo	0x787d0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x1d4>
+   786fc: b0fffd42     	adrp	x2, 0x21000 <stbi__process_marker.tag.77+0x4233>
+   78700: 91357c42     	add	x2, x2, #0xd5f
+   78704: 52800483     	mov	w3, #0x24               // =36
+   78708: 14000008     	b	0x78728 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x12c>
+   7870c: f94043e8     	ldr	x8, [sp, #0x80]
+   78710: 3900011f     	strb	wzr, [x8]
+   78714: f9003fff     	str	xzr, [sp, #0x78]
+   78718: b5fffee2     	cbnz	x2, 0x786f4 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xf8>
+   7871c: b0fffd22     	adrp	x2, 0x1d000 <stbi__process_marker.tag.77+0x233>
+   78720: 913c5842     	add	x2, x2, #0xf16
+   78724: 52800443     	mov	w3, #0x22               // =34
+   78728: b0000448     	adrp	x8, 0x101000 <vsnprintf+0x101000>
+   7872c: f947e100     	ldr	x0, [x8, #0xfc0]
+   78730: 910543e4     	add	x4, sp, #0x150
+   78734: 528000c1     	mov	w1, #0x6                // =6
+   78738: 97ff2a9f     	bl	0x431b4 <_ZNK2pl3log6Logger3logIJRPKcEEEviNSt6__ndk117basic_string_viewIcNS6_11char_traitsIcEEEEDpOT_>
+   7873c: 2a1f03f3     	mov	w19, wzr
+   78740: 394103e8     	ldrb	w8, [sp, #0x40]
+   78744: 370002c8     	tbnz	w8, #0x0, 0x7879c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x1a0>
+   78748: 394163e8     	ldrb	w8, [sp, #0x58]
+   7874c: 37000308     	tbnz	w8, #0x0, 0x787ac <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x1b0>
+   78750: 3941c3e8     	ldrb	w8, [sp, #0x70]
+   78754: 37000348     	tbnz	w8, #0x0, 0x787bc <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x1c0>
+   78758: 394223e8     	ldrb	w8, [sp, #0x88]
+   7875c: 36000068     	tbz	w8, #0x0, 0x78768 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x16c>
+   78760: f9404fe0     	ldr	x0, [sp, #0x98]
+   78764: 9401ec07     	bl	0xf3780 <_ZdlPv@plt>
+   78768: f9401708     	ldr	x8, [x24, #0x28]
+   7876c: f85e83a9     	ldur	x9, [x29, #-0x18]
+   78770: eb09011f     	cmp	x8, x9
+   78774: 54006641     	b.ne	0x7943c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe40>
+   78778: 2a1303e0     	mov	w0, w19
+   7877c: 910b83ff     	add	sp, sp, #0x2e0
+   78780: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+   78784: a94457f6     	ldp	x22, x21, [sp, #0x40]
+   78788: a9435ff8     	ldp	x24, x23, [sp, #0x30]
+   7878c: a94267fa     	ldp	x26, x25, [sp, #0x20]
+   78790: a9416ffc     	ldp	x28, x27, [sp, #0x10]
+   78794: a8c67bfd     	ldp	x29, x30, [sp], #0x60
+   78798: d65f03c0     	ret
+   7879c: f9402be0     	ldr	x0, [sp, #0x50]
+   787a0: 9401ebf8     	bl	0xf3780 <_ZdlPv@plt>
+   787a4: 394163e8     	ldrb	w8, [sp, #0x58]
+   787a8: 3607fd48     	tbz	w8, #0x0, 0x78750 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x154>
+   787ac: f94037e0     	ldr	x0, [sp, #0x68]
+   787b0: 9401ebf4     	bl	0xf3780 <_ZdlPv@plt>
+   787b4: 3941c3e8     	ldrb	w8, [sp, #0x70]
+   787b8: 3607fd08     	tbz	w8, #0x0, 0x78758 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x15c>
+   787bc: f94043e0     	ldr	x0, [sp, #0x80]
+   787c0: 9401ebf0     	bl	0xf3780 <_ZdlPv@plt>
+   787c4: 394223e8     	ldrb	w8, [sp, #0x88]
+   787c8: 3707fcc8     	tbnz	w8, #0x0, 0x78760 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x164>
+   787cc: 17ffffe7     	b	0x78768 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x16c>
+   787d0: 9101c3e0     	add	x0, sp, #0x70
+   787d4: 97ffe64a     	bl	0x720fc <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_externalEPKcm>
+   787d8: 3940c268     	ldrb	w8, [x19, #0x30]
+   787dc: a943a66a     	ldp	x10, x9, [x19, #0x38]
+   787e0: 9100c66c     	add	x12, x19, #0x31
+   787e4: 394163ed     	ldrb	w13, [sp, #0x58]
+   787e8: d341fd0b     	lsr	x11, x8, #1
+   787ec: 7200011f     	tst	w8, #0x1
+   787f0: 90fffd28     	adrp	x8, 0x1c000 <GCC_except_table9+0x18>
+   787f4: 9131fd08     	add	x8, x8, #0xc7f
+   787f8: 9a890181     	csel	x1, x12, x9, eq
+   787fc: 9a8a0162     	csel	x2, x11, x10, eq
+   78800: f900abe8     	str	x8, [sp, #0x150]
+   78804: 3700008d     	tbnz	w13, #0x0, 0x78814 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x218>
+   78808: 7900b3ff     	strh	wzr, [sp, #0x58]
+   7880c: b50000c2     	cbnz	x2, 0x78824 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x228>
+   78810: 14000012     	b	0x78858 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x25c>
+   78814: f94037e8     	ldr	x8, [sp, #0x68]
+   78818: 3900011f     	strb	wzr, [x8]
+   7881c: f90033ff     	str	xzr, [sp, #0x60]
+   78820: b40001c2     	cbz	x2, 0x78858 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x25c>
+   78824: f110045f     	cmp	x2, #0x401
+   78828: 54000143     	b.lo	0x78850 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x254>
+   7882c: b0000448     	adrp	x8, 0x101000 <vsnprintf+0x101000>
+   78830: f947e100     	ldr	x0, [x8, #0xfc0]
+   78834: b0fffd42     	adrp	x2, 0x21000 <stbi__process_marker.tag.77+0x4233>
+   78838: 91357c42     	add	x2, x2, #0xd5f
+   7883c: 910543e4     	add	x4, sp, #0x150
+   78840: 528000c1     	mov	w1, #0x6                // =6
+   78844: 52800483     	mov	w3, #0x24               // =36
+   78848: 97ff2a5b     	bl	0x431b4 <_ZNK2pl3log6Logger3logIJRPKcEEEviNSt6__ndk117basic_string_viewIcNS6_11char_traitsIcEEEEDpOT_>
+   7884c: 17ffffbc     	b	0x7873c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x140>
+   78850: 910163e0     	add	x0, sp, #0x58
+   78854: 97ffe62a     	bl	0x720fc <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_externalEPKcm>
+   78858: 39412268     	ldrb	w8, [x19, #0x48]
+   7885c: a945266a     	ldp	x10, x9, [x19, #0x50]
+   78860: 9101266c     	add	x12, x19, #0x49
+   78864: 394103ed     	ldrb	w13, [sp, #0x40]
+   78868: d341fd0b     	lsr	x11, x8, #1
+   7886c: 7200011f     	tst	w8, #0x1
+   78870: b0fffd48     	adrp	x8, 0x21000 <stbi__process_marker.tag.77+0x4233>
+   78874: 91177908     	add	x8, x8, #0x5de
+   78878: 9a890181     	csel	x1, x12, x9, eq
+   7887c: 9a8a0162     	csel	x2, x11, x10, eq
+   78880: f900abe8     	str	x8, [sp, #0x150]
+   78884: 3700008d     	tbnz	w13, #0x0, 0x78894 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x298>
+   78888: 790083ff     	strh	wzr, [sp, #0x40]
+   7888c: b50000c2     	cbnz	x2, 0x788a4 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x2a8>
+   78890: 14000012     	b	0x788d8 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x2dc>
+   78894: f9402be8     	ldr	x8, [sp, #0x50]
+   78898: 3900011f     	strb	wzr, [x8]
+   7889c: f90027ff     	str	xzr, [sp, #0x48]
+   788a0: b40001c2     	cbz	x2, 0x788d8 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x2dc>
+   788a4: f102845f     	cmp	x2, #0xa1
+   788a8: 54000143     	b.lo	0x788d0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x2d4>
+   788ac: b0000448     	adrp	x8, 0x101000 <vsnprintf+0x101000>
+   788b0: f947e100     	ldr	x0, [x8, #0xfc0]
+   788b4: b0fffd42     	adrp	x2, 0x21000 <stbi__process_marker.tag.77+0x4233>
+   788b8: 91357c42     	add	x2, x2, #0xd5f
+   788bc: 910543e4     	add	x4, sp, #0x150
+   788c0: 528000c1     	mov	w1, #0x6                // =6
+   788c4: 52800483     	mov	w3, #0x24               // =36
+   788c8: 97ff2a3b     	bl	0x431b4 <_ZNK2pl3log6Logger3logIJRPKcEEEviNSt6__ndk117basic_string_viewIcNS6_11char_traitsIcEEEEDpOT_>
+   788cc: 17ffff9c     	b	0x7873c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x140>
+   788d0: 910103e0     	add	x0, sp, #0x40
+   788d4: 97ffe60a     	bl	0x720fc <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_externalEPKcm>
+   788d8: d503201f     	nop
+   788dc: 1044a260     	adr	x0, 0x101d28 <__emutls_v.__tls_guard>
+   788e0: 9401ebc0     	bl	0xf37e0 <__emutls_get_address@plt>
+   788e4: 39400008     	ldrb	w8, [x0]
+   788e8: 34005088     	cbz	w8, 0x792f8 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xcfc>
+   788ec: d503201f     	nop
+   788f0: 1044a0c0     	adr	x0, 0x101d08 <__emutls_v._ZN2pl7runtime12_GLOBAL__N_120g_currentOwnerModIdsE>
+   788f4: 9401ebbb     	bl	0xf37e0 <__emutls_get_address@plt>
+   788f8: a9405408     	ldp	x8, x21, [x0]
+   788fc: eb15011f     	cmp	x8, x21
+   78900: 540001e0     	b.eq	0x7893c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x340>
+   78904: aa0003f4     	mov	x20, x0
+   78908: d503201f     	nop
+   7890c: 1044a0e0     	adr	x0, 0x101d28 <__emutls_v.__tls_guard>
+   78910: 9401ebb4     	bl	0xf37e0 <__emutls_get_address@plt>
+   78914: 39400008     	ldrb	w8, [x0]
+   78918: 340050e8     	cbz	w8, 0x79334 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xd38>
+   7891c: aa1503e8     	mov	x8, x21
+   78920: 385e8d09     	ldrb	w9, [x8, #-0x18]!
+   78924: 37000129     	tbnz	w9, #0x0, 0x78948 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x34c>
+   78928: f9400909     	ldr	x9, [x8, #0x10]
+   7892c: 3dc00100     	ldr	q0, [x8]
+   78930: f9001be9     	str	x9, [sp, #0x30]
+   78934: 3d800be0     	str	q0, [sp, #0x20]
+   78938: 14000007     	b	0x78954 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x358>
+   7893c: a9027fff     	stp	xzr, xzr, [sp, #0x20]
+   78940: f9001bff     	str	xzr, [sp, #0x30]
+   78944: 14000004     	b	0x78954 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x358>
+   78948: a97f06a2     	ldp	x2, x1, [x21, #-0x10]
+   7894c: 910083e0     	add	x0, sp, #0x20
+   78950: 97ff2726     	bl	0x425e8 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE25__init_copy_ctor_externalEPKcm>
+   78954: 394083e8     	ldrb	w8, [sp, #0x20]
+   78958: f94017e9     	ldr	x9, [sp, #0x28]
+   7895c: d341fd0a     	lsr	x10, x8, #1
+   78960: 7200011f     	tst	w8, #0x1
+   78964: 9a890148     	csel	x8, x10, x9, eq
+   78968: b4000328     	cbz	x8, 0x789cc <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x3d0>
+   7896c: 394103e8     	ldrb	w8, [sp, #0x40]
+   78970: f94027e9     	ldr	x9, [sp, #0x48]
+   78974: d341fd0a     	lsr	x10, x8, #1
+   78978: 7200011f     	tst	w8, #0x1
+   7897c: 9a890148     	csel	x8, x10, x9, eq
+   78980: b4000208     	cbz	x8, 0x789c0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x3c4>
+   78984: 910103e0     	add	x0, sp, #0x40
+   78988: 910083e1     	add	x1, sp, #0x20
+   7898c: 97fff797     	bl	0x767e8 <_ZNSt6__ndk1eqB8ne190000INS_9allocatorIcEEEEbRKNS_12basic_stringIcNS_11char_traitsIcEET_EES9_>
+   78990: 370001e0     	tbnz	w0, #0x0, 0x789cc <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x3d0>
+   78994: b0000448     	adrp	x8, 0x101000 <vsnprintf+0x101000>
+   78998: f947e100     	ldr	x0, [x8, #0xfc0]
+   7899c: b0fffd42     	adrp	x2, 0x21000 <stbi__process_marker.tag.77+0x4233>
+   789a0: 9127fc42     	add	x2, x2, #0x9ff
+   789a4: 910223e4     	add	x4, sp, #0x88
+   789a8: 910103e5     	add	x5, sp, #0x40
+   789ac: 910083e6     	add	x6, sp, #0x20
+   789b0: 528000c1     	mov	w1, #0x6                // =6
+   789b4: 52800ac3     	mov	w3, #0x56               // =86
+   789b8: 94003749     	bl	0x866dc <_ZNK2pl3log6Logger3logIJRNSt6__ndk112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEESA_RKS9_EEEviNS3_17basic_string_viewIcS6_EEDpOT_>
+   789bc: 14000018     	b	0x78a1c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x420>
+   789c0: 910103e0     	add	x0, sp, #0x40
+   789c4: 910083e1     	add	x1, sp, #0x20
+   789c8: 9401ed06     	bl	0xf3de0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_@plt>
+   789cc: a946a269     	ldp	x9, x8, [x19, #0x68]
+   789d0: d2994379     	mov	x25, #0xca1b            // =51739
+   789d4: f2a50d79     	movk	x25, #0x286b, lsl #16
+   789d8: f2d435f9     	movk	x25, #0xa1af, lsl #32
+   789dc: cb090108     	sub	x8, x8, x9
+   789e0: f2f0d799     	movk	x25, #0x86bc, lsl #48
+   789e4: 9343fd08     	asr	x8, x8, #3
+   789e8: 9b197d08     	mul	x8, x8, x25
+   789ec: f102051f     	cmp	x8, #0x81
+   789f0: 540001a3     	b.lo	0x78a24 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x428>
+   789f4: b0000449     	adrp	x9, 0x101000 <vsnprintf+0x101000>
+   789f8: f900abe8     	str	x8, [sp, #0x150]
+   789fc: f947e120     	ldr	x0, [x9, #0xfc0]
+   78a00: 90fffd42     	adrp	x2, 0x20000 <stbi__process_marker.tag.77+0x3233>
+   78a04: 91083842     	add	x2, x2, #0x20e
+   78a08: 910223e4     	add	x4, sp, #0x88
+   78a0c: 910543e5     	add	x5, sp, #0x150
+   78a10: 528000c1     	mov	w1, #0x6                // =6
+   78a14: 52800683     	mov	w3, #0x34               // =52
+   78a18: 940037ad     	bl	0x868cc <_ZNK2pl3log6Logger3logIJRNSt6__ndk112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEEmEEEviNS3_17basic_string_viewIcS6_EEDpOT_>
+   78a1c: 2a1f03f3     	mov	w19, wzr
+   78a20: 14000231     	b	0x792e4 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xce8>
+   78a24: 6f00e400     	movi	v0.2d, #0000000000000000
+   78a28: 910223e8     	add	x8, sp, #0x88
+   78a2c: f9404fe9     	ldr	x9, [sp, #0x98]
+   78a30: f94043ea     	ldr	x10, [sp, #0x80]
+   78a34: f9405260     	ldr	x0, [x19, #0xa0]
+   78a38: f900f3ff     	str	xzr, [sp, #0x1e0]
+   78a3c: f900b3e9     	str	x9, [sp, #0x160]
+   78a40: 910267e9     	add	x9, sp, #0x99
+   78a44: f9010bff     	str	xzr, [sp, #0x210]
+   78a48: ad1283e0     	stp	q0, q0, [sp, #0x250]
+   78a4c: ad1383e0     	stp	q0, q0, [sp, #0x270]
+   78a50: ad1483e0     	stp	q0, q0, [sp, #0x290]
+   78a54: 3dc00100     	ldr	q0, [x8]
+   78a58: f90123ff     	str	xzr, [sp, #0x240]
+   78a5c: 3d8057e0     	str	q0, [sp, #0x150]
+   78a60: 3dc01fe0     	ldr	q0, [sp, #0x70]
+   78a64: f9015bff     	str	xzr, [sp, #0x2b0]
+   78a68: 3c8e0100     	stur	q0, [x8, #0xe0]
+   78a6c: f94037e8     	ldr	x8, [sp, #0x68]
+   78a70: 3cc583e0     	ldur	q0, [sp, #0x58]
+   78a74: 790113ff     	strh	wzr, [sp, #0x88]
+   78a78: f900cbe8     	str	x8, [sp, #0x190]
+   78a7c: f9402be8     	ldr	x8, [sp, #0x50]
+   78a80: 3d8063e0     	str	q0, [sp, #0x180]
+   78a84: 3dc013e0     	ldr	q0, [sp, #0x40]
+   78a88: f900d7e8     	str	x8, [sp, #0x1a8]
+   78a8c: 7940c268     	ldrh	w8, [x19, #0x60]
+   78a90: f900bfea     	str	x10, [sp, #0x178]
+   78a94: 7900e3ff     	strh	wzr, [sp, #0x70]
+   78a98: 7900b3ff     	strh	wzr, [sp, #0x58]
+   78a9c: 3c8ff120     	stur	q0, [x9, #0xff]
+   78aa0: 790083ff     	strh	wzr, [sp, #0x40]
+   78aa4: 790363e8     	strh	w8, [sp, #0x1b0]
+   78aa8: b40000e0     	cbz	x0, 0x78ac4 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x4c8>
+   78aac: 91020268     	add	x8, x19, #0x80
+   78ab0: eb08001f     	cmp	x0, x8
+   78ab4: 540000c0     	b.eq	0x78acc <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x4d0>
+   78ab8: f9400008     	ldr	x8, [x0]
+   78abc: f9400908     	ldr	x8, [x8, #0x10]
+   78ac0: d63f0100     	blr	x8
+   78ac4: f90063e0     	str	x0, [sp, #0xc0]
+   78ac8: 14000007     	b	0x78ae4 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x4e8>
+   78acc: 910283e8     	add	x8, sp, #0xa0
+   78ad0: f90063e8     	str	x8, [sp, #0xc0]
+   78ad4: f9400008     	ldr	x8, [x0]
+   78ad8: f9400d08     	ldr	x8, [x8, #0x18]
+   78adc: 910283e1     	add	x1, sp, #0xa0
+   78ae0: d63f0100     	blr	x8
+   78ae4: 910543f5     	add	x21, sp, #0x150
+   78ae8: 910283e0     	add	x0, sp, #0xa0
+   78aec: 910283f4     	add	x20, sp, #0xa0
+   78af0: 9101c2a1     	add	x1, x21, #0x70
+   78af4: 94004288     	bl	0x89514 <_ZNSt6__ndk110__function12__value_funcIFvNS_17basic_string_viewIcNS_11char_traitsIcEEEEbEE4swapB8ne190000ERS7_>
+   78af8: f94063e0     	ldr	x0, [sp, #0xc0]
+   78afc: eb14001f     	cmp	x0, x20
+   78b00: 54000080     	b.eq	0x78b10 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x514>
+   78b04: b4000100     	cbz	x0, 0x78b24 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x528>
+   78b08: 52800508     	mov	w8, #0x28               // =40
+   78b0c: 14000003     	b	0x78b18 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x51c>
+   78b10: 52800408     	mov	w8, #0x20               // =32
+   78b14: 910283e0     	add	x0, sp, #0xa0
+   78b18: f9400009     	ldr	x9, [x0]
+   78b1c: f8686928     	ldr	x8, [x9, x8]
+   78b20: d63f0100     	blr	x8
+   78b24: f9406a68     	ldr	x8, [x19, #0xd0]
+   78b28: b4000128     	cbz	x8, 0x78b4c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x550>
+   78b2c: 9102c260     	add	x0, x19, #0xb0
+   78b30: eb00011f     	cmp	x8, x0
+   78b34: 54000120     	b.eq	0x78b58 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x55c>
+   78b38: f9400109     	ldr	x9, [x8]
+   78b3c: f9400929     	ldr	x9, [x9, #0x10]
+   78b40: aa0803e0     	mov	x0, x8
+   78b44: d63f0120     	blr	x9
+   78b48: 14000002     	b	0x78b50 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x554>
+   78b4c: aa1f03e0     	mov	x0, xzr
+   78b50: f90063e0     	str	x0, [sp, #0xc0]
+   78b54: 14000007     	b	0x78b70 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x574>
+   78b58: 910283e8     	add	x8, sp, #0xa0
+   78b5c: f9400009     	ldr	x9, [x0]
+   78b60: f90063e8     	str	x8, [sp, #0xc0]
+   78b64: f9400d28     	ldr	x8, [x9, #0x18]
+   78b68: 910283e1     	add	x1, sp, #0xa0
+   78b6c: d63f0100     	blr	x8
+   78b70: 910543e8     	add	x8, sp, #0x150
+   78b74: 910283e0     	add	x0, sp, #0xa0
+   78b78: 910283f4     	add	x20, sp, #0xa0
+   78b7c: 91028101     	add	x1, x8, #0xa0
+   78b80: 940042bf     	bl	0x8967c <_ZNSt6__ndk110__function12__value_funcIFvNS_17basic_string_viewIcNS_11char_traitsIcEEEES5_S5_EE4swapB8ne190000ERS7_>
+   78b84: f94063e0     	ldr	x0, [sp, #0xc0]
+   78b88: eb14001f     	cmp	x0, x20
+   78b8c: 54000080     	b.eq	0x78b9c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x5a0>
+   78b90: b4000100     	cbz	x0, 0x78bb0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x5b4>
+   78b94: 52800508     	mov	w8, #0x28               // =40
+   78b98: 14000003     	b	0x78ba4 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x5a8>
+   78b9c: 52800408     	mov	w8, #0x20               // =32
+   78ba0: 910283e0     	add	x0, sp, #0xa0
+   78ba4: f9400009     	ldr	x9, [x0]
+   78ba8: f8686928     	ldr	x8, [x9, x8]
+   78bac: d63f0100     	blr	x8
+   78bb0: f9408268     	ldr	x8, [x19, #0x100]
+   78bb4: b4000128     	cbz	x8, 0x78bd8 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x5dc>
+   78bb8: 91038260     	add	x0, x19, #0xe0
+   78bbc: eb00011f     	cmp	x8, x0
+   78bc0: 54000120     	b.eq	0x78be4 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x5e8>
+   78bc4: f9400109     	ldr	x9, [x8]
+   78bc8: f9400929     	ldr	x9, [x9, #0x10]
+   78bcc: aa0803e0     	mov	x0, x8
+   78bd0: d63f0120     	blr	x9
+   78bd4: 14000002     	b	0x78bdc <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x5e0>
+   78bd8: aa1f03e0     	mov	x0, xzr
+   78bdc: f90063e0     	str	x0, [sp, #0xc0]
+   78be0: 14000007     	b	0x78bfc <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x600>
+   78be4: 910283e8     	add	x8, sp, #0xa0
+   78be8: f9400009     	ldr	x9, [x0]
+   78bec: f90063e8     	str	x8, [sp, #0xc0]
+   78bf0: f9400d28     	ldr	x8, [x9, #0x18]
+   78bf4: 910283e1     	add	x1, sp, #0xa0
+   78bf8: d63f0100     	blr	x8
+   78bfc: 910543e8     	add	x8, sp, #0x150
+   78c00: 910283e0     	add	x0, sp, #0xa0
+   78c04: 910283f4     	add	x20, sp, #0xa0
+   78c08: 91034101     	add	x1, x8, #0xd0
+   78c0c: 94000d25     	bl	0x7c0a0 <_ZNSt6__ndk110__function12__value_funcIFvNS_17basic_string_viewIcNS_11char_traitsIcEEEES5_bEE4swapB8ne190000ERS7_>
+   78c10: f94063e0     	ldr	x0, [sp, #0xc0]
+   78c14: eb14001f     	cmp	x0, x20
+   78c18: 54000080     	b.eq	0x78c28 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x62c>
+   78c1c: b4000100     	cbz	x0, 0x78c3c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x640>
+   78c20: 52800508     	mov	w8, #0x28               // =40
+   78c24: 14000003     	b	0x78c30 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x634>
+   78c28: 52800408     	mov	w8, #0x20               // =32
+   78c2c: 910283e0     	add	x0, sp, #0xa0
+   78c30: f9400009     	ldr	x9, [x0]
+   78c34: f8686928     	ldr	x8, [x9, x8]
+   78c38: d63f0100     	blr	x8
+   78c3c: a946a269     	ldp	x9, x8, [x19, #0x68]
+   78c40: cb090108     	sub	x8, x8, x9
+   78c44: 9343fd08     	asr	x8, x8, #3
+   78c48: 9b197d01     	mul	x1, x8, x25
+   78c4c: 910402a0     	add	x0, x21, #0x100
+   78c50: 940035c5     	bl	0x86364 <_ZNSt6__ndk16vectorIN2pl7runtime16RegisteredModule11ConfigEntryENS_9allocatorIS4_EEE7reserveEm>
+   78c54: a946a668     	ldp	x8, x9, [x19, #0x68]
+   78c58: f9000fff     	str	xzr, [sp, #0x18]
+   78c5c: eb08013f     	cmp	x9, x8
+   78c60: 54001e00     	b.eq	0x79020 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xa24>
+   78c64: aa1f03e9     	mov	x9, xzr
+   78c68: d0fffd3b     	adrp	x27, 0x1e000 <stbi__process_marker.tag.77+0x1233>
+   78c6c: 910ea37b     	add	x27, x27, #0x3a8
+   78c70: b0fffd3c     	adrp	x28, 0x1d000 <stbi__process_marker.tag.77+0x233>
+   78c74: 913c5b9c     	add	x28, x28, #0xf16
+   78c78: 90fffd54     	adrp	x20, 0x20000 <stbi__process_marker.tag.77+0x3233>
+   78c7c: 911e5694     	add	x20, x20, #0x795
+   78c80: 910283f6     	add	x22, sp, #0xa0
+   78c84: 52801317     	mov	w23, #0x98              // =152
+   78c88: b000045a     	adrp	x26, 0x101000 <vsnprintf+0x101000>
+   78c8c: 9b172135     	madd	x21, x9, x23, x8
+   78c90: b94032a8     	ldr	w8, [x21, #0x30]
+   78c94: 7100211f     	cmp	w8, #0x8
+   78c98: 540030c2     	b.hs	0x792b0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xcb4>
+   78c9c: 6f00e400     	movi	v0.2d, #0000000000000000
+   78ca0: f80a82df     	stur	xzr, [x22, #0xa8]
+   78ca4: ad0583e0     	stp	q0, q0, [sp, #0xb0]
+   78ca8: 3d802be0     	str	q0, [sp, #0xa0]
+   78cac: 3c8382c0     	stur	q0, [x22, #0x38]
+   78cb0: 3c8482c0     	stur	q0, [x22, #0x48]
+   78cb4: 3c8582c0     	stur	q0, [x22, #0x58]
+   78cb8: 3c8682c0     	stur	q0, [x22, #0x68]
+   78cbc: 3c8782c0     	stur	q0, [x22, #0x78]
+   78cc0: 3c8882c0     	stur	q0, [x22, #0x88]
+   78cc4: 3c8982c0     	stur	q0, [x22, #0x98]
+   78cc8: 394002a8     	ldrb	w8, [x21]
+   78ccc: a940aea9     	ldp	x9, x11, [x21, #0x8]
+   78cd0: f90003fb     	str	x27, [sp]
+   78cd4: d341fd0a     	lsr	x10, x8, #1
+   78cd8: 7200011f     	tst	w8, #0x1
+   78cdc: 790143ff     	strh	wzr, [sp, #0xa0]
+   78ce0: 9a951561     	csinc	x1, x11, x21, ne
+   78ce4: 9a890142     	csel	x2, x10, x9, eq
+   78ce8: b40000e2     	cbz	x2, 0x78d04 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x708>
+   78cec: f120045f     	cmp	x2, #0x801
+   78cf0: 54000183     	b.lo	0x78d20 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x724>
+   78cf4: b0fffd42     	adrp	x2, 0x21000 <stbi__process_marker.tag.77+0x4233>
+   78cf8: 91357c42     	add	x2, x2, #0xd5f
+   78cfc: 52800483     	mov	w3, #0x24               // =36
+   78d00: 14000003     	b	0x78d0c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x710>
+   78d04: aa1c03e2     	mov	x2, x28
+   78d08: 52800443     	mov	w3, #0x22               // =34
+   78d0c: f947e340     	ldr	x0, [x26, #0xfc0]
+   78d10: 910003e4     	mov	x4, sp
+   78d14: 528000c1     	mov	w1, #0x6                // =6
+   78d18: 97ff2927     	bl	0x431b4 <_ZNK2pl3log6Logger3logIJRPKcEEEviNSt6__ndk117basic_string_viewIcNS6_11char_traitsIcEEEEDpOT_>
+   78d1c: 14000021     	b	0x78da0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x7a4>
+   78d20: 910283e0     	add	x0, sp, #0xa0
+   78d24: 97ffe4f6     	bl	0x720fc <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_externalEPKcm>
+   78d28: 394062a8     	ldrb	w8, [x21, #0x18]
+   78d2c: a94226aa     	ldp	x10, x9, [x21, #0x20]
+   78d30: 3942e3ec     	ldrb	w12, [sp, #0xb8]
+   78d34: 910066ad     	add	x13, x21, #0x19
+   78d38: d341fd0b     	lsr	x11, x8, #1
+   78d3c: 7200011f     	tst	w8, #0x1
+   78d40: 90fffd48     	adrp	x8, 0x20000 <stbi__process_marker.tag.77+0x3233>
+   78d44: 912a9108     	add	x8, x8, #0xaa4
+   78d48: 9a8901a1     	csel	x1, x13, x9, eq
+   78d4c: 9a8a0162     	csel	x2, x11, x10, eq
+   78d50: f90003e8     	str	x8, [sp]
+   78d54: 3700006c     	tbnz	w12, #0x0, 0x78d60 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x764>
+   78d58: 790173ff     	strh	wzr, [sp, #0xb8]
+   78d5c: 14000004     	b	0x78d6c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x770>
+   78d60: f94067e8     	ldr	x8, [sp, #0xc8]
+   78d64: 3900011f     	strb	wzr, [x8]
+   78d68: f90063ff     	str	xzr, [sp, #0xc0]
+   78d6c: b40000e2     	cbz	x2, 0x78d88 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x78c>
+   78d70: f120045f     	cmp	x2, #0x801
+   78d74: 540008c3     	b.lo	0x78e8c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x890>
+   78d78: b0fffd42     	adrp	x2, 0x21000 <stbi__process_marker.tag.77+0x4233>
+   78d7c: 91357c42     	add	x2, x2, #0xd5f
+   78d80: 52800483     	mov	w3, #0x24               // =36
+   78d84: 14000003     	b	0x78d90 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x794>
+   78d88: aa1c03e2     	mov	x2, x28
+   78d8c: 52800443     	mov	w3, #0x22               // =34
+   78d90: f947e340     	ldr	x0, [x26, #0xfc0]
+   78d94: 910003e4     	mov	x4, sp
+   78d98: 528000c1     	mov	w1, #0x6                // =6
+   78d9c: 97ff2906     	bl	0x431b4 <_ZNK2pl3log6Logger3logIJRPKcEEEviNSt6__ndk117basic_string_viewIcNS6_11char_traitsIcEEEEDpOT_>
+   78da0: f947e340     	ldr	x0, [x26, #0xfc0]
+   78da4: 910543e4     	add	x4, sp, #0x150
+   78da8: 910063e5     	add	x5, sp, #0x18
+   78dac: 528000c1     	mov	w1, #0x6                // =6
+   78db0: aa1403e2     	mov	x2, x20
+   78db4: 528005c3     	mov	w3, #0x2e               // =46
+   78db8: 940037a7     	bl	0x86c54 <_ZNK2pl3log6Logger3logIJRNSt6__ndk112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEERmEEEviNS3_17basic_string_viewIcS6_EEDpOT_>
+   78dbc: 2a1f03f5     	mov	w21, wzr
+   78dc0: 3944e3e8     	ldrb	w8, [sp, #0x138]
+   78dc4: 36000068     	tbz	w8, #0x0, 0x78dd0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x7d4>
+   78dc8: f940a7e0     	ldr	x0, [sp, #0x148]
+   78dcc: 9401ea6d     	bl	0xf3780 <_ZdlPv@plt>
+   78dd0: 394483e8     	ldrb	w8, [sp, #0x120]
+   78dd4: 370001a8     	tbnz	w8, #0x0, 0x78e08 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x80c>
+   78dd8: 394423e8     	ldrb	w8, [sp, #0x108]
+   78ddc: 370001e8     	tbnz	w8, #0x0, 0x78e18 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x81c>
+   78de0: 3943c3e8     	ldrb	w8, [sp, #0xf0]
+   78de4: 37000228     	tbnz	w8, #0x0, 0x78e28 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x82c>
+   78de8: 394363e8     	ldrb	w8, [sp, #0xd8]
+   78dec: 37000268     	tbnz	w8, #0x0, 0x78e38 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x83c>
+   78df0: 3942e3e8     	ldrb	w8, [sp, #0xb8]
+   78df4: 370002a8     	tbnz	w8, #0x0, 0x78e48 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x84c>
+   78df8: 394283e8     	ldrb	w8, [sp, #0xa0]
+   78dfc: 370002e8     	tbnz	w8, #0x0, 0x78e58 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x85c>
+   78e00: 35000335     	cbnz	w21, 0x78e64 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x868>
+   78e04: 14000135     	b	0x792d8 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xcdc>
+   78e08: f9409be0     	ldr	x0, [sp, #0x130]
+   78e0c: 9401ea5d     	bl	0xf3780 <_ZdlPv@plt>
+   78e10: 394423e8     	ldrb	w8, [sp, #0x108]
+   78e14: 3607fe68     	tbz	w8, #0x0, 0x78de0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x7e4>
+   78e18: f9408fe0     	ldr	x0, [sp, #0x118]
+   78e1c: 9401ea59     	bl	0xf3780 <_ZdlPv@plt>
+   78e20: 3943c3e8     	ldrb	w8, [sp, #0xf0]
+   78e24: 3607fe28     	tbz	w8, #0x0, 0x78de8 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x7ec>
+   78e28: f94083e0     	ldr	x0, [sp, #0x100]
+   78e2c: 9401ea55     	bl	0xf3780 <_ZdlPv@plt>
+   78e30: 394363e8     	ldrb	w8, [sp, #0xd8]
+   78e34: 3607fde8     	tbz	w8, #0x0, 0x78df0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x7f4>
+   78e38: f94077e0     	ldr	x0, [sp, #0xe8]
+   78e3c: 9401ea51     	bl	0xf3780 <_ZdlPv@plt>
+   78e40: 3942e3e8     	ldrb	w8, [sp, #0xb8]
+   78e44: 3607fda8     	tbz	w8, #0x0, 0x78df8 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x7fc>
+   78e48: f94067e0     	ldr	x0, [sp, #0xc8]
+   78e4c: 9401ea4d     	bl	0xf3780 <_ZdlPv@plt>
+   78e50: 394283e8     	ldrb	w8, [sp, #0xa0]
+   78e54: 3607fd68     	tbz	w8, #0x0, 0x78e00 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x804>
+   78e58: f9405be0     	ldr	x0, [sp, #0xb0]
+   78e5c: 9401ea49     	bl	0xf3780 <_ZdlPv@plt>
+   78e60: 340023d5     	cbz	w21, 0x792d8 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xcdc>
+   78e64: a946a668     	ldp	x8, x9, [x19, #0x68]
+   78e68: cb080129     	sub	x9, x9, x8
+   78e6c: 9343fd29     	asr	x9, x9, #3
+   78e70: 9b197d2a     	mul	x10, x9, x25
+   78e74: f9400fe9     	ldr	x9, [sp, #0x18]
+   78e78: 91000529     	add	x9, x9, #0x1
+   78e7c: f9000fe9     	str	x9, [sp, #0x18]
+   78e80: eb0a013f     	cmp	x9, x10
+   78e84: 54fff043     	b.lo	0x78c8c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x690>
+   78e88: 14000066     	b	0x79020 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xa24>
+   78e8c: 910062c0     	add	x0, x22, #0x18
+   78e90: 97ffe49b     	bl	0x720fc <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_externalEPKcm>
+   78e94: 3940e2a8     	ldrb	w8, [x21, #0x38]
+   78e98: a94426aa     	ldp	x10, x9, [x21, #0x40]
+   78e9c: 394363ec     	ldrb	w12, [sp, #0xd8]
+   78ea0: 9100e6ad     	add	x13, x21, #0x39
+   78ea4: d341fd0b     	lsr	x11, x8, #1
+   78ea8: 7200011f     	tst	w8, #0x1
+   78eac: 90fffd48     	adrp	x8, 0x20000 <stbi__process_marker.tag.77+0x3233>
+   78eb0: 913d9908     	add	x8, x8, #0xf66
+   78eb4: 9a8901a1     	csel	x1, x13, x9, eq
+   78eb8: 9a8a0162     	csel	x2, x11, x10, eq
+   78ebc: f90003e8     	str	x8, [sp]
+   78ec0: 3700006c     	tbnz	w12, #0x0, 0x78ecc <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x8d0>
+   78ec4: 7901b3ff     	strh	wzr, [sp, #0xd8]
+   78ec8: 14000004     	b	0x78ed8 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x8dc>
+   78ecc: f94077e8     	ldr	x8, [sp, #0xe8]
+   78ed0: 3900011f     	strb	wzr, [x8]
+   78ed4: f90073ff     	str	xzr, [sp, #0xe0]
+   78ed8: b40001a2     	cbz	x2, 0x78f0c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x910>
+   78edc: f120045f     	cmp	x2, #0x801
+   78ee0: 54000123     	b.lo	0x78f04 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x908>
+   78ee4: f947e340     	ldr	x0, [x26, #0xfc0]
+   78ee8: 910003e4     	mov	x4, sp
+   78eec: 528000c1     	mov	w1, #0x6                // =6
+   78ef0: b0fffd42     	adrp	x2, 0x21000 <stbi__process_marker.tag.77+0x4233>
+   78ef4: 91357c42     	add	x2, x2, #0xd5f
+   78ef8: 52800483     	mov	w3, #0x24               // =36
+   78efc: 97ff28ae     	bl	0x431b4 <_ZNK2pl3log6Logger3logIJRPKcEEEviNSt6__ndk117basic_string_viewIcNS6_11char_traitsIcEEEEDpOT_>
+   78f00: 17ffffa8     	b	0x78da0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x7a4>
+   78f04: 9100e2c0     	add	x0, x22, #0x38
+   78f08: 97ffe47d     	bl	0x720fc <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_externalEPKcm>
+   78f0c: 394142a8     	ldrb	w8, [x21, #0x50]
+   78f10: a945a6aa     	ldp	x10, x9, [x21, #0x58]
+   78f14: 3943c3ec     	ldrb	w12, [sp, #0xf0]
+   78f18: 910146ad     	add	x13, x21, #0x51
+   78f1c: d341fd0b     	lsr	x11, x8, #1
+   78f20: 7200011f     	tst	w8, #0x1
+   78f24: 90fffd48     	adrp	x8, 0x20000 <stbi__process_marker.tag.77+0x3233>
+   78f28: 91090d08     	add	x8, x8, #0x243
+   78f2c: 9a8901a1     	csel	x1, x13, x9, eq
+   78f30: 9a8a0162     	csel	x2, x11, x10, eq
+   78f34: f90003e8     	str	x8, [sp]
+   78f38: 3700006c     	tbnz	w12, #0x0, 0x78f44 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x948>
+   78f3c: 7901e3ff     	strh	wzr, [sp, #0xf0]
+   78f40: 14000004     	b	0x78f50 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x954>
+   78f44: f94083e8     	ldr	x8, [sp, #0x100]
+   78f48: 3900011f     	strb	wzr, [x8]
+   78f4c: f9007fff     	str	xzr, [sp, #0xf8]
+   78f50: b40001a2     	cbz	x2, 0x78f84 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x988>
+   78f54: f120045f     	cmp	x2, #0x801
+   78f58: 54000123     	b.lo	0x78f7c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x980>
+   78f5c: f947e340     	ldr	x0, [x26, #0xfc0]
+   78f60: 910003e4     	mov	x4, sp
+   78f64: 528000c1     	mov	w1, #0x6                // =6
+   78f68: b0fffd42     	adrp	x2, 0x21000 <stbi__process_marker.tag.77+0x4233>
+   78f6c: 91357c42     	add	x2, x2, #0xd5f
+   78f70: 52800483     	mov	w3, #0x24               // =36
+   78f74: 97ff2890     	bl	0x431b4 <_ZNK2pl3log6Logger3logIJRPKcEEEviNSt6__ndk117basic_string_viewIcNS6_11char_traitsIcEEEEDpOT_>
+   78f78: 17ffff8a     	b	0x78da0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x7a4>
+   78f7c: 910142c0     	add	x0, x22, #0x50
+   78f80: 97ffe45f     	bl	0x720fc <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_externalEPKcm>
+   78f84: 3941a2a8     	ldrb	w8, [x21, #0x68]
+   78f88: a94726aa     	ldp	x10, x9, [x21, #0x70]
+   78f8c: 9101a6ac     	add	x12, x21, #0x69
+   78f90: d341fd0b     	lsr	x11, x8, #1
+   78f94: 7200011f     	tst	w8, #0x1
+   78f98: 9a890180     	csel	x0, x12, x9, eq
+   78f9c: 9a8a0161     	csel	x1, x11, x10, eq
+   78fa0: 9101a2c4     	add	x4, x22, #0x68
+   78fa4: 52810002     	mov	w2, #0x800              // =2048
+   78fa8: b0fffd23     	adrp	x3, 0x1d000 <stbi__process_marker.tag.77+0x233>
+   78fac: 911f8c63     	add	x3, x3, #0x7e3
+   78fb0: 940034c1     	bl	0x862b4 <_ZN2pl7runtime12_GLOBAL__N_118ReadOptionalStringENSt6__ndk117basic_string_viewIcNS2_11char_traitsIcEEEEmPKcRNS2_12basic_stringIcS5_NS2_9allocatorIcEEEE>
+   78fb4: 3607ef60     	tbz	w0, #0x0, 0x78da0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x7a4>
+   78fb8: 394202a8     	ldrb	w8, [x21, #0x80]
+   78fbc: a948a6aa     	ldp	x10, x9, [x21, #0x88]
+   78fc0: 910206ac     	add	x12, x21, #0x81
+   78fc4: d341fd0b     	lsr	x11, x8, #1
+   78fc8: 7200011f     	tst	w8, #0x1
+   78fcc: 9a890180     	csel	x0, x12, x9, eq
+   78fd0: 9a8a0161     	csel	x1, x11, x10, eq
+   78fd4: 910262c4     	add	x4, x22, #0x98
+   78fd8: 52810002     	mov	w2, #0x800              // =2048
+   78fdc: d0fffd23     	adrp	x3, 0x1e000 <stbi__process_marker.tag.77+0x1233>
+   78fe0: 91338063     	add	x3, x3, #0xce0
+   78fe4: 940034b4     	bl	0x862b4 <_ZN2pl7runtime12_GLOBAL__N_118ReadOptionalStringENSt6__ndk117basic_string_viewIcNS2_11char_traitsIcEEEEmPKcRNS2_12basic_stringIcS5_NS2_9allocatorIcEEEE>
+   78fe8: 3607edc0     	tbz	w0, #0x0, 0x78da0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x7a4>
+   78fec: b94032a8     	ldr	w8, [x21, #0x30]
+   78ff0: b900d3e8     	str	w8, [sp, #0xd0]
+   78ff4: 910202c0     	add	x0, x22, #0x80
+   78ff8: 9100e2c1     	add	x1, x22, #0x38
+   78ffc: 9401eb79     	bl	0xf3de0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_@plt>
+   79000: 910543e8     	add	x8, sp, #0x150
+   79004: 910283e1     	add	x1, sp, #0xa0
+   79008: 91040100     	add	x0, x8, #0x100
+   7900c: 9400353f     	bl	0x86508 <_ZNSt6__ndk16vectorIN2pl7runtime16RegisteredModule11ConfigEntryENS_9allocatorIS4_EEE9push_backB8ne190000EOS4_>
+   79010: 52800035     	mov	w21, #0x1               // =1
+   79014: 3944e3e8     	ldrb	w8, [sp, #0x138]
+   79018: 3707ed88     	tbnz	w8, #0x0, 0x78dc8 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x7cc>
+   7901c: 17ffff6d     	b	0x78dd0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x7d4>
+   79020: 394543e8     	ldrb	w8, [sp, #0x150]
+   79024: 370000e8     	tbnz	w8, #0x0, 0x79040 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xa44>
+   79028: 3dc057e0     	ldr	q0, [sp, #0x150]
+   7902c: f940b3e8     	ldr	x8, [sp, #0x160]
+   79030: 910543e9     	add	x9, sp, #0x150
+   79034: 3d802be0     	str	q0, [sp, #0xa0]
+   79038: f9005be8     	str	x8, [sp, #0xb0]
+   7903c: 14000005     	b	0x79050 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xa54>
+   79040: a95587e2     	ldp	x2, x1, [sp, #0x158]
+   79044: 910283e0     	add	x0, sp, #0xa0
+   79048: 97ff2568     	bl	0x425e8 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE25__init_copy_ctor_externalEPKcm>
+   7904c: 910543e9     	add	x9, sp, #0x150
+   79050: 394663e8     	ldrb	w8, [sp, #0x198]
+   79054: 370000c8     	tbnz	w8, #0x0, 0x7906c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xa70>
+   79058: 3cc48120     	ldur	q0, [x9, #0x48]
+   7905c: f8458128     	ldur	x8, [x9, #0x58]
+   79060: 3d8003e0     	str	q0, [sp]
+   79064: f9000be8     	str	x8, [sp, #0x10]
+   79068: 14000004     	b	0x79078 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xa7c>
+   7906c: a95a07e2     	ldp	x2, x1, [sp, #0x1a0]
+   79070: 910003e0     	mov	x0, sp
+   79074: 97ff255d     	bl	0x425e8 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE25__init_copy_ctor_externalEPKcm>
+   79078: 3946c3f4     	ldrb	w20, [sp, #0x1b0]
+   7907c: d503201f     	nop
+   79080: 10449c00     	adr	x0, 0x102400 <_ZN2pl7runtime12_GLOBAL__N_114g_modMenuMutexE>
+   79084: 9401e9cb     	bl	0xf37b0 <_ZNSt6__ndk15mutex4lockEv@plt>
+   79088: d503201f     	nop
+   7908c: 104498e8     	adr	x8, 0x1023a8 <_ZN2pl7runtime12_GLOBAL__N_119g_registeredModulesE>
+   79090: a9405915     	ldp	x21, x22, [x8]
+   79094: eb1602bf     	cmp	x21, x22
+   79098: 540005a0     	b.eq	0x7914c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xb50>
+   7909c: 394283e8     	ldrb	w8, [sp, #0xa0]
+   790a0: a94aafea     	ldp	x10, x11, [sp, #0xa8]
+   790a4: d341fd09     	lsr	x9, x8, #1
+   790a8: 7200011f     	tst	w8, #0x1
+   790ac: 910283e8     	add	x8, sp, #0xa0
+   790b0: 9a881573     	csinc	x19, x11, x8, ne
+   790b4: 9a8a0137     	csel	x23, x9, x10, eq
+   790b8: 14000008     	b	0x790d8 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xadc>
+   790bc: f9400aa0     	ldr	x0, [x21, #0x10]
+   790c0: aa1303e1     	mov	x1, x19
+   790c4: 9401e9cb     	bl	0xf37f0 <memcmp@plt>
+   790c8: 340002e0     	cbz	w0, 0x79124 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xb28>
+   790cc: 9105c2b5     	add	x21, x21, #0x170
+   790d0: eb1602bf     	cmp	x21, x22
+   790d4: 540003c0     	b.eq	0x7914c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xb50>
+   790d8: 394002a9     	ldrb	w9, [x21]
+   790dc: f94006a2     	ldr	x2, [x21, #0x8]
+   790e0: d341fd28     	lsr	x8, x9, #1
+   790e4: 7200013f     	tst	w9, #0x1
+   790e8: 9a82010a     	csel	x10, x8, x2, eq
+   790ec: eb17015f     	cmp	x10, x23
+   790f0: 54fffee1     	b.ne	0x790cc <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xad0>
+   790f4: 3707fe49     	tbnz	w9, #0x0, 0x790bc <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xac0>
+   790f8: 7100093f     	cmp	w9, #0x2
+   790fc: 54000143     	b.lo	0x79124 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xb28>
+   79100: aa1f03e9     	mov	x9, xzr
+   79104: 8b0902aa     	add	x10, x21, x9
+   79108: 38696a6b     	ldrb	w11, [x19, x9]
+   7910c: 3940054a     	ldrb	w10, [x10, #0x1]
+   79110: 6b0b015f     	cmp	w10, w11
+   79114: 54fffdc1     	b.ne	0x790cc <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xad0>
+   79118: 91000529     	add	x9, x9, #0x1
+   7911c: eb09011f     	cmp	x8, x9
+   79120: 54ffff21     	b.ne	0x79104 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xb08>
+   79124: 90000448     	adrp	x8, 0x101000 <vsnprintf+0x101000>
+   79128: f947e100     	ldr	x0, [x8, #0xfc0]
+   7912c: 90fffd22     	adrp	x2, 0x1d000 <stbi__process_marker.tag.77+0x233>
+   79130: 910d7c42     	add	x2, x2, #0x35f
+   79134: 910283e4     	add	x4, sp, #0xa0
+   79138: 528000c1     	mov	w1, #0x6                // =6
+   7913c: 528004a3     	mov	w3, #0x25               // =37
+   79140: 97ff7092     	bl	0x55388 <_ZNK2pl3log6Logger3logIJRKNSt6__ndk112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEEEEEviNS3_17basic_string_viewIcS6_EEDpOT_>
+   79144: 2a1f03f3     	mov	w19, wzr
+   79148: 1400004e     	b	0x79280 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xc84>
+   7914c: 9400352a     	bl	0x865f4 <_ZN2pl7runtime12_GLOBAL__N_127RegisterKeyCallbackIfNeededEv>
+   79150: d503201f     	nop
+   79154: 104492a0     	adr	x0, 0x1023a8 <_ZN2pl7runtime12_GLOBAL__N_119g_registeredModulesE>
+   79158: 910543e1     	add	x1, sp, #0x150
+   7915c: 97ffe7ae     	bl	0x73014 <_ZNSt6__ndk16vectorIN2pl7runtime16RegisteredModuleENS_9allocatorIS3_EEE9push_backB8ne190000EOS3_>
+   79160: d503201f     	nop
+   79164: 104492e8     	adr	x8, 0x1023c0 <_ZN2pl7runtime12_GLOBAL__N_119g_registeredButtonsE>
+   79168: a9405513     	ldp	x19, x21, [x8]
+   7916c: eb15027f     	cmp	x19, x21
+   79170: 54000860     	b.eq	0x7927c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xc80>
+   79174: 910283e8     	add	x8, sp, #0xa0
+   79178: 910003f6     	mov	x22, sp
+   7917c: b2400117     	orr	x23, x8, #0x1
+   79180: b24002d9     	orr	x25, x22, #0x1
+   79184: 1400000a     	b	0x791ac <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xbb0>
+   79188: a940a3ea     	ldp	x10, x8, [sp, #0x8]
+   7918c: d341fd2b     	lsr	x11, x9, #1
+   79190: 7200013f     	tst	w9, #0x1
+   79194: 9a880321     	csel	x1, x25, x8, eq
+   79198: 9a8a0162     	csel	x2, x11, x10, eq
+   7919c: 97ff6838     	bl	0x5327c <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb0EEERS5_PKcm>
+   791a0: 91044273     	add	x19, x19, #0x110
+   791a4: eb15027f     	cmp	x19, x21
+   791a8: 540006a0     	b.eq	0x7927c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xc80>
+   791ac: 39406269     	ldrb	w9, [x19, #0x18]
+   791b0: 394283ea     	ldrb	w10, [sp, #0xa0]
+   791b4: f9401262     	ldr	x2, [x19, #0x20]
+   791b8: f94057eb     	ldr	x11, [sp, #0xa8]
+   791bc: d341fd28     	lsr	x8, x9, #1
+   791c0: 7200013f     	tst	w9, #0x1
+   791c4: d341fd4c     	lsr	x12, x10, #1
+   791c8: 9a82010d     	csel	x13, x8, x2, eq
+   791cc: 7200015f     	tst	w10, #0x1
+   791d0: 9a8b018b     	csel	x11, x12, x11, eq
+   791d4: eb0b01bf     	cmp	x13, x11
+   791d8: 54fffe41     	b.ne	0x791a0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xba4>
+   791dc: f9405beb     	ldr	x11, [sp, #0xb0]
+   791e0: 7200015f     	tst	w10, #0x1
+   791e4: 9a8b02e1     	csel	x1, x23, x11, eq
+   791e8: 370001a9     	tbnz	w9, #0x0, 0x7921c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xc20>
+   791ec: 7100093f     	cmp	w9, #0x2
+   791f0: 540001c3     	b.lo	0x79228 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xc2c>
+   791f4: aa1f03e9     	mov	x9, xzr
+   791f8: 8b09026a     	add	x10, x19, x9
+   791fc: 3869682b     	ldrb	w11, [x1, x9]
+   79200: 3940654a     	ldrb	w10, [x10, #0x19]
+   79204: 6b0b015f     	cmp	w10, w11
+   79208: 54fffcc1     	b.ne	0x791a0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xba4>
+   7920c: 91000529     	add	x9, x9, #0x1
+   79210: eb09011f     	cmp	x8, x9
+   79214: 54ffff21     	b.ne	0x791f8 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xbfc>
+   79218: 14000004     	b	0x79228 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xc2c>
+   7921c: f9401660     	ldr	x0, [x19, #0x28]
+   79220: 9401e974     	bl	0xf37f0 <memcmp@plt>
+   79224: 35fffbe0     	cbnz	w0, 0x791a0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xba4>
+   79228: aa1303e0     	mov	x0, x19
+   7922c: 38448c08     	ldrb	w8, [x0, #0x48]!
+   79230: f9400409     	ldr	x9, [x0, #0x8]
+   79234: 3900e414     	strb	w20, [x0, #0x39]
+   79238: d341fd0a     	lsr	x10, x8, #1
+   7923c: 7200011f     	tst	w8, #0x1
+   79240: 9a890149     	csel	x9, x10, x9, eq
+   79244: eb16001f     	cmp	x0, x22
+   79248: 54fffac0     	b.eq	0x791a0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xba4>
+   7924c: b5fffaa9     	cbnz	x9, 0x791a0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xba4>
+   79250: 394003e9     	ldrb	w9, [sp]
+   79254: 3707f9a8     	tbnz	w8, #0x0, 0x79188 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xb8c>
+   79258: 370000c9     	tbnz	w9, #0x0, 0x79270 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xc74>
+   7925c: 3dc003e0     	ldr	q0, [sp]
+   79260: f9400be8     	ldr	x8, [sp, #0x10]
+   79264: 3d800000     	str	q0, [x0]
+   79268: f9000808     	str	x8, [x0, #0x10]
+   7926c: 17ffffcd     	b	0x791a0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xba4>
+   79270: a94087e2     	ldp	x2, x1, [sp, #0x8]
+   79274: 97ff67d7     	bl	0x531d0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm>
+   79278: 17ffffca     	b	0x791a0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xba4>
+   7927c: 52800033     	mov	w19, #0x1               // =1
+   79280: d503201f     	nop
+   79284: 10448be0     	adr	x0, 0x102400 <_ZN2pl7runtime12_GLOBAL__N_114g_modMenuMutexE>
+   79288: 9401e952     	bl	0xf37d0 <_ZNSt6__ndk15mutex6unlockEv@plt>
+   7928c: 394003e8     	ldrb	w8, [sp]
+   79290: 36000068     	tbz	w8, #0x0, 0x7929c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xca0>
+   79294: f9400be0     	ldr	x0, [sp, #0x10]
+   79298: 9401e93a     	bl	0xf3780 <_ZdlPv@plt>
+   7929c: 394283e8     	ldrb	w8, [sp, #0xa0]
+   792a0: 360001e8     	tbz	w8, #0x0, 0x792dc <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xce0>
+   792a4: f9405be0     	ldr	x0, [sp, #0xb0]
+   792a8: 9401e936     	bl	0xf3780 <_ZdlPv@plt>
+   792ac: 1400000c     	b	0x792dc <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xce0>
+   792b0: f947e340     	ldr	x0, [x26, #0xfc0]
+   792b4: b900a3e8     	str	w8, [sp, #0xa0]
+   792b8: f0fffd02     	adrp	x2, 0x1c000 <GCC_except_table9+0x18>
+   792bc: 91163442     	add	x2, x2, #0x58d
+   792c0: 910543e4     	add	x4, sp, #0x150
+   792c4: 910063e5     	add	x5, sp, #0x18
+   792c8: 910283e6     	add	x6, sp, #0xa0
+   792cc: 528000c1     	mov	w1, #0x6                // =6
+   792d0: 52800743     	mov	w3, #0x3a               // =58
+   792d4: 940035ee     	bl	0x86a8c <_ZNK2pl3log6Logger3logIJRNSt6__ndk112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEERmiEEEviNS3_17basic_string_viewIcS6_EEDpOT_>
+   792d8: 2a1f03f3     	mov	w19, wzr
+   792dc: 910543e0     	add	x0, sp, #0x150
+   792e0: 97ffa4e4     	bl	0x62670 <_ZN2pl7runtime16RegisteredModuleD2Ev>
+   792e4: 394083e8     	ldrb	w8, [sp, #0x20]
+   792e8: 3607a2c8     	tbz	w8, #0x0, 0x78740 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x144>
+   792ec: f9401be0     	ldr	x0, [sp, #0x30]
+   792f0: 9401e924     	bl	0xf3780 <_ZdlPv@plt>
+   792f4: 17fffd13     	b	0x78740 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x144>
+   792f8: d503201f     	nop
+   792fc: 10445160     	adr	x0, 0x101d28 <__emutls_v.__tls_guard>
+   79300: 9401e938     	bl	0xf37e0 <__emutls_get_address@plt>
+   79304: 52800028     	mov	w8, #0x1                // =1
+   79308: 39000008     	strb	w8, [x0]
+   7930c: d503201f     	nop
+   79310: 10444fc0     	adr	x0, 0x101d08 <__emutls_v._ZN2pl7runtime12_GLOBAL__N_120g_currentOwnerModIdsE>
+   79314: 9401e933     	bl	0xf37e0 <__emutls_get_address@plt>
+   79318: aa0003e1     	mov	x1, x0
+   7931c: d503201f     	nop
+   79320: 10e504e0     	adr	x0, 0x433bc <_ZNSt6__ndk16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEED2B8ne190000Ev>
+   79324: d503201f     	nop
+   79328: 103fc6c2     	adr	x2, 0xf8c00 <__dso_handle>
+   7932c: 9401eaa5     	bl	0xf3dc0 <__cxa_thread_atexit@plt>
+   79330: 17fffd6f     	b	0x788ec <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x2f0>
+   79334: d503201f     	nop
+   79338: 10444f80     	adr	x0, 0x101d28 <__emutls_v.__tls_guard>
+   7933c: 9401e929     	bl	0xf37e0 <__emutls_get_address@plt>
+   79340: 52800028     	mov	w8, #0x1                // =1
+   79344: 39000008     	strb	w8, [x0]
+   79348: d503201f     	nop
+   7934c: 10444de0     	adr	x0, 0x101d08 <__emutls_v._ZN2pl7runtime12_GLOBAL__N_120g_currentOwnerModIdsE>
+   79350: 9401e924     	bl	0xf37e0 <__emutls_get_address@plt>
+   79354: aa0003e1     	mov	x1, x0
+   79358: d503201f     	nop
+   7935c: 10e50300     	adr	x0, 0x433bc <_ZNSt6__ndk16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEED2B8ne190000Ev>
+   79360: d503201f     	nop
+   79364: 103fc4e2     	adr	x2, 0xf8c00 <__dso_handle>
+   79368: 9401ea96     	bl	0xf3dc0 <__cxa_thread_atexit@plt>
+   7936c: f9400695     	ldr	x21, [x20, #0x8]
+   79370: 17fffd6b     	b	0x7891c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0x320>
+   79374: 14000019     	b	0x793d8 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xddc>
+   79378: aa0003f3     	mov	x19, x0
+   7937c: 1400000e     	b	0x793b4 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xdb8>
+   79380: 14000016     	b	0x793d8 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xddc>
+   79384: 14000004     	b	0x79394 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xd98>
+   79388: 14000003     	b	0x79394 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xd98>
+   7938c: aa0003f3     	mov	x19, x0
+   79390: 14000005     	b	0x793a4 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xda8>
+   79394: aa0003f3     	mov	x19, x0
+   79398: d503201f     	nop
+   7939c: 10448320     	adr	x0, 0x102400 <_ZN2pl7runtime12_GLOBAL__N_114g_modMenuMutexE>
+   793a0: 9401e90c     	bl	0xf37d0 <_ZNSt6__ndk15mutex6unlockEv@plt>
+   793a4: 394003e8     	ldrb	w8, [sp]
+   793a8: 36000068     	tbz	w8, #0x0, 0x793b4 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xdb8>
+   793ac: f9400be0     	ldr	x0, [sp, #0x10]
+   793b0: 9401e8f4     	bl	0xf3780 <_ZdlPv@plt>
+   793b4: 394283e8     	ldrb	w8, [sp, #0xa0]
+   793b8: 360001a8     	tbz	w8, #0x0, 0x793ec <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xdf0>
+   793bc: f9405be0     	ldr	x0, [sp, #0xb0]
+   793c0: 9401e8f0     	bl	0xf3780 <_ZdlPv@plt>
+   793c4: 1400000a     	b	0x793ec <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xdf0>
+   793c8: 14000023     	b	0x79454 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe58>
+   793cc: 14000001     	b	0x793d0 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xdd4>
+   793d0: aa0003f3     	mov	x19, x0
+   793d4: 14000008     	b	0x793f4 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xdf8>
+   793d8: aa0003f3     	mov	x19, x0
+   793dc: 14000004     	b	0x793ec <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xdf0>
+   793e0: aa0003f3     	mov	x19, x0
+   793e4: 910283e0     	add	x0, sp, #0xa0
+   793e8: 97ffb9f3     	bl	0x67bb4 <_ZN2pl7runtime16RegisteredModule11ConfigEntryD2Ev>
+   793ec: 910543e0     	add	x0, sp, #0x150
+   793f0: 97ffa4a0     	bl	0x62670 <_ZN2pl7runtime16RegisteredModuleD2Ev>
+   793f4: 394083e8     	ldrb	w8, [sp, #0x20]
+   793f8: 37000248     	tbnz	w8, #0x0, 0x79440 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe44>
+   793fc: 394103e8     	ldrb	w8, [sp, #0x40]
+   79400: 37000308     	tbnz	w8, #0x0, 0x79460 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe64>
+   79404: 394163e8     	ldrb	w8, [sp, #0x58]
+   79408: 37000348     	tbnz	w8, #0x0, 0x79470 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe74>
+   7940c: 3941c3e8     	ldrb	w8, [sp, #0x70]
+   79410: 37000388     	tbnz	w8, #0x0, 0x79480 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe84>
+   79414: 394223e8     	ldrb	w8, [sp, #0x88]
+   79418: 36000068     	tbz	w8, #0x0, 0x79424 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe28>
+   7941c: f9404fe0     	ldr	x0, [sp, #0x98]
+   79420: 9401e8d8     	bl	0xf3780 <_ZdlPv@plt>
+   79424: f9401708     	ldr	x8, [x24, #0x28]
+   79428: f85e83a9     	ldur	x9, [x29, #-0x18]
+   7942c: eb09011f     	cmp	x8, x9
+   79430: 54000061     	b.ne	0x7943c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe40>
+   79434: aa1303e0     	mov	x0, x19
+   79438: 9401d933     	bl	0xef904 <_Unwind_Resume>
+   7943c: 9401e8d9     	bl	0xf37a0 <__stack_chk_fail@plt>
+   79440: f9401be0     	ldr	x0, [sp, #0x30]
+   79444: 9401e8cf     	bl	0xf3780 <_ZdlPv@plt>
+   79448: 394103e8     	ldrb	w8, [sp, #0x40]
+   7944c: 3607fdc8     	tbz	w8, #0x0, 0x79404 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe08>
+   79450: 14000004     	b	0x79460 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe64>
+   79454: aa0003f3     	mov	x19, x0
+   79458: 394103e8     	ldrb	w8, [sp, #0x40]
+   7945c: 3607fd48     	tbz	w8, #0x0, 0x79404 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe08>
+   79460: f9402be0     	ldr	x0, [sp, #0x50]
+   79464: 9401e8c7     	bl	0xf3780 <_ZdlPv@plt>
+   79468: 394163e8     	ldrb	w8, [sp, #0x58]
+   7946c: 3607fd08     	tbz	w8, #0x0, 0x7940c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe10>
+   79470: f94037e0     	ldr	x0, [sp, #0x68]
+   79474: 9401e8c3     	bl	0xf3780 <_ZdlPv@plt>
+   79478: 3941c3e8     	ldrb	w8, [sp, #0x70]
+   7947c: 3607fcc8     	tbz	w8, #0x0, 0x79414 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe18>
+   79480: f94043e0     	ldr	x0, [sp, #0x80]
+   79484: 9401e8bf     	bl	0xf3780 <_ZdlPv@plt>
+   79488: 394223e8     	ldrb	w8, [sp, #0x88]
+   7948c: 3707fc88     	tbnz	w8, #0x0, 0x7941c <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe20>
+   79490: 17ffffe5     	b	0x79424 <_ZN2pl7modmenu14registerModuleERKNS0_10ModuleInfoE+0xe28>

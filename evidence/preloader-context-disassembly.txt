@@ -1,0 +1,150 @@
+
+/tmp/mapdeps/libpreloader.so:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+000000000005603c <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE>:
+   5603c: d10143ff     	sub	sp, sp, #0x50
+   56040: a9027bfd     	stp	x29, x30, [sp, #0x20]
+   56044: a90357f6     	stp	x22, x21, [sp, #0x30]
+   56048: a9044ff4     	stp	x20, x19, [sp, #0x40]
+   5604c: 910083fd     	add	x29, sp, #0x20
+   56050: d53bd055     	mrs	x21, TPIDR_EL0
+   56054: aa0003f3     	mov	x19, x0
+   56058: f94016a8     	ldr	x8, [x21, #0x28]
+   5605c: f81f83a8     	stur	x8, [x29, #-0x8]
+   56060: f9000001     	str	x1, [x0]
+   56064: f9400848     	ldr	x8, [x2, #0x10]
+   56068: 3dc00040     	ldr	q0, [x2]
+   5606c: f9000c08     	str	x8, [x0, #0x18]
+   56070: 3c808000     	stur	q0, [x0, #0x8]
+   56074: f9401448     	ldr	x8, [x2, #0x28]
+   56078: 3cc18040     	ldur	q0, [x2, #0x18]
+   5607c: a900fc5f     	stp	xzr, xzr, [x2, #0x8]
+   56080: f900005f     	str	xzr, [x2]
+   56084: f9001808     	str	x8, [x0, #0x30]
+   56088: 3d800800     	str	q0, [x0, #0x20]
+   5608c: f9402048     	ldr	x8, [x2, #0x40]
+   56090: 3dc00c40     	ldr	q0, [x2, #0x30]
+   56094: a9027c5f     	stp	xzr, xzr, [x2, #0x20]
+   56098: f9000c5f     	str	xzr, [x2, #0x18]
+   5609c: f9002408     	str	x8, [x0, #0x48]
+   560a0: 3c838000     	stur	q0, [x0, #0x38]
+   560a4: f9402c48     	ldr	x8, [x2, #0x58]
+   560a8: 3cc48040     	ldur	q0, [x2, #0x48]
+   560ac: a903fc5f     	stp	xzr, xzr, [x2, #0x38]
+   560b0: f900185f     	str	xzr, [x2, #0x30]
+   560b4: f9003008     	str	x8, [x0, #0x60]
+   560b8: 3d801400     	str	q0, [x0, #0x50]
+   560bc: f9403848     	ldr	x8, [x2, #0x70]
+   560c0: 3dc01840     	ldr	q0, [x2, #0x60]
+   560c4: a904fc5f     	stp	xzr, xzr, [x2, #0x48]
+   560c8: f9002c5f     	str	xzr, [x2, #0x58]
+   560cc: f9003c08     	str	x8, [x0, #0x78]
+   560d0: 3c868000     	stur	q0, [x0, #0x68]
+   560d4: f9404448     	ldr	x8, [x2, #0x88]
+   560d8: 3cc78040     	ldur	q0, [x2, #0x78]
+   560dc: a9067c5f     	stp	xzr, xzr, [x2, #0x60]
+   560e0: f900385f     	str	xzr, [x2, #0x70]
+   560e4: f9004808     	str	x8, [x0, #0x90]
+   560e8: 3d802000     	str	q0, [x0, #0x80]
+   560ec: f9405048     	ldr	x8, [x2, #0xa0]
+   560f0: 3dc02440     	ldr	q0, [x2, #0x90]
+   560f4: a907fc5f     	stp	xzr, xzr, [x2, #0x78]
+   560f8: f900445f     	str	xzr, [x2, #0x88]
+   560fc: f9005408     	str	x8, [x0, #0xa8]
+   56100: 3c898000     	stur	q0, [x0, #0x98]
+   56104: f9405c48     	ldr	x8, [x2, #0xb8]
+   56108: 3cca8040     	ldur	q0, [x2, #0xa8]
+   5610c: a9097c5f     	stp	xzr, xzr, [x2, #0x90]
+   56110: f900505f     	str	xzr, [x2, #0xa0]
+   56114: f9006008     	str	x8, [x0, #0xc0]
+   56118: 3d802c00     	str	q0, [x0, #0xb0]
+   5611c: f9406848     	ldr	x8, [x2, #0xd0]
+   56120: 3dc03040     	ldr	q0, [x2, #0xc0]
+   56124: a90afc5f     	stp	xzr, xzr, [x2, #0xa8]
+   56128: f9005c5f     	str	xzr, [x2, #0xb8]
+   5612c: f9006c08     	str	x8, [x0, #0xd8]
+   56130: 3c8c8000     	stur	q0, [x0, #0xc8]
+   56134: f9407448     	ldr	x8, [x2, #0xe8]
+   56138: 3ccd8040     	ldur	q0, [x2, #0xd8]
+   5613c: a90c7c5f     	stp	xzr, xzr, [x2, #0xc0]
+   56140: f900685f     	str	xzr, [x2, #0xd0]
+   56144: f9007808     	str	x8, [x0, #0xf0]
+   56148: 3d803800     	str	q0, [x0, #0xe0]
+   5614c: a90dfc5f     	stp	xzr, xzr, [x2, #0xd8]
+   56150: f900745f     	str	xzr, [x2, #0xe8]
+   56154: 39408008     	ldrb	w8, [x0, #0x20]
+   56158: f9401402     	ldr	x2, [x0, #0x28]
+   5615c: d341fd09     	lsr	x9, x8, #1
+   56160: 7200011f     	tst	w8, #0x1
+   56164: 9a820136     	csel	x22, x9, x2, eq
+   56168: b40000b6     	cbz	x22, 0x5617c <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE+0x140>
+   5616c: 37000208     	tbnz	w8, #0x0, 0x561ac <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE+0x170>
+   56170: 3cc20260     	ldur	q0, [x19, #0x20]
+   56174: f8430268     	ldur	x8, [x19, #0x30]
+   56178: 1400000a     	b	0x561a0 <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE+0x164>
+   5617c: 39402268     	ldrb	w8, [x19, #0x8]
+   56180: f9400a62     	ldr	x2, [x19, #0x10]
+   56184: d341fd09     	lsr	x9, x8, #1
+   56188: 7200011f     	tst	w8, #0x1
+   5618c: 9a820129     	csel	x9, x9, x2, eq
+   56190: b4000169     	cbz	x9, 0x561bc <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE+0x180>
+   56194: 37000288     	tbnz	w8, #0x0, 0x561e4 <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE+0x1a8>
+   56198: 3cc08260     	ldur	q0, [x19, #0x8]
+   5619c: f8418268     	ldur	x8, [x19, #0x18]
+   561a0: 3d8003e0     	str	q0, [sp]
+   561a4: f9000be8     	str	x8, [sp, #0x10]
+   561a8: 14000012     	b	0x561f0 <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE+0x1b4>
+   561ac: f9401a61     	ldr	x1, [x19, #0x30]
+   561b0: 910003e0     	mov	x0, sp
+   561b4: 97ffb10d     	bl	0x425e8 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE25__init_copy_ctor_externalEPKcm>
+   561b8: 1400000e     	b	0x561f0 <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE+0x1b4>
+   561bc: 528001c8     	mov	w8, #0xe                // =14
+   561c0: 528ca989     	mov	w9, #0x654c             // =25932
+   561c4: 390023ff     	strb	wzr, [sp, #0x8]
+   561c8: 390003e8     	strb	w8, [sp]
+   561cc: 5289ad28     	mov	w8, #0x4d69             // =19817
+   561d0: 72ad2ec9     	movk	w9, #0x6976, lsl #16
+   561d4: 72ac8de8     	movk	w8, #0x646f, lsl #16
+   561d8: b80013e9     	stur	w9, [sp, #0x1]
+   561dc: b90007e8     	str	w8, [sp, #0x4]
+   561e0: 14000004     	b	0x561f0 <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE+0x1b4>
+   561e4: f9400e61     	ldr	x1, [x19, #0x18]
+   561e8: 910003e0     	mov	x0, sp
+   561ec: 97ffb0ff     	bl	0x425e8 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE25__init_copy_ctor_externalEPKcm>
+   561f0: 910003e0     	mov	x0, sp
+   561f4: 97ffadc4     	bl	0x41904 <_ZN2pl3log6Logger11getOrCreateENSt6__ndk112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE>
+   561f8: 394003e8     	ldrb	w8, [sp]
+   561fc: aa0003f4     	mov	x20, x0
+   56200: 36000068     	tbz	w8, #0x0, 0x5620c <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE+0x1d0>
+   56204: f9400be0     	ldr	x0, [sp, #0x10]
+   56208: 9402755e     	bl	0xf3780 <_ZdlPv@plt>
+   5620c: f9007e74     	str	x20, [x19, #0xf8]
+   56210: f94016a8     	ldr	x8, [x21, #0x28]
+   56214: f85f83a9     	ldur	x9, [x29, #-0x8]
+   56218: eb09011f     	cmp	x8, x9
+   5621c: 540002e1     	b.ne	0x56278 <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE+0x23c>
+   56220: a9444ff4     	ldp	x20, x19, [sp, #0x40]
+   56224: a94357f6     	ldp	x22, x21, [sp, #0x30]
+   56228: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+   5622c: 910143ff     	add	sp, sp, #0x50
+   56230: d65f03c0     	ret
+   56234: aa0003f4     	mov	x20, x0
+   56238: 14000008     	b	0x56258 <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE+0x21c>
+   5623c: aa0003f4     	mov	x20, x0
+   56240: 14000006     	b	0x56258 <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE+0x21c>
+   56244: 394003e8     	ldrb	w8, [sp]
+   56248: aa0003f4     	mov	x20, x0
+   5624c: 36000068     	tbz	w8, #0x0, 0x56258 <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE+0x21c>
+   56250: f9400be0     	ldr	x0, [sp, #0x10]
+   56254: 9402754b     	bl	0xf3780 <_ZdlPv@plt>
+   56258: 91002260     	add	x0, x19, #0x8
+   5625c: 97fff976     	bl	0x54834 <_ZN2pl3mod7ModInfoD2Ev>
+   56260: f94016a8     	ldr	x8, [x21, #0x28]
+   56264: f85f83a9     	ldur	x9, [x29, #-0x8]
+   56268: eb09011f     	cmp	x8, x9
+   5626c: 54000061     	b.ne	0x56278 <_ZN2pl3mod10ModContextC2EP7_JavaVMNS0_7ModInfoE+0x23c>
+   56270: aa1403e0     	mov	x0, x20
+   56274: 940265a4     	bl	0xef904 <_Unwind_Resume>
+   56278: 9402754a     	bl	0xf37a0 <__stack_chk_fail@plt>
